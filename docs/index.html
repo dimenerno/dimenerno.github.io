@@ -473,11 +473,11 @@
   
     <div class="post fade-in-section" data-lang="en" style="display: none">
       <h1 class="post-title">
-        <a href="/2026/11/04/killing-problem/en"> Leslie's Shooting Room Paradox and Time Traveling </a>
+        <a href="/2026/11/05/killing-problem/en"> Shooting Room Paradox and Time Travel </a>
       </h1>
     <span class="post-date">
-      04 Nov 2026
-      <a class="pdf-export" href="/2026/11/04/killing-problem/en?print=1" title="Save as PDF">PDF</a>
+      05 Nov 2026
+      <a class="pdf-export" href="/2026/11/05/killing-problem/en?print=1" title="Save as PDF">PDF</a>
     </span>
     
     <div class="tag-container">
@@ -495,43 +495,43 @@
       </div>
       
     </div>
-     <p>John Leslie, in his 1996 book<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>, raises a curious puzzle. The setup is as follows.</p>
+     <p>John Leslie, in his 1996 book,<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> raises a curious puzzle. The setup is as follows.</p>
 
 <blockquote>
-  <p>A “game” is held against infinitely many participants. At stage 0, 1 person is randomly chosen to enter a room. In the room, a die is rolled and if it lands on six, that person is killed and the game halts. Otherwise, the game proceeds to stage 1, whereby 9 people are randomly chosen from the remaining participants to enter the room. The die is rolled again and if it lands on six, the 9 people are killed and the game halts. Otherwise, the game proceeds to stage 2, whereby 90 people are randomly chosen, and so on.</p>
+  <p>A “game” is held against infinitely many participants. At stage 0, 1 person is randomly chosen to enter a room. In the room, a die is rolled, and if it lands on six, that person is killed and the game halts. Otherwise, the game proceeds to stage 1, whereby 9 people are randomly chosen from the remaining participants to enter the room. The die is rolled again, and if it lands on six, the 9 people are killed and the game halts. Otherwise, the game proceeds to stage 2, whereby 90 people are randomly chosen, and so on.</p>
 
-  <p>Let Jones be one of the participants. After a period of coma, Jones finds himself in the room. How should Jones set his chance of being killed?</p>
+  <p>Let Jones be one of the participants. After a period in a coma, Jones finds himself in the room. How should Jones set his chance of being killed?</p>
 </blockquote>
 
-<p>The puzzle is that there seems to be two different, but equally justifiable answers.</p>
+<p>The puzzle is that there seem to be two different but equally justifiable answers.</p>
 
 <ol>
   <li>Jones knows that the die is fair, so he should put the chance at $1/6$.</li>
-  <li>Jones knows that whenever the game halts, 90% of those ever chosen are killed (except at stage 0). So having been chosen, he should put the chance at $9/10$.</li>
+  <li>Jones knows that whenever the game halts, 90% of those ever chosen are killed.<sup id="fnref:2"><a href="#fn:2" class="footnote" rel="footnote" role="doc-noteref">2</a></sup> So, having been chosen, he should put the chance at $9/10$.</li>
 </ol>
 
 <p>In this essay I approach the puzzle through several variants, first with a finite population and then with an infinite one. To put the conclusion bluntly, I will argue for the following.</p>
 
 <blockquote>
-  <p><strong>The correct answer is 1/6.</strong> However, if a time traveler comes from the future testifies to Jones that the game eventually halts, <strong>then</strong> the correct answer is 9/10.</p>
+  <p><strong>The correct answer is 1/6.</strong> However, if a time traveler from the future testifies to Jones that the game eventually halts, <strong>then</strong> the correct answer is 9/10.</p>
 </blockquote>
 
 <p>Throughout the essay, I will tacitly assume the following principle.</p>
 
 <blockquote>
-  <p><strong>Epistemic Constraint (EC).</strong> At any moment, the agent should only consider <em>epistemically</em> possible worlds, i.e. worlds that are consistent with all the knowledge the agent has so far gained at that moment.</p>
+  <p><strong>Epistemic Constraint (EC).</strong> At any moment, the agent should only consider <em>epistemically</em> possible worlds, i.e. worlds that are consistent with all the knowledge the agent has gained up to that moment.</p>
 </blockquote>
 
 <p>Also, let $n_k$ stand for the number of people chosen at stage $k$. Thus,</p>
 
 \[n_k = \begin{cases}
-1 &amp; k = 0 \\
-9 \cdot 10^{k-1} &amp; k \geq 1
+1 &amp; k = 0, \\
+9 \cdot 10^{k-1} &amp; k \geq 1.
 \end{cases}\]
 
 <h2 id="finite-population">Finite population</h2>
 
-<p>Let us first change the setting and assume that there are 100 participants. The game halts automatically once there is no remaining participants. Thus there is no game after stage 2.</p>
+<p>Let us first change the setting and assume that there are 100 participants. The game halts automatically once there are no remaining participants. Thus there is no game after stage 2.</p>
 
 <h3 id="case-1">Case 1</h3>
 
@@ -540,14 +540,14 @@
 \[\begin{align}
 P(\text{dies}) &amp;= \sum^{2}_{k = 0}P(\text{dies at stage $k$})\\
 &amp;= \left( \frac{1}{100}\cdot \frac{1}{6} \right) \\
-&amp;+ \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{9}{99}\cdot\frac{1}{6} \right) \\
-&amp;+ \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{90}{99}\cdot\frac{5}{6} \right)\left( \frac{90}{90}\cdot\frac{1}{6} \right) \\
+&amp;\quad + \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{9}{99}\cdot\frac{1}{6} \right) \\
+&amp;\quad + \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{90}{99}\cdot\frac{5}{6} \right)\left( \frac{90}{90}\cdot\frac{1}{6} \right) \\
 &amp;= \frac{71}{600} \approx 0.12
 \end{align}\]
 
 <h3 id="case-2">Case 2</h3>
 
-<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage. In this case, Jones should update his chance of being killed at <strong>1/6</strong>:</p>
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage. In this case, Jones should update his chance of being killed to <strong>1/6</strong>:</p>
 
 \[\begin{align}
 &amp;P(\text{chosen}) = \frac{1}{100} + \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{9}{99} \right) + \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{90}{99}\cdot\frac{5}{6} \right)\left( \frac{90}{90} \right) \\
@@ -555,22 +555,22 @@ P(\text{dies}) &amp;= \sum^{2}_{k = 0}P(\text{dies at stage $k$})\\
 &amp;P(\text{dies} \mid \text{chosen}) = \frac{P(\text{dies} \cap \text{chosen})}{P(\text{chosen})} = \frac{P(\text{dies})}{P(\text{chosen})} = \frac{71/600}{71/100} = \frac{1}{6}
 \end{align}\]
 
-<p>Note that <strong>EC</strong> is implicitly used to justify using the testimony from a time traveler for conditional update. Note also that the time traveler stands in for Leslie’s original setup, in which Jones finds himself in the room. The time traveler merely delivers this information as testimony rather than as self-locating evidence.</p>
+<p>Note that <strong>EC</strong> is implicitly used to justify using the time traveler’s testimony for the conditional update. Note also that the time traveler stands in for Leslie’s original setup, in which Jones finds himself in the room. The time traveler merely delivers this information as testimony rather than as self-locating evidence.</p>
 
-<p>Where, then, does the 90%-intuition go wrong? For every participant, we have:</p>
+<p>Where, then, does the 90%-intuition go wrong? For every participant, we have</p>
 
 \[\begin{gather}
-P(\text{dies}) = \frac{\mathbb{E}[\text{#dead}]}{100}, \quad P(\text{chosen}) = \frac{\mathbb{E}[\text{#chosen}]}{100} \\\\
-P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]}
+P(\text{dies}) = \frac{\mathbb{E}[\text{#dead}]}{100}, \quad P(\text{chosen}) = \frac{\mathbb{E}[\text{#chosen}]}{100}, \\\\
+P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]}.
 \end{gather}\]
 
 <p>Also, for each possible world $W$,</p>
 
-\[P(W \cap \text{chosen}) = P(W) \cdot \frac{\text{#chosen}(W)}{100}\]
+\[P(W \cap \text{chosen}) = P(W) \cdot \frac{\text{#chosen}(W)}{100}.\]
 
 <p>Hence,</p>
 
-\[P(W \mid \text{chosen}) = \frac{P(W)\cdot \text{#chosen}(W)}{\mathbb{E}[\text{#chosen}]}\]
+\[P(W \mid \text{chosen}) = \frac{P(W)\cdot \text{#chosen}(W)}{\mathbb{E}[\text{#chosen}]}.\]
 
 <p>That is, from a chosen participant’s point of view, each world is weighted by its probability <em>times its chosen population</em>. There are four possible worlds:</p>
 
@@ -618,60 +618,60 @@ P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\
 
 <p>This gives $\mathbb{E}[\text{#dead}] = \frac{2556}{216}$ and $\mathbb{E}[\text{#chosen}] = \frac{15336}{216}$, and everything checks out:</p>
 
-\[P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]} = \frac{1}{6}\]
+\[P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]} = \frac{1}{6}.\]
 
-<p>Note that the 90%-intuition is incorrect in this case, because 90%-intuition only refers to <em>worlds in which the game halts by a six</em>, i.e. $W_1$ and $W_2$. What it overlooks is $W_{\text{none}}$, the world in which the game runs out and nobody dies. Yet for a chosen participant, $W_{\text{none}}$ is <em>the most probable</em> world. Generally, with population of $10^N$, we have:</p>
+<p>Note that the 90%-intuition is incorrect in this case, because the 90%-intuition refers only to <em>worlds in which the game halts by a six</em>, i.e. $W_1$ and $W_2$. What it overlooks is $W_{\text{none}}$, the world in which the game runs out and nobody dies. Yet for a chosen participant, $W_{\text{none}}$ is <em>the most probable</em> world. In general, with a population of $10^N$, we have</p>
 
 \[\begin{align}
-P_N(\text{dies} \mid \text{chosen}) &amp;= \frac{\sum_{k=0}^{N} \left(\frac{5}{6}\right)^{k} \cdot \frac{1}{6} \cdot n_k}{\sum_{k=0}^{N} \left(\frac{5}{6}\right)^{k} \cdot n_k} = \frac{1}{6} \\\\
-P_N(W_{\text{none}} \mid \text{chosen}) &amp;= \frac{\left(\frac{5}{6}\right)^{N+1} \cdot 10^N}{\sum_{k=0}^{N}\left(\frac{5}{6}\right)^{k} n_k} \xrightarrow{N \to \infty} \frac{22}{27} \approx 0.81
+P_N(\text{dies} \mid \text{chosen}) &amp;= \frac{\sum_{k=0}^{N} \left(\frac{5}{6}\right)^{k} \cdot \frac{1}{6} \cdot n_k}{\sum_{k=0}^{N} \left(\frac{5}{6}\right)^{k} \cdot n_k} = \frac{1}{6}, \\\\
+P_N(W_{\text{none}} \mid \text{chosen}) &amp;= \frac{\left(\frac{5}{6}\right)^{N+1} \cdot 10^N}{\sum_{k=0}^{N}\left(\frac{5}{6}\right)^{k} n_k} \xrightarrow{N \to \infty} \frac{22}{27} \approx 0.81.
 \end{align}\]
 
 <h3 id="case-3">Case 3</h3>
 
-<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage, <em>and also that the game halts by killing.</em> In this case, the time traveler eradicates $W_{\text{none}}$ from Jones’ consideration (note again the use of <strong>EC</strong> here), making the 90%-intuition now valid. Jones should thus update his chance of being killed at approximately <strong>9/10</strong>. Only “approximately”, because of the $W_0$ case; actual calculation yields:</p>
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage, <em>and also that the game halts by killing</em>. In this case, the time traveler eliminates $W_{\text{none}}$ from Jones’s consideration (note again the use of <strong>EC</strong> here), which makes the 90%-intuition valid. Jones should thus update his chance of being killed to approximately <strong>9/10</strong>. It is only “approximately” because of the $W_0$ case; the actual calculation yields</p>
 
-\[P(\text{dies} \mid \text{chosen} \cap \lnot W_{\text{none}}) = \frac{2556}{36 + 300 + 2500} = 0.9012...\]
+\[P(\text{dies} \mid \text{chosen} \cap \lnot W_{\text{none}}) = \frac{2556}{36 + 300 + 2500} = 0.9012\ldots\]
 
 <h2 id="infinite-population">Infinite population</h2>
 
-<p>Now there are infinitely many participants, and the game does not halt unless a die lands on six. So it is <em>almost certain</em> that the game halts. Since there is no countably additive uniform distribution on a countably infinite set, random selection from an infinite group cannot be taken literally. This will lead to an indeterminacy in case 4.</p>
+<p>Now there are infinitely many participants, and the game does not halt unless a die lands on six. So it is <em>almost certain</em> that the game halts.</p>
 
 <h3 id="case-4">Case 4</h3>
 
-<p>At the beginning of the game, Jones should put his chance of being killed at <strong>0</strong>, because it is <em>almost certain</em> that he will not be chosen. Indeed,</p>
+<p>At the beginning of the game, Jones should put his chance of being killed at <strong>0</strong>, because it is <em>almost certain</em> that he will not be chosen. Indeed, with a population of $10^N$,</p>
 
-\[P(\text{chosen}) = \frac{1}{10^N}\sum_{k=0}^{N}\left(\frac{5}{6}\right)^{k} n_k \to 0.\]
+\[P(\text{chosen}) = \frac{1}{10^N}\sum_{k=0}^{N}\left(\frac{5}{6}\right)^{k} n_k \xrightarrow{N \to \infty} 0.\]
 
 <h3 id="case-5">Case 5</h3>
 
-<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage. In this case, Jones should update his chance of being killed at <strong>1/6</strong>. It would be easier to explain this in contrast with Case 6, so let me proceed on.</p>
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage. In this case, Jones should update his chance of being killed to <strong>1/6</strong>. This is easier to explain in contrast with Case 6, so let me proceed.</p>
 
 <h3 id="case-6">Case 6</h3>
 
-<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage, <em>and that the game eventually halts</em>. In this case, Jones should update his chance of being killed at <strong>9/10</strong>.</p>
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage, <em>and that the game eventually halts</em>. In this case, Jones should update his chance of being killed to <strong>9/10</strong>.</p>
 
-<p>Why do Case 5 and Case 6 differ? The difference consists in whether the time traveler eradicates $W_{\text{none}}$ for Jones. In the infinite case, $W_{\text{none}}$ is a world in which the game proceeds for eternity. Of course, the probability of such case is $\lim_{k \to infty}(5/6)^k = 0$. This may tempt one to ignore $W_{\text{none}}$ altogether for the infinite case.</p>
+<p>Why do Case 5 and Case 6 differ? The difference lies in whether the time traveler eliminates $W_{\text{none}}$ for Jones. In the infinite case, $W_{\text{none}}$ is a world in which the game proceeds for eternity. Of course, the probability of such a case is $\lim_{k \to \infty}(5/6)^k = 0$. This may tempt one to ignore $W_{\text{none}}$ altogether in the infinite case.</p>
 
-<p>However, recall from the table in Case 2: although $P(W_{\text{none}}) = 0$, <strong>we also have</strong> $\text{#chosen}(W) = \infty$. Thus, we have the classic $0 \times \infty$ situation. In such case, we must not cavalierly disregard this term. Indeed, attention to $W_{\text{none}}$ is what makes the difference between Case 5 and Case 6.</p>
+<p>But recall the table in Case 2. In its infinite limit, although $P(W_{\text{none}})$ would be $0$, we also would have $\text{#chosen}(W_{\text{none}}) = \infty$. Thus we have a $0 \cdot \infty$ situation. In such a case, we cannot simply ignore the term.</p>
 
-<p>Recall that in Case 2, the probability of Jones’ dying was $1/6$ because $W_{\text{none}}$ was a live option. When $W_{\text{none}}$ is removed from a live option by <strong>EC</strong>, the probability increases to $9/10$. It is now evident that the former case corresopnds to the original Leslie setup, in which Jones finds himself in the room, but does not know whether he is located in a world in which the game would continue eternally. This mirrors Case 2, and thus it is rational for Jones to set his chance at $1/6$. However, if a time traveler tells Jones that he is not in an eternally-running game, that he should set his chance at $9/10$.</p>
+<p>In Case 2, the probability of Jones’s dying was $1/6$ because $W_{\text{none}}$ was a live option. When $W_{\text{none}}$ is removed as a live option by <strong>EC</strong>, the probability increases to $9/10$. The case where $W_{\text{none}}$ is live corresponds to Leslie’s original setup. Jones finds himself in the room but does not know whether he is located in a world in which the game would continue eternally. This mirrors Case 2, and thus it is rational for Jones to set his chance at $1/6$. However, if a time traveler tells Jones that he is not in an eternally running game, then he should set his chance at $9/10$, mirroring Case 3.</p>
 
-<p>The force for this conclusion can be strengthened by considering supertask situations. Assume that this game takes place in a suitable Malament-Hogarth spacetime so that the game is always finished after time $t$. Suppose that Jones finds himself in the room, and besides him is a time traveler who is from a future $&gt; t$. There are three scenarios possible, each of which updates Jones’ chance of being killed differently.</p>
+<p>The force of this conclusion can be strengthened by considering supertasks. Assume that this game takes place in a suitable Malament–Hogarth spacetime, so that the game is always finished by time $t$. Suppose that Jones finds himself in the room, and beside him is a time traveler from a time later than $t$. Three scenarios are possible, each of which updates Jones’s chance of being killed differently.</p>
 
 <ol>
-  <li>The time traveler testifies nothing ⇒ 1/6</li>
-  <li>The time traveler testifies that the game has resulted in killing ⇒ 9/10</li>
-  <li>The time traveler testifies that the game has resulted in no killing ⇒ 0</li>
+  <li>The time traveler testifies nothing ⇒ $1/6$.</li>
+  <li>The time traveler testifies that the game has resulted in a killing ⇒ $9/10$.</li>
+  <li>The time traveler testifies that the game has resulted in no killing ⇒ $0$.</li>
 </ol>
 
-<p>And the striking fact is that, once Jones finds himself in the room, the possibility of 3 is no longer zero. Recall that the limit of $P_N(W_{\text{none}} \mid \text{chosen})$ was $22/27$. This limit bears real weight on the infinite case. That is, <strong>once Jones finds himself in the room, the possibility that the game will run eternally is 22/27</strong>.</p>
+<p>The striking fact is that, once Jones finds himself in the room, the probability of scenario 3 is no longer zero. Recall that the limit of $P_N(W_{\text{none}} \mid \text{chosen})$ was $22/27$. This limit carries real weight in the infinite case. That is, <strong>once Jones finds himself in the room, the probability that the game will run eternally is 22/27</strong>.</p>
 
-<p>This may seem strikingly counterintuitive, but because the prior probability of Jones being selected from an infinte population is $0$, the realization of this prior can update a zero-possibility posterior to a nonzero-possibility posterior. And indeed, this is consistent with the Malament-Hogarth tripartite as follows:</p>
+<p>This may seem strikingly counterintuitive. But because the prior probability of Jones being selected from an infinite population is $0$, the occurrence of this event can turn a zero prior into a nonzero posterior. Indeed, this is consistent with the Malament–Hogarth tripartition, as follows:</p>
 
-\[P(\text{dies} \mid \text{chosen}) = \frac{5}{27}\cdot\frac{9}{10} + \frac{22}{27}\cdot 0 = \frac{1}{6}\]
+\[P(\text{dies} \mid \text{chosen}) = \frac{5}{27}\cdot\frac{9}{10} + \frac{22}{27}\cdot 0 = \frac{1}{6}.\]
 
-<p>I hope that this puts a satisfatory resolution to the puzzle.</p>
+<p>I hope that this provides a satisfactory resolution to the puzzle.</p>
 
 <hr />
 
@@ -679,6 +679,9 @@ P_N(W_{\text{none}} \mid \text{chosen}) &amp;= \frac{\left(\frac{5}{6}\right)^{N
   <ol>
     <li id="fn:1">
       <p>John Leslie, <em>The End of the World: The Science and Ethics of Human Extinction</em> (1996). <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:2">
+      <p>Except at stage 0. <a href="#fnref:2" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
   </ol>
 </div>
