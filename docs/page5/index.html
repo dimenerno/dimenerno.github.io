@@ -419,6 +419,191 @@
 
 <div class="posts">
   
+    <div class="post fade-in-section" data-lang="en" style="display: none">
+      <h1 class="post-title">
+        <a href="/2025/11/11/stationary-sets/en"> Club Sets and Stationary Sets </a>
+      </h1>
+    <span class="post-date">
+      11 Nov 2025
+      <a class="pdf-export" href="/2025/11/11/stationary-sets/en?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/mathematics/'">
+        Mathematics
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/set-theory/'">
+        Set Theory
+      </div>
+      
+    </div>
+     <blockquote>
+  <p>This post was originally written in Korean, and has been machine translated into English. It may contain minor errors or unnatural expressions. Proofreading will be done in the near future.</p>
+</blockquote>
+
+<h2 id="club-sets">Club Sets</h2>
+
+<blockquote>
+  <p><strong>Definition.</strong> $C \subseteq \omega_1$ is a <strong>club set</strong> if $C$ is closed and unbounded. That is,</p>
+
+  <ul>
+    <li>For any sequence of ordinals $(\alpha_n)_{n \in \omega} \subseteq C$, if $\alpha_n \to \alpha$, then $\alpha \in C$.</li>
+    <li>For any $\gamma &lt; \kappa$, there exists $\alpha \in C$ such that $\alpha &gt; \gamma$.</li>
+  </ul>
+</blockquote>
+
+<p>The name is indeed quite straightforward.</p>
+
+<blockquote>
+  <p><strong>Theorem.</strong> If $C_1, C_2 \subseteq \omega_1$ are two club sets, then $C = C_1 \cap C_2$ is also a club set.</p>
+</blockquote>
+
+<p><strong>Proof.</strong> It is easy to show that $C$ is closed. To prove that $C$ is unbounded, let us take an arbitrary $\gamma \in \omega_1$. Since $C_1$ is unbounded, there exists the smallest $\alpha_0 \in C_1$ such that $\gamma &lt; \alpha_0$. Similarly, since $C_2$ is unbounded, there exists the smallest $\beta_0 \in C_2$ such that $\alpha_0 &lt; \beta_0$. Again, since $C_1$ is unbounded, there exists $\alpha_1 \in C_1$ such that $\beta_0 &lt; \alpha_1$. Repeating this process, we obtain sequences of ordinals $\lbrace \alpha_n \rbrace$ and $\lbrace \beta_n \rbrace$. These sequences converge to the same ordinal $\delta$, so $\delta \in C$ and $\delta &gt; \gamma$. (Note: “the smallest” is used to avoid unnecessary reliance on the axiom of choice.) ■</p>
+
+<p>By slightly modifying the above proof, we can derive the following theorem.</p>
+
+<blockquote>
+  <p><strong>Theorem.</strong> If $\lbrace C_n \rbrace _{n &lt; \omega}$ is a countable collection of club sets, then $C = \bigcap C_n$ is also a club set.</p>
+</blockquote>
+
+<p><strong>Proof.</strong> Exercise (Hint: Use a triangle argument). ■</p>
+
+<p>Thus, given a countable collection of club sets, we can obtain a new club set by taking their intersection. On the other hand, if we are given an uncountable collection of club sets, the following result can be used.</p>
+
+<blockquote>
+  <p><strong>Theorem.</strong> Let $\lbrace C_\xi \rbrace _{\xi &lt; \omega_1}$ be a collection of club sets. The <strong>diagonal intersection</strong> of $\lbrace C_\xi \rbrace$ is defined as follows:</p>
+
+\[\Delta_{\xi &lt; \omega_1} C_\xi = \{ \alpha \in \omega_1 : \forall \xi &lt; \alpha \;\; \alpha \in C_\xi \}\]
+
+  <p>$D$ is a club set.</p>
+</blockquote>
+
+<p><strong>Proof.</strong> First, let us show that $D$ is closed. Suppose $(\alpha_n)_{n \in \omega} \subseteq D$ and $\alpha_n \to \alpha$. For any $\xi &lt; \alpha$, there exists $n \in \omega$ such that $\xi &lt; \alpha_n$. By the definition of the diagonal intersection, $C_\xi$ contains $\lbrace \alpha_m : m \geq n \rbrace$. Hence, $\sup \lbrace \alpha_m : m \geq n \rbrace = \alpha \in C_\xi$, so $\alpha \in D$.</p>
+
+<p>Next, let us show that $D$ is unbounded. For any $\gamma &lt; \omega_1$, let $D_0 = \bigcap_{\xi &lt; \gamma} C_\xi$. Since $D_0$ is a club set, it is unbounded. Thus, there exists the smallest $\alpha_0 \in D_0$ such that $\alpha_0 &gt; \gamma$. Similarly, let $D_1 = \bigcap_{\xi &lt; \alpha_0} C_\xi$. Since $D_1$ is a club set, there exists the smallest $\alpha_1 \in D_1$ such that $\alpha_1 &gt; \alpha_0$. Repeating this process inductively, we obtain a sequence $(\alpha_n)$ whose limit is $\alpha$. For any $\xi &lt; \alpha$, there exists $n$ such that $\xi &lt; \alpha_n$, and for all $m \geq n$, $\alpha_m \in C_\xi$. Hence, $\alpha \in C_\xi$ and $\alpha \in D$. ■</p>
+
+<p>Verify that $\Delta C_\xi \supseteq \bigcap C_\xi$.</p>
+
+<p>The definitions and theorems discussed so far can be generalised as follows. Let $\kappa$ be an uncountable cardinal with $\operatorname{cf}\kappa &gt; \omega$.</p>
+
+<blockquote>
+  <p><strong>Definition.</strong> $C \subseteq \kappa$ is a <strong>club set</strong> if $C$ is closed and unbounded. That is,</p>
+
+  <ul>
+    <li>For any $\alpha &lt; \kappa$, if $\sup (C \cap \alpha) = \alpha$ (i.e., $C$ is unbounded at $\alpha$), then $\alpha \in C$.</li>
+    <li>For any $\gamma &lt; \kappa$, there exists $\alpha \in C$ such that $\alpha &gt; \gamma$.</li>
+  </ul>
+
+  <p><strong>Theorem.</strong> If $\lambda &lt; \operatorname{cf}\kappa$ and $\lbrace C_\xi \rbrace _{\xi &lt; \lambda}$ is a collection of club sets, then $C = \bigcap C_\xi$ is also a club set.</p>
+
+  <p><strong>Theorem.</strong> If $\kappa$ is regular, then the diagonal intersection of a collection $\lbrace C_\xi \rbrace _{\xi &lt; \kappa}$ of club sets is also a club set.</p>
+</blockquote>
+
+<p><strong>Proof.</strong> The proof is almost identical to the case $\kappa = \omega_1$. ■</p>
+
+<h2 id="stationary-sets">Stationary Sets</h2>
+
+<p>By closure under finite intersections, the collection of club sets generates a filter. A set that does not belong to the dual ideal of this filter is called a <strong>stationary set</strong>. In other words:</p>
+
+<blockquote>
+  <p><strong>Definition.</strong> Let $S \subseteq \omega_1$. If $C \cap S \neq \varnothing$ for every club set $C \subseteq \omega_1$, then $S$ is a stationary set.</p>
+</blockquote>
+
+<p>If there exists a club set $C$ such that $C \cap S = \varnothing$, then $S^c \subseteq C$, so $C$ belongs to the dual ideal. Thus, the two definitions are equivalent.</p>
+
+<p>Stationary sets capture “significantly large” subsets of $\omega_1$. This can be better understood through the following (informal) analogy: if $\omega_1$ has measure 1, then club sets correspond to sets with $\mu(C) = 1$, and stationary sets correspond to sets with $\mu(S) &gt; 0$.</p>
+
+<p>The following facts are easily proven (note how 1 and 3 naturally align with the measure analogy):</p>
+
+<blockquote>
+  <p><strong>Theorem.</strong> The following hold:</p>
+
+  <ol>
+    <li>Every club set is a stationary set.</li>
+    <li>Every stationary set is unbounded.</li>
+    <li>If $\bigcup_{n &lt; \omega} A_n$ is a stationary set, then there exists some $m \in \omega$ such that $A_m$ is a stationary set.</li>
+  </ol>
+</blockquote>
+
+<p>The name “stationary” for stationary sets arises from the following theorem.</p>
+
+<blockquote>
+  <p><strong>Theorem.</strong> Let $S \subseteq \omega_1$. A function $f: S \to \omega_1$ is <strong>regressive</strong> if $f(\alpha) &lt; \alpha$ for all $\alpha \in S$. The following are equivalent:</p>
+
+  <ol>
+    <li>$S$ is a stationary set.</li>
+    <li>For any regressive function $f: S \to \omega_1$, $f$ is constant on some unbounded set $T \subseteq S$.</li>
+    <li>For any regressive function $f: S \to \omega_1$, $f$ is constant on some stationary set $T \subseteq S$.</li>
+  </ol>
+</blockquote>
+
+<p><strong>Proof.</strong> 3 ⇒ 2 is trivial, so it suffices to prove 1 ⇒ 3 and 2 ⇒ 1.</p>
+
+<h4 id="1--3">1 ⇒ 3</h4>
+
+<p>We prove the contrapositive. Suppose there exists a regressive function $f: S \to \omega_1$ such that $f$ is not constant on any stationary subset of $S$. That is, for every $\xi \in \omega_1$, $A_\xi = f^{-1}(\lbrace \xi \rbrace)$ is not stationary. Hence, there exists a club set $C_\xi$ such that $A_\xi \cap C_\xi = \varnothing$.</p>
+
+<p>Let $D = \Delta_{\xi &lt; \omega_1} C_\xi$. Since $D$ is a club set, if $S$ is stationary, then $D \cap S \neq \varnothing$. Let $\alpha \in D \cap S$. Since $\alpha \in D$, for any $\xi &lt; \alpha$, $\alpha \in C_\xi$. Thus, $\alpha \notin A_\xi$, so $f(\alpha) \neq \xi$. However, since $\alpha \in S$, $f(\alpha) &lt; \alpha$. This is a contradiction, so $S$ is not stationary. □</p>
+
+<h4 id="2--1">2 ⇒ 1</h4>
+
+<p>We again prove the contrapositive. Suppose $S$ is not stationary. Then there exists a club set $C$ such that $S \cap C = \varnothing$. Define the following function:</p>
+
+\[f(\alpha) = \sup (C \cap \alpha)\]
+
+<p>For any $\alpha \in S$, $f(\alpha) \leq \alpha$. If $f(\alpha) = \alpha$, then $C$ contains a sequence of ordinals converging to $\alpha$. Since $C$ is closed, $\alpha \in C$. This contradicts $S \cap C = \varnothing$. Thus, $f(\alpha) &lt; \alpha$, and $f$ is regressive.</p>
+
+<p>If $f$ were constant on some unbounded set $T$, then for some $\gamma &lt; \omega_1$, there would exist an unbounded sequence $(\alpha_n)$ such that $\sup (C \cap \alpha_n) = \gamma$. Since $C$ is unbounded, this implies $\sup \alpha_n = \gamma$. However, since $(\alpha_n)$ is unbounded, $\sup \alpha_n = \omega_1$. This is a contradiction. Thus, $f$ is a regressive function that is not constant on any unbounded set. ■</p>
+
+<p>The above theorem can be generalised as follows:</p>
+
+<blockquote>
+  <p><strong>Fodor’s Lemma.</strong> Let $\kappa$ be an uncountable regular cardinal. For any $S \subseteq \kappa$, the following are equivalent:</p>
+
+  <ol>
+    <li>$S$ is a stationary set.</li>
+    <li>For any regressive function $f: S \to \omega_1$, $f$ is constant on some unbounded set $T \subseteq S$.</li>
+    <li>For any regressive function $f: S \to \omega_1$, $f$ is constant on some stationary set $T \subseteq S$.</li>
+  </ol>
+</blockquote>
+
+<h2 id="applications-of-stationary-sets">Applications of Stationary Sets</h2>
+
+<p>As an application of stationary sets, consider the following combinatorial theorem:</p>
+
+<blockquote>
+  <p><strong>Δ-System Lemma.</strong> Let $\lbrace A_\xi\rbrace _{\xi &lt; \omega_1}$ be a collection of finite subsets of $\omega_1$. There exist an unbounded set $I \subseteq \omega_1$ and a finite set $A$ such that for any $i, j \in I$ with $i \neq j$, $A_i \cap A_j = A$.</p>
+</blockquote>
+
+<p><strong>Proof.</strong> By the pigeonhole principle, we may assume without loss of generality that $|A_\xi | = n$ for all $\xi &lt; \omega_1$. Define:</p>
+
+\[C = \{ \alpha &lt; \omega_1 : \forall \xi &lt; \alpha \;\; \operatorname{max}C_\xi &lt; \alpha \}\]
+
+<p>$C$ is a club set. For $0 \leq k \leq n$, define:</p>
+
+\[T_k = \{ \alpha \in C : |A_\alpha \cap \alpha | = k \}\]
+
+<p>Since $\bigcup_{0 \leq k \leq n} T_k = C$, there exists some $m$ such that $T_m$ is stationary. For $0 \leq l &lt; m$, define:</p>
+
+\[f_l(\alpha) : T_m \to \omega_1; \quad \alpha \mapsto \text{$l$th element of $A_\alpha$}\]
+
+<p>Since $|A_\alpha \cap \alpha| &gt; l$, $f_l(\alpha) &lt; \alpha$. Thus, $f_l$ is regressive. Now, repeat the following steps:</p>
+
+<ul>
+  <li>There exists a stationary set $S_0 \subseteq T_m$ such that $f_0$ is constant on $S_0$.</li>
+  <li>There exists a stationary set $S_1 \subseteq S_0$ such that $f_1 |_{S_0}$ is constant on $S_1$.</li>
+  <li>There exists a stationary set $S_2 \subseteq S_1$ such that $f_2 |_{S_1}$ is constant on $S_2$.</li>
+  <li>…</li>
+  <li>There exists a stationary set $S_{m-1} \subseteq S_{m-2}$ such that $f_{m-1} |_{S_{m-2}}$ is constant on $S_{m-1}$.</li>
+</ul>
+
+<p>For each $0 \leq l &lt; m$, $f_l$ is constant on $S_{m-1}$. It is now easy to verify that $S_{m-1} = I$ is the desired set. ■</p>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
     <div class="post fade-in-section" data-lang="ko" style="display: none">
       <h1 class="post-title">
         <a href="/2025/11/07/mathematics-morality-evolution"> 수학과 윤리학은 같은 배를 탔는가? 진화론 논변을 중심으로 </a>
@@ -1996,199 +2181,6 @@ x_2 &lt; y_2 \quad (\text{if }\hat{x} &lt; \hat{y}, x_1 = y_1) \\
   <li><a href="/2025/07/21/private-language">사적 언어</a></li>
   <li><a href="/2025/04/10/completeness-theorem">뢰벤하임-스콜렘 정리</a></li>
   <li><a href="https://plato.stanford.edu/entries/logic-higher-order/#SetTheoSheeClot">2차 논리는 “양의 탈을 쓴 집합론”인가?</a></li>
-</ul>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="en" style="display: none">
-      <h1 class="post-title">
-        <a href="/2025/09/14/alien-natural-numbers/en"> Natural Numbers as a Mirage: A Short Story in Logic </a>
-      </h1>
-    <span class="post-date">
-      14 Sep 2025
-      <a class="pdf-export" href="/2025/09/14/alien-natural-numbers/en?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/philosophy/'">
-        Philosophy
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/logic/'">
-        Logic
-      </div>
-      
-    </div>
-     <blockquote>
-  <p>This post was originally written in Korean, and has been machine translated into English. It may contain minor errors or unnatural expressions. Proofreading will be done in the near future.</p>
-</blockquote>
-
-<p>One day, Dimen encountered an alien. The alien asked Dimen:</p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Alien</strong>
-<p>There's a concept that humans use which I don't understand. What exactly are natural numbers?</p>
-</div>
-
-<p><img src="/public/low1.png" style="width: 100%; max-width: 500px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Dimen</strong>
-<p>What do you mean? Natural numbers are a number system that starts from 1 and proceeds sequentially: 2, 3, … and so on.</p>
-<strong>Alien</strong>
-<p>Hmm... Then are these also natural numbers?</p>
-</div>
-
-<p><img src="/public/low2.png" style="width: 100%; max-width: 400px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Dimen</strong>
-<p>No way! Natural numbers continue indefinitely.</p>
-<strong>Alien</strong>
-<p>Continue indefinitely? Do you mean they form a loop? Then they would continue indefinitely like this: 1, 2, 3, 4, 5, 3, 4, 5, 3, 4, 5, …</p>
-</div>
-
-<p><img src="/public/low3.png" style="width: 100%; max-width: 400px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Dimen</strong>
-<p>Good heavens, that's not what I meant. They continue indefinitely without any loops.</p>
-<strong>Alien</strong>
-<p>Hmm... Then do they branch somewhere?</p>
-</div>
-
-<p><img src="/public/low4.png" style="width: 100%; max-width: 450px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Dimen</strong>
-<p>That's not it either! There are no branches!</p>
-<strong>Alien</strong>
-<p>I see. Then is $c$ also a natural number by any chance?</p>
-<strong>Dimen</strong>
-<p>$c$? What do you mean?</p>
-<strong>Alien</strong>
-<p>According to the definition of natural numbers you've given me, there's no reason why $c$ shouldn't be a natural number. You said natural numbers continue indefinitely, but you didn't say that all natural numbers are included in such a chain.</p>
-</div>
-
-<p><img src="/public/low5.png" style="width: 100%; max-width: 450px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Dimen</strong>
-<p>What is that supposed to be... Natural numbers contain only natural numbers!</p>
-<strong>Alien</strong>
-<p>Natural numbers contain only natural numbers—that's nothing but circular reasoning.</p>
-<strong>Dimen</strong>
-<p>Are you making fun of me?</p>
-<strong>Alien</strong>
-<p>What are you talking about? I genuinely don't understand what natural numbers are. You need to give me a proper definition of natural numbers for me to understand.</p>
-<strong>Dimen</strong>
-<p>Natural numbers are... well... that is... ugh, how do I explain this!</p>
-</div>
-
-<p><img src="/public/low6.jpg" style="width: 100%; max-width: 500px; margin: 0 auto" /></p>
-
-<p>At that moment, a person named Dedekind appeared.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Dedekind</strong>
-<p>I shall resolve this problem definitively. Natural numbers are a set that satisfies the following three conditions. I have proven that a set satisfying these three conditions is unique, so there is no room for further misunderstanding.</p>
-</div>
-
-<blockquote>
-  <p><strong>Dedekind’s definition of natural numbers.</strong> If a set $A$, an element $e \in A$, and a function $S: A \to A$ satisfy the following three conditions, then $A$, $e$, and $S$ correspond to the set of natural numbers, $0$, and $x \mapsto x + 1$, respectively.</p>
-
-  <ol>
-    <li>There exists no $x$ such that $S(x) = e$.</li>
-    <li>If $S(x) = S(y)$, then $x = y$.</li>
-    <li>For any proposition $P(x)$ with domain $A$, if the following two conditions hold, then $P(x)$ is true for all elements of $A$:
-      <ol>
-        <li>$P(e)$ is true.</li>
-        <li>If $P(x)$ is true, then $P(S(x))$ is true.</li>
-      </ol>
-    </li>
-  </ol>
-</blockquote>
-
-<p>The alien was satisfied with Dedekind’s answer, but soon looked puzzled again.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Alien</strong>
-<p>Does the expression "any proposition" in the third condition make sense? If $P(x)$ is any proposition, then $P(x)$ could be "$x$ is a natural number". But including a proposition about natural numbers in the definition of natural numbers would be circular reasoning, wouldn't it?</p>
-<strong>Dedekind</strong>
-<p>Oh... is that so...?</p>
-<strong>Alien</strong>
-<p>What exactly is a "proposition" anyway? Is "$x$ is a set that does not contain itself" a well-defined proposition?</p>
-<strong>Dimen</strong>
-<p>(If $x$ is a set that does not contain itself, then $x$ satisfies the definition of $x$, so it contains itself; but if $x$ is a set that contains itself, then $x$ does not satisfy the definition of $x$, so it does not contain itself... huh?)</p>
-</div>
-
-<div style="margin: 1em auto"></div>
-<p>As Dedekind hesitated at this unexpected criticism, a person named Löwenheim interjected from the side.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Löwenheim</strong>
-<p>Indeed, the expression "any proposition" seems problematic. We should restrict such expressions in mathematics. Let us call this restricted logic <strong>first-order logic</strong>.</p>
-</div>
-
-<p><img src="/public/low7.jpg" style="width: 100%; max-width: 500px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Dedekind</strong>
-<p>Then we must now discover how to define natural numbers precisely using first-order logic.</p>
-</div>
-
-<div style="margin: 1em auto"></div>
-<p>At these words, a person named Skolem suddenly appeared.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Skolem</strong>
-<p>Precisely. And I have discovered the answer to this question.</p>
-</div>
-
-<div style="margin: 1em auto"></div>
-<p>Everyone focused their attention on Skolem’s statement.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Skolem</strong>
-<p><strong>It's impossible.</strong> First-order logic cannot describe the necessary and sufficient conditions for natural numbers. Specifically, every first-order logical definition that attempts to define natural numbers has counterexamples that are not natural numbers. <strong>Therefore, natural numbers cannot be reduced to logic.</strong> Natural numbers cannot be defined without circular reasoning.</p>
-</div>
-
-<blockquote>
-  <p><strong>Löwenheim-Skolem theorem.</strong> Mathematical systems with infinitely many elements, including natural numbers, cannot be uniquely characterised by first-order logic.</p>
-</blockquote>
-
-<p><img src="/public/low8.jpg" style="width: 100%; max-width: 400px; margin: 2em auto" /></p>
-
-<p>A moment of silence followed.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>Alien</strong>
-<p>Then how do humans know what natural numbers are? Don't humans actually understand natural numbers differently from one another?</p>
-</div>
-
-<div style="margin: 1em auto"></div>
-<p>No one could answer the alien’s question. They had nothing more to say about the mirage-like reality of natural numbers.</p>
-<div style="margin: 2em auto"></div>
-
-<p><img src="/public/low9.png" style="width: 100%; max-width: 400px; margin: 0 auto" /></p>
-
-<p><em>Note.</em> For the natural flow of the narrative, there are distorted historical, mathematical, and philosophical contents. The birth of first-order logic was achieved through the gradual research of several mathematicians, including Löwenheim. Moreover, whether Dedekind’s definition of natural numbers using second-order logic is truly circular requires more detailed discussion. Finally, Skolem’s paradox concerns set theory rather than natural numbers, but it was included in the speech bubble because the two phenomena are similar as consequences of the Löwenheim-Skolem theorem.</p>
-
-<h3 id="further-reading">Further Reading</h3>
-
-<ul>
-  <li><a href="/2025/07/03/kripkenstein">Kripke-Wittgenstein Paradox</a></li>
-  <li><a href="/2025/07/21/private-language">Private Language</a></li>
-  <li><a href="/2025/04/10/completeness-theorem">Löwenheim-Skolem Theorem</a></li>
-  <li><a href="https://plato.stanford.edu/entries/logic-higher-order/#SetTheoSheeClot">Is Second-Order Logic “Set Theory in Sheep’s Clothing”?</a></li>
 </ul>
 
   </div>

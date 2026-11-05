@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+  <link href="http://gmpg.org/xfn/11" rel="profile" />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&display=swap" rel="stylesheet">
+  
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1"
+  />
+
+  
+  
+  <title data-title-ko="Leslie&#39;s Shooting Room Paradox and Time Traveling · 디멘의 블로그" data-title-en="Leslie&#39;s Shooting Room Paradox and Time Traveling · Jeongdam&#39;s Blog">Leslie&#39;s Shooting Room Paradox and Time Traveling · Jeongdam&#39;s Blog</title>
+
+  <style>
+    .answer {
+      display: none;
+      margin-top: 10px;
+      color: #333;
+    }
+  </style>
+
+<style>
+  .lang-toggle-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    margin-right: 0.5em;
+  }
+
+  .lang-label {
+    font-size: 0.9em;
+    line-height: 1;
+  }
+
+  .switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+  }
+
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #e7e8eb;
+    transition: 0.4s;
+    border-radius: 24px;
+  }
+
+  .slider::before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+  }
+
+  .switch input:checked + .slider {
+    background-color: #2e2e2e;
+  }
+
+  .switch input:checked + .slider::before {
+    transform: translateX(20px);
+  }
+
+  .lang-ko, .lang-en {
+  transition: opacity 0.3s ease;
+}
+</style>
+
+  <script>
+    function toggleAnswer(id) {
+      const answer = document.getElementById("answer" + id);
+      if (answer.style.display === "none" || answer.style.display === "") {
+        answer.style.display = "block";
+      } else {
+        answer.style.display = "none";
+      }
+    }
+  </script>
+
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [
+          ["$", "$"],
+          ["\\(", "\\)"],
+        ],
+      },
+      svg: {
+        fontCache: "global",
+      },
+    };
+  </script>
+  <script
+    type="text/javascript"
+    id="MathJax-script"
+    async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"
+  ></script>
+
+  
+  <link rel="canonical" href="/2026/11/04/killing-problem/en" />
+  
+
+  <link rel="stylesheet" href="/public/css/poole.css" />
+  <link rel="stylesheet" href="/public/css/syntax.css" />
+  <link rel="stylesheet" href="/public/css/lanyon.css" />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400"
+  />
+
+
+  <link
+    rel="apple-touch-icon-precomposed"
+    sizes="144x144"
+    href="/public/apple-touch-icon.png"
+  />
+  <link rel="shortcut icon" href="/public/favicon.ico" />
+  <link
+    rel="alternate"
+    type="application/rss+xml"
+    title="RSS"
+    href=""
+  />
+
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-PVGYLWF7GR"
+  ></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+
+    gtag("config", "G-PVGYLWF7GR");
+  </script>
+</head>
+
+
+  <style>
+    /* 검색 입력창 */
+    #search-input {
+      padding: 6px 12px;
+      font-size: 15px;
+      border: 1px solid #eee;
+      border-radius: 20px;
+      outline: none;
+      transition: all 0.2s ease-in-out;
+      width: 90%;
+      max-width: 240px;
+      background-color: #fefefe;
+    }
+
+    #search-input::placeholder {
+      color: var(--slate);
+    }
+
+    /* 입력창 포커스 시 */
+    #search-input:focus {
+      border-color: #9ea0a3;
+      background-color: white;
+    }
+
+    @media (max-width: 600px) {
+      .lang-label {
+        display: none;
+      }
+    }
+  </style>
+
+  <body>
+    <!-- Target for toggling the sidebar `.sidebar-checkbox` is for regular styles, `#sidebar-checkbox` for behavior. -->
+<input type="checkbox" class="sidebar-checkbox" id="sidebar-checkbox" />
+
+<!-- Toggleable sidebar -->
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-item">
+    <p class="lang-ko"></p>
+    <p class="lang-en" style="display: none;"></p>
+  </div>
+
+  <nav class="sidebar-nav">
+    <a
+    class="sidebar-nav-item lang-ko"
+    href="/"
+    >메인</a>
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/"
+    >Main</a
+  >
+       
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/about/"
+      >저에 대하여</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/about/"
+    >About Me</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/archive-date/"
+      >날짜별로 보기</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/archive-date/"
+    >List by dates</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/archive-tag/"
+      >주제별로 보기</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/archive-tag/"
+    >List by topics</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/random/"
+      >랜덤 포스트</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/random/"
+    >Go to a random post</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/notes/"
+      >복습노트 아카이브</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/notes/"
+    >Maths Review Notes (Korean)</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/guestbook/"
+      >방명록</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/guestbook/"
+    >Guestbook</a
+  >
+          
+  </nav>
+
+  <div class="sidebar-item">
+    <p>&copy; 2026. All rights reserved.</p>
+    <p style="color: #202020">
+      &copy; 2026. 디멘 reserved by 곰댕.
+    </p>
+  </div>
+</div>
+
+
+    <!-- Wrap is the content to shift when toggling the sidebar. We wrap the
+         content to avoid any CSS collisions with our real content. -->
+    <div class="wrap">
+      <div class="masthead" style="width: 100%">
+        <div
+          class="container"
+          style="
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0px;
+            margin-left: 4em;
+            margin-right: 0;
+            max-width: none;
+            overflow-y: hidden;
+          "
+        >
+          <h3
+            class="masthead-title"
+            style="
+              display: flex;
+              flex-direction: row;
+              gap: 0.3em;
+              align-items: end;
+              line-height: 1;
+            "
+          >
+            <a
+              href="/"
+              style="white-space: nowrap"
+              class="lang-ko"
+              title="Home"
+              >디멘의 블로그</a>
+            <a
+              href="/"
+              style="white-space: nowrap"
+              class="lang-en"
+              title="Home"
+            >Jeongdam's Blog</a>
+            <small><div class="lang-ko"></div>
+              <div class="lang-en"></div></small>
+
+          </h3>
+          <form
+            id="search-form"
+            action="/search.html"
+            method="get"
+            style="display: flex; justify-content: end; padding-right: 1em"
+          >
+            <input
+              type="text"
+              name="q"
+              id="search-input"
+              placeholder="검색"
+            />
+          </form>
+
+          <div class="lang-toggle-wrapper">
+            <span class="lang-label">EN</span>
+            <label class="switch">
+              <input type="checkbox" id="lang-toggle"/>
+              <span class="slider round"></span>
+            </label>
+            <span class="lang-label">한</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container content"><div class="post">
+  <h1 class="post-title">Leslie's Shooting Room Paradox and Time Traveling</h1>
+  <span class="post-date">
+    04 Nov 2026
+    <button type="button" class="pdf-export" onclick="exportPDF()" title="Save as PDF">PDF</button>
+  </span>
+  
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/mathematics/'" >Mathematics</div>
+      
+      <div class="tag" onclick="location.href='/tags/philosophy/'" >Philosophy</div>
+      
+      <div class="tag" onclick="location.href='/tags/probability-theory/'" >Probability Theory</div>
+      
+    </div>
+  
+  <p>John Leslie, in his 1996 book<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>, raises a curious puzzle. The setup is as follows.</p>
+
+<blockquote>
+  <p>A “game” is held against infinitely many participants. At stage 0, 1 person is randomly chosen to enter a room. In the room, a die is rolled and if it lands on six, that person is killed and the game halts. Otherwise, the game proceeds to stage 1, whereby 9 people are randomly chosen from the remaining participants to enter the room. The die is rolled again and if it lands on six, the 9 people are killed and the game halts. Otherwise, the game proceeds to stage 2, whereby 90 people are randomly chosen, and so on.</p>
+
+  <p>Let Jones be one of the participants. After a period of coma, Jones finds himself in the room. How should Jones set his chance of being killed?</p>
+</blockquote>
+
+<p>The puzzle is that there seems to be two different, but equally justifiable answers.</p>
+
+<ol>
+  <li>Jones knows that the die is fair, so he should put the chance at $1/6$.</li>
+  <li>Jones knows that whenever the game halts, 90% of those ever chosen are killed (except at stage 0). So having been chosen, he should put the chance at $9/10$.</li>
+</ol>
+
+<p>In this essay I approach the puzzle through several variants, first with a finite population and then with an infinite one. To put the conclusion bluntly, I will argue for the following.</p>
+
+<blockquote>
+  <p><strong>The correct answer is 1/6.</strong> However, if a time traveler comes from the future testifies to Jones that the game eventually halts, <strong>then</strong> the correct answer is 9/10.</p>
+</blockquote>
+
+<p>Throughout the essay, I will tacitly assume the following principle.</p>
+
+<blockquote>
+  <p><strong>Epistemic Constraint (EC).</strong> At any moment, the agent should only consider <em>epistemically</em> possible worlds, i.e. worlds that are consistent with all the knowledge the agent has so far gained at that moment.</p>
+</blockquote>
+
+<p>Also, let $n_k$ stand for the number of people chosen at stage $k$. Thus,</p>
+
+\[n_k = \begin{cases}
+1 &amp; k = 0 \\
+9 \cdot 10^{k-1} &amp; k \geq 1
+\end{cases}\]
+
+<h2 id="finite-population">Finite population</h2>
+
+<p>Let us first change the setting and assume that there are 100 participants. The game halts automatically once there is no remaining participants. Thus there is no game after stage 2.</p>
+
+<h3 id="case-1">Case 1</h3>
+
+<p>At the beginning of the game, Jones should put his chance of being killed at <strong>71/600</strong>. This is a simple mathematical problem.</p>
+
+\[\begin{align}
+P(\text{dies}) &amp;= \sum^{2}_{k = 0}P(\text{dies at stage $k$})\\
+&amp;= \left( \frac{1}{100}\cdot \frac{1}{6} \right) \\
+&amp;+ \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{9}{99}\cdot\frac{1}{6} \right) \\
+&amp;+ \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{90}{99}\cdot\frac{5}{6} \right)\left( \frac{90}{90}\cdot\frac{1}{6} \right) \\
+&amp;= \frac{71}{600} \approx 0.12
+\end{align}\]
+
+<h3 id="case-2">Case 2</h3>
+
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage. In this case, Jones should update his chance of being killed at <strong>1/6</strong>:</p>
+
+\[\begin{align}
+&amp;P(\text{chosen}) = \frac{1}{100} + \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{9}{99} \right) + \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{90}{99}\cdot\frac{5}{6} \right)\left( \frac{90}{90} \right) \\
+&amp;\phantom{P(\text{chosen})} = \frac{71}{100} \\\\
+&amp;P(\text{dies} \mid \text{chosen}) = \frac{P(\text{dies} \cap \text{chosen})}{P(\text{chosen})} = \frac{P(\text{dies})}{P(\text{chosen})} = \frac{71/600}{71/100} = \frac{1}{6}
+\end{align}\]
+
+<p>Note that <strong>EC</strong> is implicitly used to justify using the testimony from a time traveler for conditional update. Note also that the time traveler stands in for Leslie’s original setup, in which Jones finds himself in the room. The time traveler merely delivers this information as testimony rather than as self-locating evidence.</p>
+
+<p>Where, then, does the 90%-intuition go wrong? For every participant, we have:</p>
+
+\[\begin{gather}
+P(\text{dies}) = \frac{\mathbb{E}[\text{#dead}]}{100}, \quad P(\text{chosen}) = \frac{\mathbb{E}[\text{#chosen}]}{100} \\\\
+P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]}
+\end{gather}\]
+
+<p>Also, for each possible world $W$,</p>
+
+\[P(W \cap \text{chosen}) = P(W) \cdot \frac{\text{#chosen}(W)}{100}\]
+
+<p>Hence,</p>
+
+\[P(W \mid \text{chosen}) = \frac{P(W)\cdot \text{#chosen}(W)}{\mathbb{E}[\text{#chosen}]}\]
+
+<p>That is, from a chosen participant’s point of view, each world is weighted by its probability <em>times its chosen population</em>. There are four possible worlds:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">World</th>
+      <th style="text-align: left">Outcome</th>
+      <th style="text-align: center">$P(W)$</th>
+      <th style="text-align: center">$\text{#chosen}(W)$</th>
+      <th style="text-align: center">$\text{#dead}(W)$</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">$W_0$</td>
+      <td style="text-align: left">six at stage 0</td>
+      <td style="text-align: center">$\frac{1}{6}$</td>
+      <td style="text-align: center">1</td>
+      <td style="text-align: center">1</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$W_1$</td>
+      <td style="text-align: left">six at stage 1</td>
+      <td style="text-align: center">$\frac{5}{36}$</td>
+      <td style="text-align: center">10</td>
+      <td style="text-align: center">9</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$W_2$</td>
+      <td style="text-align: left">six at stage 2</td>
+      <td style="text-align: center">$\frac{25}{216}$</td>
+      <td style="text-align: center">100</td>
+      <td style="text-align: center">90</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$W_{\text{none}}$</td>
+      <td style="text-align: left">no six at all</td>
+      <td style="text-align: center">$\frac{125}{216}$</td>
+      <td style="text-align: center">100</td>
+      <td style="text-align: center">0</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>This gives $\mathbb{E}[\text{#dead}] = \frac{2556}{216}$ and $\mathbb{E}[\text{#chosen}] = \frac{15336}{216}$, and everything checks out:</p>
+
+\[P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]} = \frac{1}{6}\]
+
+<p>Note that the 90%-intuition is incorrect in this case, because 90%-intuition only refers to <em>worlds in which the game halts by a six</em>, i.e. $W_1$ and $W_2$. What it overlooks is $W_{\text{none}}$, the world in which the game runs out and nobody dies. Yet for a chosen participant, $W_{\text{none}}$ is <em>the most probable</em> world. Generally, with population of $10^N$, we have:</p>
+
+\[\begin{align}
+P_N(\text{dies} \mid \text{chosen}) &amp;= \frac{\sum_{k=0}^{N} \left(\frac{5}{6}\right)^{k} \cdot \frac{1}{6} \cdot n_k}{\sum_{k=0}^{N} \left(\frac{5}{6}\right)^{k} \cdot n_k} = \frac{1}{6} \\\\
+P_N(W_{\text{none}} \mid \text{chosen}) &amp;= \frac{\left(\frac{5}{6}\right)^{N+1} \cdot 10^N}{\sum_{k=0}^{N}\left(\frac{5}{6}\right)^{k} n_k} \xrightarrow{N \to \infty} \frac{22}{27} \approx 0.81
+\end{align}\]
+
+<h3 id="case-3">Case 3</h3>
+
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage, <em>and also that the game halts by killing.</em> In this case, the time traveler eradicates $W_{\text{none}}$ from Jones’ consideration (note again the use of <strong>EC</strong> here), making the 90%-intuition now valid. Jones should thus update his chance of being killed at approximately <strong>9/10</strong>. Only “approximately”, because of the $W_0$ case; actual calculation yields:</p>
+
+\[P(\text{dies} \mid \text{chosen} \cap \lnot W_{\text{none}}) = \frac{2556}{36 + 300 + 2500} = 0.9012...\]
+
+<h2 id="infinite-population">Infinite population</h2>
+
+<p>Now there are infinitely many participants, and the game does not halt unless a die lands on six. So it is <em>almost certain</em> that the game halts. Since there is no countably additive uniform distribution on a countably infinite set, random selection from an infinite group cannot be taken literally. This will lead to an indeterminacy in case 4.</p>
+
+<h3 id="case-4">Case 4</h3>
+
+<p>At the beginning of the game, Jones should put his chance of being killed at <strong>0</strong>, because it is <em>almost certain</em> that he will not be chosen. Indeed,</p>
+
+\[P(\text{chosen}) = \frac{1}{10^N}\sum_{k=0}^{N}\left(\frac{5}{6}\right)^{k} n_k \to 0.\]
+
+<h3 id="case-5">Case 5</h3>
+
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage. In this case, Jones should update his chance of being killed at <strong>1/6</strong>. It would be easier to explain this in contrast with Case 6, so let me proceed on.</p>
+
+<h3 id="case-6">Case 6</h3>
+
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage, <em>and that the game eventually halts</em>. In this case, Jones should update his chance of being killed at <strong>9/10</strong>.</p>
+
+<p>Why do Case 5 and Case 6 differ? The difference consists in whether the time traveler eradicates $W_{\text{none}}$ for Jones. In the infinite case, $W_{\text{none}}$ is a world in which the game proceeds for eternity. Of course, the probability of such case is $\lim_{k \to infty}(5/6)^k = 0$. This may tempt one to ignore $W_{\text{none}}$ altogether for the infinite case.</p>
+
+<p>However, recall from the table in Case 2: although $P(W_{\text{none}}) = 0$, <strong>we also have</strong> $\text{#chosen}(W) = \infty$. Thus, we have the classic $0 \times \infty$ situation. In such case, we must not cavalierly disregard this term. Indeed, attention to $W_{\text{none}}$ is what makes the difference between Case 5 and Case 6.</p>
+
+<p>Recall that in Case 2, the probability of Jones’ dying was $1/6$ because $W_{\text{none}}$ was a live option. When $W_{\text{none}}$ is removed from a live option by <strong>EC</strong>, the probability increases to $9/10$. It is now evident that the former case corresopnds to the original Leslie setup, in which Jones finds himself in the room, but does not know whether he is located in a world in which the game would continue eternally. This mirrors Case 2, and thus it is rational for Jones to set his chance at $1/6$. However, if a time traveler tells Jones that he is not in an eternally-running game, that he should set his chance at $9/10$.</p>
+
+<p>The force for this conclusion can be strengthened by considering supertask situations. Assume that this game takes place in a suitable Malament-Hogarth spacetime so that the game is always finished after time $t$. Suppose that Jones finds himself in the room, and besides him is a time traveler who is from a future $&gt; t$. There are three scenarios possible, each of which updates Jones’ chance of being killed differently.</p>
+
+<ol>
+  <li>The time traveler testifies nothing ⇒ 1/6</li>
+  <li>The time traveler testifies that the game has resulted in killing ⇒ 9/10</li>
+  <li>The time traveler testifies that the game has resulted in no killing ⇒ 0</li>
+</ol>
+
+<p>And the striking fact is that, once Jones finds himself in the room, the possibility of 3 is no longer zero. Recall that the limit of $P_N(W_{\text{none}} \mid \text{chosen})$ was $22/27$. This limit bears real weight on the infinite case. That is, <strong>once Jones finds himself in the room, the possibility that the game will run eternally is 22/27</strong>.</p>
+
+<p>This may seem strikingly counterintuitive, but because the prior probability of Jones being selected from an infinte population is $0$, the realization of this prior can update a zero-possibility posterior to a nonzero-possibility posterior. And indeed, this is consistent with the Malament-Hogarth tripartite as follows:</p>
+
+\[P(\text{dies} \mid \text{chosen}) = \frac{5}{27}\cdot\frac{9}{10} + \frac{22}{27}\cdot 0 = \frac{1}{6}\]
+
+<p>I hope that this puts a satisfatory resolution to the puzzle.</p>
+
+<hr />
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1">
+      <p>John Leslie, <em>The End of the World: The Science and Ethics of Human Extinction</em> (1996). <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>
+
+</div>
+
+
+
+<script>
+  // Wait for MathJax to finish typesetting so equations are in the PDF.
+  function exportPDF() {
+    var ready = (window.MathJax && MathJax.startup && MathJax.startup.promise) || Promise.resolve();
+    ready.then(function () { window.print(); });
+  }
+
+  // Opened from the main page's PDF link: export once everything has loaded.
+  if (new URLSearchParams(location.search).has("print")) {
+    window.addEventListener("load", function () {
+      history.replaceState(null, "", location.pathname);
+      exportPDF();
+    });
+  }
+</script>
+</div>
+    </div>
+
+    <label for="sidebar-checkbox" class="sidebar-toggle"></label>
+
+    <script src="/public/js/script.js"></script>
+    <script src="/public/js/lang.js"></script>
+  </body>
+</html>

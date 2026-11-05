@@ -471,6 +471,221 @@
 
 <div class="posts">
   
+    <div class="post fade-in-section" data-lang="en" style="display: none">
+      <h1 class="post-title">
+        <a href="/2026/11/04/killing-problem/en"> Leslie's Shooting Room Paradox and Time Traveling </a>
+      </h1>
+    <span class="post-date">
+      04 Nov 2026
+      <a class="pdf-export" href="/2026/11/04/killing-problem/en?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/mathematics/'">
+        Mathematics
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/philosophy/'">
+        Philosophy
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/probability-theory/'">
+        Probability Theory
+      </div>
+      
+    </div>
+     <p>John Leslie, in his 1996 book<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>, raises a curious puzzle. The setup is as follows.</p>
+
+<blockquote>
+  <p>A “game” is held against infinitely many participants. At stage 0, 1 person is randomly chosen to enter a room. In the room, a die is rolled and if it lands on six, that person is killed and the game halts. Otherwise, the game proceeds to stage 1, whereby 9 people are randomly chosen from the remaining participants to enter the room. The die is rolled again and if it lands on six, the 9 people are killed and the game halts. Otherwise, the game proceeds to stage 2, whereby 90 people are randomly chosen, and so on.</p>
+
+  <p>Let Jones be one of the participants. After a period of coma, Jones finds himself in the room. How should Jones set his chance of being killed?</p>
+</blockquote>
+
+<p>The puzzle is that there seems to be two different, but equally justifiable answers.</p>
+
+<ol>
+  <li>Jones knows that the die is fair, so he should put the chance at $1/6$.</li>
+  <li>Jones knows that whenever the game halts, 90% of those ever chosen are killed (except at stage 0). So having been chosen, he should put the chance at $9/10$.</li>
+</ol>
+
+<p>In this essay I approach the puzzle through several variants, first with a finite population and then with an infinite one. To put the conclusion bluntly, I will argue for the following.</p>
+
+<blockquote>
+  <p><strong>The correct answer is 1/6.</strong> However, if a time traveler comes from the future testifies to Jones that the game eventually halts, <strong>then</strong> the correct answer is 9/10.</p>
+</blockquote>
+
+<p>Throughout the essay, I will tacitly assume the following principle.</p>
+
+<blockquote>
+  <p><strong>Epistemic Constraint (EC).</strong> At any moment, the agent should only consider <em>epistemically</em> possible worlds, i.e. worlds that are consistent with all the knowledge the agent has so far gained at that moment.</p>
+</blockquote>
+
+<p>Also, let $n_k$ stand for the number of people chosen at stage $k$. Thus,</p>
+
+\[n_k = \begin{cases}
+1 &amp; k = 0 \\
+9 \cdot 10^{k-1} &amp; k \geq 1
+\end{cases}\]
+
+<h2 id="finite-population">Finite population</h2>
+
+<p>Let us first change the setting and assume that there are 100 participants. The game halts automatically once there is no remaining participants. Thus there is no game after stage 2.</p>
+
+<h3 id="case-1">Case 1</h3>
+
+<p>At the beginning of the game, Jones should put his chance of being killed at <strong>71/600</strong>. This is a simple mathematical problem.</p>
+
+\[\begin{align}
+P(\text{dies}) &amp;= \sum^{2}_{k = 0}P(\text{dies at stage $k$})\\
+&amp;= \left( \frac{1}{100}\cdot \frac{1}{6} \right) \\
+&amp;+ \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{9}{99}\cdot\frac{1}{6} \right) \\
+&amp;+ \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{90}{99}\cdot\frac{5}{6} \right)\left( \frac{90}{90}\cdot\frac{1}{6} \right) \\
+&amp;= \frac{71}{600} \approx 0.12
+\end{align}\]
+
+<h3 id="case-2">Case 2</h3>
+
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage. In this case, Jones should update his chance of being killed at <strong>1/6</strong>:</p>
+
+\[\begin{align}
+&amp;P(\text{chosen}) = \frac{1}{100} + \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{9}{99} \right) + \left( \frac{99}{100}\cdot \frac{5}{6} \right)\left( \frac{90}{99}\cdot\frac{5}{6} \right)\left( \frac{90}{90} \right) \\
+&amp;\phantom{P(\text{chosen})} = \frac{71}{100} \\\\
+&amp;P(\text{dies} \mid \text{chosen}) = \frac{P(\text{dies} \cap \text{chosen})}{P(\text{chosen})} = \frac{P(\text{dies})}{P(\text{chosen})} = \frac{71/600}{71/100} = \frac{1}{6}
+\end{align}\]
+
+<p>Note that <strong>EC</strong> is implicitly used to justify using the testimony from a time traveler for conditional update. Note also that the time traveler stands in for Leslie’s original setup, in which Jones finds himself in the room. The time traveler merely delivers this information as testimony rather than as self-locating evidence.</p>
+
+<p>Where, then, does the 90%-intuition go wrong? For every participant, we have:</p>
+
+\[\begin{gather}
+P(\text{dies}) = \frac{\mathbb{E}[\text{#dead}]}{100}, \quad P(\text{chosen}) = \frac{\mathbb{E}[\text{#chosen}]}{100} \\\\
+P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]}
+\end{gather}\]
+
+<p>Also, for each possible world $W$,</p>
+
+\[P(W \cap \text{chosen}) = P(W) \cdot \frac{\text{#chosen}(W)}{100}\]
+
+<p>Hence,</p>
+
+\[P(W \mid \text{chosen}) = \frac{P(W)\cdot \text{#chosen}(W)}{\mathbb{E}[\text{#chosen}]}\]
+
+<p>That is, from a chosen participant’s point of view, each world is weighted by its probability <em>times its chosen population</em>. There are four possible worlds:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">World</th>
+      <th style="text-align: left">Outcome</th>
+      <th style="text-align: center">$P(W)$</th>
+      <th style="text-align: center">$\text{#chosen}(W)$</th>
+      <th style="text-align: center">$\text{#dead}(W)$</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">$W_0$</td>
+      <td style="text-align: left">six at stage 0</td>
+      <td style="text-align: center">$\frac{1}{6}$</td>
+      <td style="text-align: center">1</td>
+      <td style="text-align: center">1</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$W_1$</td>
+      <td style="text-align: left">six at stage 1</td>
+      <td style="text-align: center">$\frac{5}{36}$</td>
+      <td style="text-align: center">10</td>
+      <td style="text-align: center">9</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$W_2$</td>
+      <td style="text-align: left">six at stage 2</td>
+      <td style="text-align: center">$\frac{25}{216}$</td>
+      <td style="text-align: center">100</td>
+      <td style="text-align: center">90</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$W_{\text{none}}$</td>
+      <td style="text-align: left">no six at all</td>
+      <td style="text-align: center">$\frac{125}{216}$</td>
+      <td style="text-align: center">100</td>
+      <td style="text-align: center">0</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>This gives $\mathbb{E}[\text{#dead}] = \frac{2556}{216}$ and $\mathbb{E}[\text{#chosen}] = \frac{15336}{216}$, and everything checks out:</p>
+
+\[P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]} = \frac{1}{6}\]
+
+<p>Note that the 90%-intuition is incorrect in this case, because 90%-intuition only refers to <em>worlds in which the game halts by a six</em>, i.e. $W_1$ and $W_2$. What it overlooks is $W_{\text{none}}$, the world in which the game runs out and nobody dies. Yet for a chosen participant, $W_{\text{none}}$ is <em>the most probable</em> world. Generally, with population of $10^N$, we have:</p>
+
+\[\begin{align}
+P_N(\text{dies} \mid \text{chosen}) &amp;= \frac{\sum_{k=0}^{N} \left(\frac{5}{6}\right)^{k} \cdot \frac{1}{6} \cdot n_k}{\sum_{k=0}^{N} \left(\frac{5}{6}\right)^{k} \cdot n_k} = \frac{1}{6} \\\\
+P_N(W_{\text{none}} \mid \text{chosen}) &amp;= \frac{\left(\frac{5}{6}\right)^{N+1} \cdot 10^N}{\sum_{k=0}^{N}\left(\frac{5}{6}\right)^{k} n_k} \xrightarrow{N \to \infty} \frac{22}{27} \approx 0.81
+\end{align}\]
+
+<h3 id="case-3">Case 3</h3>
+
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage, <em>and also that the game halts by killing.</em> In this case, the time traveler eradicates $W_{\text{none}}$ from Jones’ consideration (note again the use of <strong>EC</strong> here), making the 90%-intuition now valid. Jones should thus update his chance of being killed at approximately <strong>9/10</strong>. Only “approximately”, because of the $W_0$ case; actual calculation yields:</p>
+
+\[P(\text{dies} \mid \text{chosen} \cap \lnot W_{\text{none}}) = \frac{2556}{36 + 300 + 2500} = 0.9012...\]
+
+<h2 id="infinite-population">Infinite population</h2>
+
+<p>Now there are infinitely many participants, and the game does not halt unless a die lands on six. So it is <em>almost certain</em> that the game halts. Since there is no countably additive uniform distribution on a countably infinite set, random selection from an infinite group cannot be taken literally. This will lead to an indeterminacy in case 4.</p>
+
+<h3 id="case-4">Case 4</h3>
+
+<p>At the beginning of the game, Jones should put his chance of being killed at <strong>0</strong>, because it is <em>almost certain</em> that he will not be chosen. Indeed,</p>
+
+\[P(\text{chosen}) = \frac{1}{10^N}\sum_{k=0}^{N}\left(\frac{5}{6}\right)^{k} n_k \to 0.\]
+
+<h3 id="case-5">Case 5</h3>
+
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage. In this case, Jones should update his chance of being killed at <strong>1/6</strong>. It would be easier to explain this in contrast with Case 6, so let me proceed on.</p>
+
+<h3 id="case-6">Case 6</h3>
+
+<p>Right before the game begins, a time traveler from the future tells Jones that he gets selected at some stage, <em>and that the game eventually halts</em>. In this case, Jones should update his chance of being killed at <strong>9/10</strong>.</p>
+
+<p>Why do Case 5 and Case 6 differ? The difference consists in whether the time traveler eradicates $W_{\text{none}}$ for Jones. In the infinite case, $W_{\text{none}}$ is a world in which the game proceeds for eternity. Of course, the probability of such case is $\lim_{k \to infty}(5/6)^k = 0$. This may tempt one to ignore $W_{\text{none}}$ altogether for the infinite case.</p>
+
+<p>However, recall from the table in Case 2: although $P(W_{\text{none}}) = 0$, <strong>we also have</strong> $\text{#chosen}(W) = \infty$. Thus, we have the classic $0 \times \infty$ situation. In such case, we must not cavalierly disregard this term. Indeed, attention to $W_{\text{none}}$ is what makes the difference between Case 5 and Case 6.</p>
+
+<p>Recall that in Case 2, the probability of Jones’ dying was $1/6$ because $W_{\text{none}}$ was a live option. When $W_{\text{none}}$ is removed from a live option by <strong>EC</strong>, the probability increases to $9/10$. It is now evident that the former case corresopnds to the original Leslie setup, in which Jones finds himself in the room, but does not know whether he is located in a world in which the game would continue eternally. This mirrors Case 2, and thus it is rational for Jones to set his chance at $1/6$. However, if a time traveler tells Jones that he is not in an eternally-running game, that he should set his chance at $9/10$.</p>
+
+<p>The force for this conclusion can be strengthened by considering supertask situations. Assume that this game takes place in a suitable Malament-Hogarth spacetime so that the game is always finished after time $t$. Suppose that Jones finds himself in the room, and besides him is a time traveler who is from a future $&gt; t$. There are three scenarios possible, each of which updates Jones’ chance of being killed differently.</p>
+
+<ol>
+  <li>The time traveler testifies nothing ⇒ 1/6</li>
+  <li>The time traveler testifies that the game has resulted in killing ⇒ 9/10</li>
+  <li>The time traveler testifies that the game has resulted in no killing ⇒ 0</li>
+</ol>
+
+<p>And the striking fact is that, once Jones finds himself in the room, the possibility of 3 is no longer zero. Recall that the limit of $P_N(W_{\text{none}} \mid \text{chosen})$ was $22/27$. This limit bears real weight on the infinite case. That is, <strong>once Jones finds himself in the room, the possibility that the game will run eternally is 22/27</strong>.</p>
+
+<p>This may seem strikingly counterintuitive, but because the prior probability of Jones being selected from an infinte population is $0$, the realization of this prior can update a zero-possibility posterior to a nonzero-possibility posterior. And indeed, this is consistent with the Malament-Hogarth tripartite as follows:</p>
+
+\[P(\text{dies} \mid \text{chosen}) = \frac{5}{27}\cdot\frac{9}{10} + \frac{22}{27}\cdot 0 = \frac{1}{6}\]
+
+<p>I hope that this puts a satisfatory resolution to the puzzle.</p>
+
+<hr />
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1">
+      <p>John Leslie, <em>The End of the World: The Science and Ethics of Human Extinction</em> (1996). <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
     <div class="post fade-in-section" data-lang="ko" style="display: none">
       <h1 class="post-title">
         <a href="/2026/10/27/lawvere"> 로비어 정리: 칸토어, 러셀, 튜링, 타르스키, 괴델의 일반화 </a>
@@ -1844,59 +2059,6 @@ E_z &amp; B_y &amp; -B_x &amp; 0 \\
 <p>그러나 우주 검열 가설의 경우에는 — 적어도 필자의 직관으로는 — <strong>아무리</strong> 반례가 많이 등장하더라도 끊임없이 수정이 가해질지언정 결코 완전히 기각되지는 않을 것으로 생각된다. 그리고 만약 이 직관을 인정한다면, 우주 검열 가설의 문제는 더 이상 이 가설이 참이냐 아니냐의 문제가 아닌 것으로 보인다. 우주 검열 가설은 <strong>선험적(a priori)으로 참이어야만 한다.</strong> 왜냐하면 우주 검열 가설은 인과율의 우주론적 형식화와 다름이 없으며, 인과율은 물리학적 탐구를 가능하게 하는 <strong>초월론적 조건</strong>에 다름 아니기 때문이다. 그러므로 우리가 해야 하는 일은 우주 검열 가설이 참이 <strong>되도록</strong> 하는 조건을 명확하게 규정하는 것이다.</p>
 
 <p>따라서 물리학자들이 앞으로 발견될 반례에 대해 우주 검열 가설을 기각하기보다 우주 검열 가설을 완화하는 방식으로 대응하리라는 생각은, 마치 칸트주의자들이 비유클리드 기하학이라는 “반례”에 대해 시공간의 선험적 직관 형식을 기각하기보다 이 직관 형식의 경직성을 완화하는 방식으로 대응했던 것과 궤를 같이하는 것이 아닐까? 이는 철학사와 과학사의 흥미로운 교차점이 될 수 있다고 필자는 생각한다.</p>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="en" style="display: none">
-      <h1 class="post-title">
-        <a href="/2026/10/17/cch/en"> On the Transcendental Nature of the Cosmic Censorship Hypothesis </a>
-      </h1>
-    <span class="post-date">
-      17 Oct 2026
-      <a class="pdf-export" href="/2026/10/17/cch/en?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/philosophy/'">
-        Philosophy
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/physics/'">
-        Physics
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/essay/'">
-        Essay
-      </div>
-      
-    </div>
-     <p>To put it very briefly, the <strong>cosmic censorship hypothesis</strong> is the principle that the observable universe obeys causality.</p>
-
-<p>Observability here is meant in the relativistic sense: a point in spacetime is observable if a light signal emitted from it can be observed after a sufficient amount of time. For instance, the Andromeda Galaxy is observable — since it lies 2.5 million light-years from Earth, a light signal emitted from Andromeda will be observed 2.5 million years later — whereas the interior of a black hole’s “event horizon” is not. A light signal emitted inside the event horizon gets “sucked” into the singularity.</p>
-
-<p>The reason the paragraph above is only a “very brief” introduction is that defining, with mathematical and formal rigor, what observability and causality mean has turned out to be a ridiculously difficult task. This work was carried out by Hawking, Ellis, Wald, and others, and it goes roughly as follows. (Feel free to skip it.)</p>
-
-<blockquote>
-  <p>Given a spacetime $(M, g)$, if there exists an open set $\tilde V$ in $\tilde M$ containing $\overline{J^-(\mathscr{I}^+) \cap M}$ such that $(\tilde V, \tilde g)$ is globally hyperbolic, we say that $(M, g)$ is strongly asymptotically predictable.</p>
-
-  <p><strong>Conjecture.</strong> For nonsingular, asymptotically flat initial data $(\Sigma, h, K)$ with suitable matter fields (e.g. no matter with infinite or negative energy), the maximal Cauchy development $(M, g)$ is strongly asymptotically predictable.</p>
-</blockquote>
-
-<p>But a counterexample to this conjecture was found by Christodoulou. Conclusion: the cosmic censorship hypothesis is false.</p>
-
-<p>…Of course, the discussion could hardly have ended there. Physicists, Christodoulou himself among them, pointed out that this counterexample universe is extremely unstable. Perhaps, by adding a sufficiently strong stability condition, the cosmic censorship hypothesis can still be made to hold.</p>
-
-<p>Here, though, we might imagine a possible future. Suppose a version of the hypothesis with stability condition A is proposed, and later some physicist finds a counterexample that satisfies even A. Would the cosmic censorship hypothesis then, at last, be rejected?</p>
-
-<p>I don’t think so. A new version with stability condition B would probably be proposed instead. And if a counterexample satisfying even B were soon found? Then a version with stability condition C would be proposed, and so on and so forth…</p>
-
-<p>This is clearly different from how we treat other scientific theories. Ordinarily, when counterexamples to a theory (e.g. phlogiston theory) are found, the theory is at first loosened or modified to accommodate them (phlogiston with negative mass), but once too many counterexamples pile up, the old theory is rejected and a new one (oxygen theory) is adopted.</p>
-
-<p>In the case of the cosmic censorship hypothesis, however — at least by my intuition — <strong>no matter how many</strong> counterexamples arise, it would be revised again and again but never rejected outright. And if we grant this intuition, the question about the cosmic censorship hypothesis no longer seems to be whether it is true or false. The cosmic censorship hypothesis <strong>must be true a priori.</strong> For the hypothesis is nothing other than the cosmological formalization of causality, and causality is nothing other than a <strong>transcendental condition</strong> that makes physical inquiry possible. What we must do, then, is to specify precisely the conditions under which the cosmic censorship hypothesis <strong>comes out</strong> true.</p>
-
-<p>So might not the expectation that physicists will respond to future counterexamples by relaxing the hypothesis rather than rejecting it run parallel to the way Kantians responded to the “counterexample” of non-Euclidean geometry by relaxing the rigidity of the pure form of spatiotemporal intuition rather than rejecting it? I think this could be an interesting case where the history of philosophy and the history of science intersect.</p>
 
   </div>
   <div style="margin-bottom: 6em"></div>
