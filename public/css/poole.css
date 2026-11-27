@@ -62,11 +62,12 @@ mjx-container {
   font-display: swap;
 }
 
+/* Any bold text (600 and up: headings, strong, b, dt, ...) uses the SemiBold cut */
 @font-face {
   font-family: "Eulyoo1945";
   src: url("./woff2/Eulyoo1945-SemiBold.woff2") format("woff2"),
     url("./woff2/Eulyoo1945-SemiBold.woff") format("woff");
-  font-weight: bold;
+  font-weight: 600 900;
   font-style: normal;
   font-display: swap;
 }
@@ -81,25 +82,25 @@ html,
 body {
   margin: 0;
   padding: 0;
+  -webkit-font-smoothing: auto;
+  -moz-osx-font-smoothing: auto;
 }
 
 html {
-  font-family: "Pretendard Variable", sans-serif;
-  font-size: 16px;
+  font-family: "Eulyoo1945", serif;
+  font-size: 18.5px;
   line-height: 1.9;
 }
 @media (min-width: 38em) {
   html {
-    font-size: 17px;
-    line-height: 1.95;
+    font-size: 18.5px;
+    line-height: 1.9;
   }
 }
 
 body {
   color: #313131;
   background-color: #fff;
-  -webkit-text-size-adjust: 100%;
-  -ms-text-size-adjust: 100%;
 }
 
 /* No `:visited` state is required by default (browsers will use `a`) */
@@ -157,6 +158,14 @@ h6 {
 p {
   margin-top: 0;
   margin-bottom: 1.2rem;
+}
+
+.post p,
+.post li,
+.page p,
+.page li {
+  text-align: justify;
+  hyphens: auto;
 }
 
 strong {

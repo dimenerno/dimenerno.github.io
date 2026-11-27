@@ -71,36 +71,36 @@ Where, then, does the 90%-intuition go wrong? For every participant, we have
 
 $$
 \begin{gather}
-P(\text{dies}) = \frac{\mathbb{E}[\text{#dead}]}{100}, \quad P(\text{chosen}) = \frac{\mathbb{E}[\text{#chosen}]}{100}, \\\\
-P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]}.
+P(\text{dies}) = \frac{\mathbb{E}[\text{\#dead}]}{100}, \quad P(\text{chosen}) = \frac{\mathbb{E}[\text{\#chosen}]}{100}, \\\\
+P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{\#dead}]}{\mathbb{E}[\text{\#chosen}]}.
 \end{gather}
 $$
 
 Also, for each possible world $W$,
 
 $$
-P(W \cap \text{chosen}) = P(W) \cdot \frac{\text{#chosen}(W)}{100}.
+P(W \cap \text{chosen}) = P(W) \cdot \frac{\text{\#chosen}(W)}{100}.
 $$
 
 Hence,
 
 $$
-P(W \mid \text{chosen}) = \frac{P(W)\cdot \text{#chosen}(W)}{\mathbb{E}[\text{#chosen}]}.
+P(W \mid \text{chosen}) = \frac{P(W)\cdot \text{\#chosen}(W)}{\mathbb{E}[\text{\#chosen}]}.
 $$
 
 That is, from a chosen participant's point of view, each world is weighted by its probability *times its chosen population*. There are four possible worlds:
 
-| World | Outcome | $P(W)$ | $\text{#chosen}(W)$ | $\text{#dead}(W)$ |
+| World | Outcome | $P(W)$ | $\text{\\#chosen}(W)$ | $\text{\\#dead}(W)$ |
 |:---:|:---|:---:|:---:|:---:|
 | $W_0$ | six at stage 0 | $\frac{1}{6}$ | 1 | 1 |
 | $W_1$ | six at stage 1 | $\frac{5}{36}$ | 10 | 9 |
 | $W_2$ | six at stage 2 | $\frac{25}{216}$ | 100 | 90 |
 | $W_{\text{none}}$ | no six at all | $\frac{125}{216}$ | 100 | 0 |
 
-This gives $\mathbb{E}[\text{#dead}] = \frac{2556}{216}$ and $\mathbb{E}[\text{#chosen}] = \frac{15336}{216}$, and everything checks out:
+This gives $\mathbb{E}[\text{\\#dead}] = \frac{2556}{216}$ and $\mathbb{E}[\text{\\#chosen}] = \frac{15336}{216}$, and everything checks out:
 
 $$
-P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]} = \frac{1}{6}.
+P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{\#dead}]}{\mathbb{E}[\text{\#chosen}]} = \frac{1}{6}.
 $$
 
 Note that the 90%-intuition is incorrect in this case, because the 90%-intuition refers only to *worlds in which the game halts by a six*, i.e. $W_1$ and $W_2$. What it overlooks is $W_{\text{none}}$, the world in which the game runs out and nobody dies. Yet for a chosen participant, $W_{\text{none}}$ is *the most probable* world. In general, with a population of $10^N$, we have
@@ -142,7 +142,7 @@ Right before the game begins, a time traveler from the future tells Jones that h
 
 Why do Case 5 and Case 6 differ? The difference lies in whether the time traveler eliminates $W_{\text{none}}$ for Jones. In the infinite case, $W_{\text{none}}$ is a world in which the game proceeds for eternity. Of course, the probability of such a case is $\lim_{k \to \infty}(5/6)^k = 0$. This may tempt one to ignore $W_{\text{none}}$ altogether in the infinite case.
 
-But recall the table in Case 2. In its infinite limit, although $P(W_{\text{none}})$ would be $0$, we also would have $\text{#chosen}(W_{\text{none}}) = \infty$. Thus we have a $0 \cdot \infty$ situation. In such a case, we cannot simply ignore the term.
+But recall the table in Case 2. In its infinite limit, although $P(W_{\text{none}})$ would be $0$, we also would have $\text{\\#chosen}(W_{\text{none}}) = \infty$. Thus we have a $0 \cdot \infty$ situation. In such a case, we cannot simply ignore the term.
 
 In Case 2, the probability of Jones's dying was $1/6$ because $W_{\text{none}}$ was a live option. When $W_{\text{none}}$ is removed as a live option by **EC**, the probability increases to $9/10$. The case where $W_{\text{none}}$ is live corresponds to Leslie's original setup. Jones finds himself in the room but does not know whether he is located in a world in which the game would continue eternally. This mirrors Case 2, and thus it is rational for Jones to set his chance at $1/6$. However, if a time traveler tells Jones that he is not in an eternally running game, then he should set his chance at $9/10$, mirroring Case 3.
 

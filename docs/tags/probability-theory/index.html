@@ -104,9 +104,19 @@
           ["$", "$"],
           ["\\(", "\\)"],
         ],
+        macros: {
+          // MathJax 4 draws \models as the tiny U+22A7; render it as the full-size ⊨ like LaTeX does
+          models: "\\vDash",
+        },
+      },
+      output: {
+        font: "mathjax-tex", // classic TeX font from MathJax 3 (the v4 default draws a small \vDash)
+        displayOverflow: "linebreak", // break long display equations to fit the column
+        linebreaks: { inline: true, width: "100%" }, // let inline math wrap with the text
       },
       svg: {
         fontCache: "global",
+        scale: 0.9,
       },
     };
   </script>
@@ -114,7 +124,7 @@
     type="text/javascript"
     id="MathJax-script"
     async
-    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"
+    src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-svg-nofont.js"
   ></script>
 
   

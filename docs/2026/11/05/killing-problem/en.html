@@ -104,9 +104,19 @@
           ["$", "$"],
           ["\\(", "\\)"],
         ],
+        macros: {
+          // MathJax 4 draws \models as the tiny U+22A7; render it as the full-size ⊨ like LaTeX does
+          models: "\\vDash",
+        },
+      },
+      output: {
+        font: "mathjax-tex", // classic TeX font from MathJax 3 (the v4 default draws a small \vDash)
+        displayOverflow: "linebreak", // break long display equations to fit the column
+        linebreaks: { inline: true, width: "100%" }, // let inline math wrap with the text
       },
       svg: {
         fontCache: "global",
+        scale: 0.9,
       },
     };
   </script>
@@ -114,7 +124,7 @@
     type="text/javascript"
     id="MathJax-script"
     async
-    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"
+    src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-svg-nofont.js"
   ></script>
 
   
@@ -439,17 +449,17 @@ P(\text{dies}) &amp;= \sum^{2}_{k = 0}P(\text{dies at stage $k$})\\
 <p>Where, then, does the 90%-intuition go wrong? For every participant, we have</p>
 
 \[\begin{gather}
-P(\text{dies}) = \frac{\mathbb{E}[\text{#dead}]}{100}, \quad P(\text{chosen}) = \frac{\mathbb{E}[\text{#chosen}]}{100}, \\\\
-P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]}.
+P(\text{dies}) = \frac{\mathbb{E}[\text{\#dead}]}{100}, \quad P(\text{chosen}) = \frac{\mathbb{E}[\text{\#chosen}]}{100}, \\\\
+P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{\#dead}]}{\mathbb{E}[\text{\#chosen}]}.
 \end{gather}\]
 
 <p>Also, for each possible world $W$,</p>
 
-\[P(W \cap \text{chosen}) = P(W) \cdot \frac{\text{#chosen}(W)}{100}.\]
+\[P(W \cap \text{chosen}) = P(W) \cdot \frac{\text{\#chosen}(W)}{100}.\]
 
 <p>Hence,</p>
 
-\[P(W \mid \text{chosen}) = \frac{P(W)\cdot \text{#chosen}(W)}{\mathbb{E}[\text{#chosen}]}.\]
+\[P(W \mid \text{chosen}) = \frac{P(W)\cdot \text{\#chosen}(W)}{\mathbb{E}[\text{\#chosen}]}.\]
 
 <p>That is, from a chosen participant’s point of view, each world is weighted by its probability <em>times its chosen population</em>. There are four possible worlds:</p>
 
@@ -459,8 +469,8 @@ P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\
       <th style="text-align: center">World</th>
       <th style="text-align: left">Outcome</th>
       <th style="text-align: center">$P(W)$</th>
-      <th style="text-align: center">$\text{#chosen}(W)$</th>
-      <th style="text-align: center">$\text{#dead}(W)$</th>
+      <th style="text-align: center">$\text{\#chosen}(W)$</th>
+      <th style="text-align: center">$\text{\#dead}(W)$</th>
     </tr>
   </thead>
   <tbody>
@@ -495,9 +505,9 @@ P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\
   </tbody>
 </table>
 
-<p>This gives $\mathbb{E}[\text{#dead}] = \frac{2556}{216}$ and $\mathbb{E}[\text{#chosen}] = \frac{15336}{216}$, and everything checks out:</p>
+<p>This gives $\mathbb{E}[\text{\#dead}] = \frac{2556}{216}$ and $\mathbb{E}[\text{\#chosen}] = \frac{15336}{216}$, and everything checks out:</p>
 
-\[P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{#dead}]}{\mathbb{E}[\text{#chosen}]} = \frac{1}{6}.\]
+\[P(\text{dies} \mid \text{chosen}) = \frac{\mathbb{E}[\text{\#dead}]}{\mathbb{E}[\text{\#chosen}]} = \frac{1}{6}.\]
 
 <p>Note that the 90%-intuition is incorrect in this case, because the 90%-intuition refers only to <em>worlds in which the game halts by a six</em>, i.e. $W_1$ and $W_2$. What it overlooks is $W_{\text{none}}$, the world in which the game runs out and nobody dies. Yet for a chosen participant, $W_{\text{none}}$ is <em>the most probable</em> world. In general, with a population of $10^N$, we have</p>
 
@@ -532,7 +542,7 @@ P_N(W_{\text{none}} \mid \text{chosen}) &amp;= \frac{\left(\frac{5}{6}\right)^{N
 
 <p>Why do Case 5 and Case 6 differ? The difference lies in whether the time traveler eliminates $W_{\text{none}}$ for Jones. In the infinite case, $W_{\text{none}}$ is a world in which the game proceeds for eternity. Of course, the probability of such a case is $\lim_{k \to \infty}(5/6)^k = 0$. This may tempt one to ignore $W_{\text{none}}$ altogether in the infinite case.</p>
 
-<p>But recall the table in Case 2. In its infinite limit, although $P(W_{\text{none}})$ would be $0$, we also would have $\text{#chosen}(W_{\text{none}}) = \infty$. Thus we have a $0 \cdot \infty$ situation. In such a case, we cannot simply ignore the term.</p>
+<p>But recall the table in Case 2. In its infinite limit, although $P(W_{\text{none}})$ would be $0$, we also would have $\text{\#chosen}(W_{\text{none}}) = \infty$. Thus we have a $0 \cdot \infty$ situation. In such a case, we cannot simply ignore the term.</p>
 
 <p>In Case 2, the probability of Jones’s dying was $1/6$ because $W_{\text{none}}$ was a live option. When $W_{\text{none}}$ is removed as a live option by <strong>EC</strong>, the probability increases to $9/10$. The case where $W_{\text{none}}$ is live corresponds to Leslie’s original setup. Jones finds himself in the room but does not know whether he is located in a world in which the game would continue eternally. This mirrors Case 2, and thus it is rational for Jones to set his chance at $1/6$. However, if a time traveler tells Jones that he is not in an eternally running game, then he should set his chance at $9/10$, mirroring Case 3.</p>
 
