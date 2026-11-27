@@ -59,6 +59,21 @@ title-en: Main
     .spacer {
       height: 100vh;
     }
+
+    /* Recolor the black line art of the banners to the text color:
+       "lighten" turns anything darker than --text into --text and leaves
+       the lighter page background untouched. */
+    .banner-ink {
+      position: relative;
+    }
+    .banner-ink::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-color: var(--text);
+      mix-blend-mode: lighten;
+      pointer-events: none;
+    }
   </style>
 </head>
 
@@ -78,9 +93,10 @@ title-en: Main
     display: flex;
     z-index: -1;
     justify-content: center;
+    background-color: var(--bg); /* backdrop so the banners' white blends into the page color */
   "
 >
-  <div style="margin: auto">
+  <div class="banner-ink" style="margin: auto">
     <img
       class="fade-rise-1 lang-ko"
       src="/public/banner.png"

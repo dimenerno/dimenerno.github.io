@@ -35,9 +35,27 @@
 /* Prevent scroll on narrow devices */
 
 :root {
-  --slate: #b0b2b9;
-  --lighter-slate: #d3d5dd;
-  --lightest-slate: #eff1f5;
+  /* Warm beige palette */
+  --bg: #fffffe; /* page background (warm paper) */
+  --bg-raised: #ffffff; /* inputs, toggle button */
+  --fill: #f8f5ee; /* code, tables, message boxes */
+  --fill-strong: #f1ece2; /* tag hover, hairlines */
+  --border: #ece6db;
+  --border-strong: #e2d9c8; /* blockquote bar, focused input */
+  --text: #433c34; /* body and headings */
+  --text-soft: #7a7064; /* secondary text */
+  --text-muted: #a89d8c; /* dates, captions */
+  --text-faint: #d6cdbf;
+  --link: #a8683a; /* warm brown links */
+  --quote-bg: #f9f9f5; /* blockquote background */
+  --quote-bar: #e8dfcf; /* blockquote left bar */
+  --sidebar-bg: #2b2620;
+  --sidebar-text: #fdf9f0;
+
+  /* Existing names, now warm */
+  --slate: #bbb1a0;
+  --lighter-slate: #e7dfd2;
+  --lightest-slate: #f6f2ea;
 }
 
 
@@ -48,7 +66,7 @@ h3,
 h4,
 h5,
 h6 {
-  color: #313131;
+  color: var(--text);
   letter-spacing: -0.025rem;
   word-break: keep-all;
 }
@@ -100,11 +118,12 @@ h6 {
   padding-top: 1rem;
   padding-bottom: 1rem;
   margin-bottom: 3rem;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid var(--border);
 }
 .masthead-title {
   margin-top: 0;
   margin-bottom: 0;
+  font-size: 1.05rem;
 }
 .masthead-title a {
 }
@@ -149,8 +168,8 @@ h6 {
   visibility: hidden;
   overflow-y: auto;
   font-size: 0.875rem; /* 15px */
-  color: rgba(255, 255, 255, 0.6);
-  background-color: #202020;
+  color: rgba(253, 249, 240, 0.6);
+  background-color: var(--sidebar-bg);
   -webkit-transition: all 0.3s ease-in-out;
   transition: all 0.3s ease-in-out;
 }
@@ -163,7 +182,7 @@ h6 {
 /* Sidebar content */
 .sidebar a {
   font-weight: normal;
-  color: #fff;
+  color: var(--sidebar-text);
 }
 .sidebar-item {
   padding: 1rem;
@@ -216,8 +235,8 @@ a.sidebar-nav-item:focus {
   display: flex;
   align-items: center;
   padding: 0.25rem 0.75rem;
-  color: #505050;
-  background-color: #fff;
+  color: var(--text-soft);
+  background-color: var(--bg);
   border-radius: 0.25rem;
   cursor: pointer;
 }
@@ -310,7 +329,7 @@ a.sidebar-nav-item:focus {
 .page-title,
 .post-title,
 .post-title a {
-  color: #303030;
+  color: var(--text);
 }
 .page-title,
 .post-title {
@@ -343,14 +362,14 @@ a.sidebar-nav-item:focus {
 }
 
 .tag:hover {
-  background-color: #e3e5ea;
+  background-color: var(--fill-strong);
 }
 
 /* Related posts */
 .related {
   padding-top: 2rem;
   padding-bottom: 2rem;
-  border-top: 1px solid #eee;
+  border-top: 1px solid var(--border);
 }
 .related-posts {
   padding-left: 0;
@@ -361,10 +380,10 @@ a.sidebar-nav-item:focus {
 }
 .related-posts li small {
   font-size: 75%;
-  color: #999;
+  color: var(--text-muted);
 }
 .related-posts li a:hover {
-  color: #268bd2;
+  color: var(--link);
   text-decoration: none;
 }
 .related-posts li a:hover small {
@@ -382,7 +401,7 @@ a.sidebar-nav-item:focus {
   overflow: hidden; /* clearfix */
   margin-left: -1rem;
   margin-right: -1rem;
-  color: #ccc;
+  color: var(--text-faint);
   text-align: center;
 }
 
@@ -390,7 +409,7 @@ a.sidebar-nav-item:focus {
 .pagination-item {
   display: block;
   padding: 1rem;
-  border: 1px solid #eee;
+  border: 1px solid var(--border);
 }
 .pagination-item:first-child {
   margin-bottom: -1px;
@@ -398,7 +417,7 @@ a.sidebar-nav-item:focus {
 
 /* Only provide a hover state for linked pagination items */
 a.pagination-item:hover {
-  background-color: #f5f5f5;
+  background-color: var(--fill);
 }
 
 @media (min-width: 30em) {
@@ -561,7 +580,7 @@ a.pagination-item:hover {
   transform: translateX(0);
 }
 .sidebar-overlay #sidebar-checkbox:checked ~ .sidebar-toggle {
-  box-shadow: 0 0 0 0.25rem #fff;
+  box-shadow: 0 0 0 0.25rem var(--bg);
 }
 .sidebar-overlay #sidebar-checkbox:checked ~ .sidebar {
   box-shadow: 0.25rem 0 0.5rem rgba(0, 0, 0, 0.1);
@@ -579,7 +598,7 @@ a.pagination-item:hover {
   font-size: 0.75rem;
   color: var(--slate);
   background: none;
-  border: 1px solid #ddd;
+  border: 1px solid var(--border-strong);
   border-radius: 10px;
   cursor: pointer;
   vertical-align: middle;
@@ -589,8 +608,8 @@ a.pagination-item:hover {
 }
 .pdf-export:hover,
 .pdf-export:focus {
-  color: #303030;
-  border-color: #9ea0a3;
+  color: var(--text);
+  border-color: var(--slate);
   text-decoration: none;
 }
 

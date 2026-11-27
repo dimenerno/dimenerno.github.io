@@ -19,7 +19,7 @@
     .answer {
       display: none;
       margin-top: 10px;
-      color: #333;
+      color: var(--text);
     }
   </style>
 
@@ -56,7 +56,7 @@
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: #e7e8eb;
+    background-color: var(--border-strong);
     transition: 0.4s;
     border-radius: 24px;
   }
@@ -74,7 +74,7 @@
   }
 
   .switch input:checked + .slider {
-    background-color: #2e2e2e;
+    background-color: var(--text);
   }
 
   .switch input:checked + .slider::before {
@@ -173,14 +173,15 @@
     /* 검색 입력창 */
     #search-input {
       padding: 6px 12px;
+      font-family: inherit; /* use the site font (form fields don't inherit it by default) */
       font-size: 15px;
-      border: 1px solid #eee;
+      border: 1px solid var(--border);
       border-radius: 20px;
       outline: none;
       transition: all 0.2s ease-in-out;
       width: 90%;
       max-width: 240px;
-      background-color: #fefefe;
+      background-color: var(--bg-raised);
     }
 
     #search-input::placeholder {
@@ -189,8 +190,8 @@
 
     /* 입력창 포커스 시 */
     #search-input:focus {
-      border-color: #9ea0a3;
-      background-color: white;
+      border-color: var(--border-strong);
+      background-color: var(--bg-raised);
     }
 
     @media (max-width: 600px) {
@@ -292,7 +293,7 @@
 
   <div class="sidebar-item">
     <p>&copy; 2026. All rights reserved.</p>
-    <p style="color: #202020">
+    <p style="color: var(--sidebar-bg)">
       &copy; 2026. 디멘 reserved by 곰댕.
     </p>
   </div>
