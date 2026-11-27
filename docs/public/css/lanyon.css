@@ -596,7 +596,7 @@ a.pagination-item:hover {
 
 /* Print / Save as PDF: show only the article */
 @page {
-  margin: 2cm 2cm;
+  margin: 3cm 3cm;
 }
 
 @media print {
@@ -610,10 +610,58 @@ a.pagination-item:hover {
     display: none !important;
   }
 
+  /* Compact typography for PDF */
   html,
   body {
     background: white;
-    font-size: 11pt;
+    font-size: 10pt;
+    line-height: 1.6;
+  }
+
+  p,
+  ul,
+  ol,
+  dl,
+  blockquote,
+  pre,
+  table {
+    margin-bottom: 0.7em;
+  }
+
+  li + li {
+    margin-top: 0.15em;
+  }
+
+  .post-title {
+    font-size: 1.7rem;
+    margin-bottom: 0.4em;
+  }
+
+  .post-date {
+    margin-bottom: 1.2em;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+    margin-top: 1.4em;
+    margin-bottom: 0.6em;
+  }
+
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-size: 1.1rem;
+    margin-top: 1.2em;
+    margin-bottom: 0.5em;
+  }
+
+  mjx-container {
+    margin: 0.6em 0 !important;
+  }
+
+  mjx-container:not([display="true"]) {
+    margin: 0 !important;
   }
 
   .wrap {
