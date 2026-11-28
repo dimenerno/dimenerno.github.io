@@ -447,6 +447,321 @@
   
     <div class="post fade-in-section" data-lang="en" style="display: none">
       <h1 class="post-title">
+        <a href="/2025/11/23/euler-poincare/en"> Euler-Poincaré Theorem </a>
+      </h1>
+    <span class="post-date">
+      23 Nov 2025
+      <a class="pdf-export" href="/2025/11/23/euler-poincare/en?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/mathematics/'">
+        Mathematics
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/topology/'">
+        Topology
+      </div>
+      
+    </div>
+     <blockquote>
+  <p>This post was originally written in Korean, and has been machine translated into English. It may contain minor errors or unnatural expressions. Proofreading will be done in the near future.</p>
+</blockquote>
+
+<p>Readers may recall learning the following theorem in their youth:</p>
+
+<blockquote>
+  <p><strong>Euler’s Formula.</strong> For a convex polyhedron, let $v, e, f$ denote the number of vertices, edges, and faces, respectively. Then $v - e + f = 2$.</p>
+</blockquote>
+
+<p>For instance, in the case of a cube, $v = 8, e = 12, f = 6$, so $v - e + f = 2$ holds. The condition of convexity is crucial; if the polyhedron has “holes,” the formula does not hold. For example, in the case of the punctured prism below, $v = 16, e = 32, f = 16$, so $v - e + f = 0$.</p>
+
+<p><img src="/public/punctured-prism.png" style="width: 100%; max-width: 300px; margin: 1em auto 1.5em auto;" /></p>
+
+<p>From this, we may conjecture that the value of $v - e + f$ is determined by the topology of the shape. This is the essence of the Euler-Poincaré theorem. Before stating the theorem, let us first define the following concept:</p>
+
+<blockquote>
+  <p><strong>Definition.</strong> For a topological space $X$, the rank of the free part of the homology group $H_p(X)$ of $X$ is called the $p$th <strong>Betti number</strong> of $X$, denoted $R_p(X)$.</p>
+</blockquote>
+
+<p>While it is customary to denote this as $b_p(X)$, we adopt a different notation here as $b_p$ will be used for another purpose in this article. Since homology groups are topological invariants, Betti numbers are also topological invariants.</p>
+
+<p>For example, the homology groups of a torus are as follows:</p>
+
+<ul>
+  <li>$H_0(X) = \mathbb{Z}$</li>
+  <li>$H_1(X) = \mathbb{Z} \oplus \mathbb{Z}$</li>
+  <li>$H_2(X) = \mathbb{Z}$</li>
+</ul>
+
+<p>Thus, the 0th, 1st, and 2nd Betti numbers of the torus are 1, 2, and 1, respectively. Intuitively, Betti numbers represent the number of “holes” (see <a href="https://dimenerno.github.io/2025/11/05/simplicial-homology">previous post</a>). In particular, the 0th Betti number corresponds to the number of connected components of $K$. For instance, if two tetrahedra are considered as a single simplicial complex, the 0th Betti number of this complex is 2.</p>
+
+<blockquote>
+  <p><strong>Euler-Poincaré Theorem.</strong> For an $n$-dimensional simplicial complex $K$, let $\alpha_p \; (p \leq n)$ denote the number of $p$-simplices in $K$. Then the following holds:</p>
+
+\[\sum^n_{p = 0} (-1)^p\alpha_p = \sum^n_{p=0}(-1)^p R_p(K)\]
+</blockquote>
+
+<p>In proving this theorem, it is more natural to view $p$-chains as elements of a vector space rather than a free group, and we adopt this approach.</p>
+
+<p><strong>Proof.</strong> Let $C_p, Z_p, B_p$ denote the vector spaces of $p$-chains, cycles, and boundaries of $K$ over the field of rational numbers, respectively. Let $\lbrace  d^i_p \rbrace $ be a maximal subset of $C_p$ that does not linearly generate cycles, and let the vector space spanned by $\lbrace  d^i_p \rbrace $ be $D_p$. Then the following holds ($\oplus$ denotes the direct sum of vector spaces):</p>
+
+\[\begin{gather}
+C_p = D_p \oplus Z_p\\\\
+\alpha_p = \dim C_p = \dim D_p + \dim Z_p
+\end{gather}\]
+
+<p>For $p \leq n - 1$, let $b^i_p = \partial d^i_{p + 1}$. Let the vector space spanned by $\lbrace  b^i_p \rbrace $ be $B_p$. Since $\partial$ is a linear operator, it follows from the fact that $\lbrace  d^i_{p +1} \rbrace $ forms a basis of $D_{p + 1}$ that $\lbrace  b^i_p \rbrace $ forms a basis of $B_p$. We prove the following lemma:</p>
+
+<blockquote>
+  <p><strong>Lemma.</strong> $B_p$ contains all $p$-boundaries of $K$.</p>
+</blockquote>
+
+<p><em>Proof.</em> If $b_p$ is a $p$-boundary of $K$, then there exists some $c_{p + 1} \in C_{p + 1}$ such that $\partial c_{p + 1} = b_p$. By the relation $C_{p + 1} = D_{p + 1} \oplus Z_{p + 1}$, there exist unique $d_{p + 1} \in D_{p + 1}$ and $z_{p + 1} \in Z_{p + 1}$ such that $c_{p + 1 } = d_{p + 1} + z_{p + 1}$. Since $\partial z_{p + 1} = 0$, it follows that $\partial d_{p + 1} = b_p$. Hence, $b_p \in B_p$. □</p>
+
+<p>Let $\lbrace  z^i_p \rbrace $ be a maximal subset of $Z_p$ that does not linearly generate elements of $B_p$, and let the vector space spanned by $\lbrace  z^i_p \rbrace $ be $G_p$. By the lemma, the following holds:</p>
+
+\[\dim G_p = R_p\]
+
+<p>Thus, we have:</p>
+
+\[\begin{gather}
+Z_p = B_p \oplus G_p\\\\
+\dim Z_p = \dim B_p + \dim G_p = \dim D_{p + 1} + R_p
+\end{gather}\]
+
+<p>Combining this with earlier results, we obtain the following for $p \leq n - 1$:</p>
+
+\[\alpha_p = \dim D_{p + 1} + \dim D_p + R_p\]
+
+<p>For $p = n$, $\alpha_n = \dim D_n + R_n$, and for $p = 0$, $\alpha_0 = \dim D_1 + R_0$. Hence, we derive the following (wlog, $n$ is even):</p>
+
+\[\begin{alignat}{3}
+&amp;\alpha_n      &amp;&amp;= \;\cancel{\dim D_n} + R_p \\
+&amp;-\alpha_{n-1} &amp;&amp;= \;\cancel{-\dim D_{n}} \cancel{- \dim D_{n - 1}} - R_{n - 1} \\
+&amp;\alpha_{n-2}  &amp;&amp;= \;\cancel{\dim D_{n - 1}} \cancel{ + \dim D_{n - 2}} + R_{n - 2} \\
+&amp;&amp;\vdots \\
+&amp;-\alpha_{1}   &amp;&amp;= \;\cancel{-\dim D_{2}} \cancel{-\dim D_{1}} - R_{1} \\
+&amp;\alpha_{0}    &amp;&amp;= \;\cancel{\dim D_{1}} + R_{0} \\
+\hline
+&amp;\sum_{p = 0}^n (-1)^p \alpha_p &amp;&amp;= \;\sum_{p=0}^n (-1)^p R_p(K) \quad \blacksquare
+\end{alignat}\]
+
+<blockquote>
+  <p><strong>Definition.</strong> For a topological space $X$, the following value is called the <strong>Euler characteristic</strong>:</p>
+
+\[\xi(X) = \sum (-1)^p R_p(X)\]
+</blockquote>
+
+<p>Since Betti numbers are topological invariants, the Euler characteristic is also a topological invariant.</p>
+
+<blockquote>
+  <p><strong>Corollary.</strong> Let $v, e, f$ denote the number of vertices, edges, and faces of a polyhedron $P$, respectively. Let $X$ denote the surface of $P$ as a 2-dimensional topological space. Then the following holds:</p>
+
+\[v - e + f = \xi(X)\]
+</blockquote>
+
+<p><strong>Proof.</strong> The triangulation of a $k$-gon can be obtained by adding $k - 3$ edges, which creates $k - 3$ faces. Thus, $P$ has the same $v - e + f$ value as its triangulation, which equals the Euler characteristic. ■</p>
+
+<p><img src="/public/triangulation.png" style="width: 100%; max-width: 400px; margin: 1em auto 1.5em auto;" /></p>
+
+<p>Earlier, we observed that for a polyhedron with one hole, $v - e + f = 0$. Indeed, the 0th, 1st, and 2nd Betti numbers of a torus are 1, 2, and 1, respectively, and $1 - 2 + 1 = 0$. On the other hand, the homology groups of a sphere are as follows:</p>
+
+<ul>
+  <li>$H_0(K) = \mathbb{Z}$</li>
+  <li>$H_1(K) = 0$</li>
+  <li>$H_2(K) = \mathbb{Z}$</li>
+</ul>
+
+<p>Thus, the 0th, 1st, and 2nd Betti numbers of a sphere are 1, 0, and 1, respectively, and $1 - 0 + 1 = 2$. Therefore, for convex polyhedra, $v - e + f = 2$.</p>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="ko" style="display: none">
+      <h1 class="post-title">
+        <a href="/2025/11/11/stationary-sets"> 클럽 집합과 정상 집합 </a>
+      </h1>
+    <span class="post-date">
+      11 Nov 2025
+      <a class="pdf-export" href="/2025/11/11/stationary-sets?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/수학/'">
+        수학
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/집합론/'">
+        집합론
+      </div>
+      
+    </div>
+     <h2 id="클럽-집합">클럽 집합</h2>
+
+<blockquote>
+  <p><strong>정의.</strong> $C \subseteq \omega_1$이 <strong>클럽 집합<sub>club set</sub></strong>이라는 것은 $C$가 닫히고 무계<sub>closed and unbounded</sub>라는 것이다. 즉,</p>
+
+  <ul>
+    <li>임의의 서수열 $(\alpha_n)_{n \in \omega} \subseteq C$에 대해 $\alpha_n \to \alpha$라면 $\alpha \in C$이다.</li>
+    <li>임의의 $\gamma &lt; \kappa$에 대해 $\alpha &gt; \gamma$인 $\alpha \in C$가 존재한다.</li>
+  </ul>
+</blockquote>
+
+<p>그야말로 정직한 네이밍이 아닐 수 없다.</p>
+
+<blockquote>
+  <p><strong>정리.</strong> $C_1, C_2 \subseteq \omega_1$이 두 클럽 집합일 때, $C = C_1 \cap C_2$ 또한 클럽 집합이다.</p>
+</blockquote>
+
+<p><strong>증명.</strong> $C$가 닫힘이라는 것은 쉽게 보여진다. $C$가 무계임을 보이기 위해 임의의 $\gamma \in \omega_1$를 잡자. $C_1$이 무계이므로 $\gamma &lt; \alpha_0$을 만족하는 가장 작은 $\alpha_0 \in C_1$가 있다. $C_2$가 무계이므로 $\alpha_0 &lt; \beta_0$인 가장 작은 $\beta_0 \in C_2$가 있다. 다시 $C_1$이 무계이므로 $\beta_0 &lt; \alpha_1$인 $\alpha_1 \in C_1$가 있다. 이 과정을 계속 반복하여 서수열 $\lbrace  \alpha_n \rbrace $과 $\lbrace  \beta_n \rbrace $을 얻는다. 두 서수열은 같은 서수 $\delta$로 수렴하므로 $\delta \in C$이며, $\delta &gt; \gamma$이다. (p.s. “가장 작은”은 불필요한 선택 공리의 사용을 피하기 위해 사용되었다) ■</p>
+
+<p>위 증명을 살짝 변형하면 다음 정리를 얻을 수 있다.</p>
+
+<blockquote>
+  <p><strong>정리.</strong> $\lbrace  C_n \rbrace _{n &lt; \omega}$가 클럽 집합들의 가산 모임일 때, $C = \bigcap C_n$ 또한 클럽 집합이다.</p>
+</blockquote>
+
+<p><strong>증명.</strong> 연습문제 (힌트: 삼각형을 사용한다) ■</p>
+
+<p>따라서 가산 개의 클럽 집합들이 주어지면 교집합을 취함으로써 새로운 클럽 집합을 얻을 수 있다. 한편, 비가산 개의 클럽 집합들이 주어지면 다음을 사용할 수 있다.</p>
+
+<blockquote>
+  <p><strong>정리.</strong> $\lbrace  C_\xi \rbrace _{\xi &lt; \omega_1}$이 클럽 집합들의 모임일 때, $\lbrace C_\xi \rbrace $의 <strong>대각 교집합<sub>diagonal intersection</sub></strong>을 다음과 같이 정의한다.</p>
+
+\[\Delta_{\xi &lt; \omega_1} C_\xi = \{ \alpha \in \omega_1 : \forall \xi &lt; \alpha \;\; \alpha \in C_\xi \}\]
+
+  <p>$D$는 클럽 집합이다.</p>
+</blockquote>
+
+<p><strong>증명.</strong> $D$가 닫혀 있음을 먼저 보이자. 서수열 $(\alpha_n)_{n \in \omega} \subseteq D$에 대해 $\alpha_n \to \alpha$라고 하자. 임의의 $\xi &lt; \alpha$에 대해 $\xi &lt; \alpha_n$인 $n \in \omega$가 존재하며, 대각 교집합의 정의에 의해 $C_\xi$은 $\lbrace  \alpha_m : m \geq n \rbrace $을 포함한다. 따라서 $\sup \lbrace  \alpha_m : m \geq n \rbrace  = \alpha \in C_\xi$이므로 $\alpha \in D$이다.</p>
+
+<p>이제 $D$가 무계임을 보이자. 임의의 $\gamma &lt; \omega_1$에 대해, $D_0 = \bigcap_{\xi &lt; \gamma} C_\xi$는 클럽 집합이므로 무계이다. 따라서 $\alpha_0 &gt; \gamma$를 만족하는 가장 작은 $\alpha_0 \in D_0$가 존재한다. 마찬가지로 $D_1 = \bigcap_{\xi &lt; \alpha_0} C_\xi$가 클럽 집합이므로 $\alpha_1 &gt; \alpha_0$를 만족하는 가장 작은 $\alpha_1 \in D_1$이 존재한다. 이 과정을 귀납적으로 반복하여 얻은 서수열 $(\alpha_n)$의 극한이 $\alpha$라고 하자. 임의의 $\xi &lt; \alpha$에 대해, 어떤 $n$이 존재하여 $\xi &lt; \alpha_n$이므로 임의의 $m \geq n$에 대하여 $\alpha_m \in C_\xi$이다. 따라서 $\alpha \in C_\xi$이며 $\alpha \in D$이다. ■</p>
+
+<p>$\Delta C_\xi \supseteq \bigcap C_\xi$임을 확인하라.</p>
+
+<p>참고로 지금까지의 정의와 정리들은 다음과 같이 일반화될 수 있다. $\kappa$가 $\operatorname{cf}\kappa &gt; \omega$인 비가산 기수라고 하자.</p>
+
+<blockquote>
+  <p><strong>정의.</strong> $C \subseteq \kappa$가 <strong>클럽 집합<sub>club set</sub></strong>이라는 것은 $C$가 닫히고 무계<sub>closed and unbounded</sub>라는 것이다. 즉,</p>
+
+  <ul>
+    <li>임의의 $\alpha &lt; \kappa$에 대해 $\sup (C \cap \alpha) = \alpha$라면 (즉 $C$가 $\alpha$에서 무계라면) $\alpha \in C$이다.</li>
+    <li>임의의 $\gamma &lt; \kappa$에 대해 $\alpha &gt; \gamma$인 $\alpha \in C$가 존재한다.</li>
+  </ul>
+
+  <p><strong>정리.</strong> $\lambda &lt; \operatorname{cf}\kappa$에 대해 $\lbrace  C_\xi \rbrace _{\xi &lt; \lambda}$가 클럽 집합들의 모임일 때, $C = \bigcap C_\xi$ 또한 클럽 집합이다.</p>
+
+  <p><strong>정리.</strong> $\kappa$가 정칙<sub>regular</sub>이라면, $\lbrace  C_\xi \rbrace _{\xi &lt; \kappa}$가 클럽 집합들의 모임일 때, $\lbrace C_\xi \rbrace $의 대각 교집합 또한 클럽 집합이다.</p>
+</blockquote>
+
+<p><strong>증명.</strong> $\kappa = \omega_1$인 경우와 거의 같다. ■</p>
+
+<h2 id="정상-집합">정상 집합</h2>
+
+<p>유한 교집합 닫힘에 의해 클럽 집합들의 모임은 필터를 생성한다. 해당 필터의 쌍대<sub>dual</sub> 아이디얼에 속하지 않는 집합을 <strong>정상 집합<sub>stationary set</sub></strong>이라고 한다. 다른 말로 하자면 다음과 같다.</p>
+
+<blockquote>
+  <p><strong>정의.</strong> $S \subseteq \omega_1$이라고 하자. 임의의 클럽 집합 $C \subseteq \omega_1$에 대해 $C \cap S \neq \varnothing$이라면 $S$는 정상 집합이다.</p>
+</blockquote>
+
+<p>어떤 클럽 집합 $C$에 대해 $C \cap S = \varnothing$이라면 $S^c \subseteq C$이므로 $C$는 쌍대 아이디얼의 원소이다. 따라서 두 정의는 동치이다.</p>
+
+<p>정상 집합은 $\omega_1$의 부분집합 중 “유의미하게 큰” 집합들을 포착한다. 이 사실은 다음의 (엄밀하지는 않은) 유비를 통해 더 잘 이해할 수 있다. $\omega_1$의 측도가 1이라고 할 때, 클럽 집합은 $\mu(C) = 1$인 집합에, 정상 집합은 $\mu(S) &gt; 0$인 집합에 대응된다.</p>
+
+<p>다음의 사실들은 쉽게 증명될 수 있다 (1번과 3번이 측도 유비와 자연스럽게 연결되는 것에 주목하라).</p>
+
+<blockquote>
+  <p><strong>정리.</strong> 다음이 성립한다.</p>
+
+  <ol>
+    <li>모든 클럽 집합은 정상 집합이다.</li>
+    <li>모든 정상 집합은 무계이다.</li>
+    <li>$\bigcup_{n &lt; \omega} A_n$가 정상 집합이라면 어떤 $m \in \omega$에 대해 $A_m$은 정상 집합이다.</li>
+  </ol>
+</blockquote>
+
+<p>정상 집합의 이름이 stationary인 이유는 다음의 정리 때문이다.</p>
+
+<blockquote>
+  <p><strong>정리.</strong> $S \subseteq \omega_1$에 대해, $f: S \to \omega_1$이 <strong>퇴행적<sub>regressive</sub></strong>이라는 것은 임의의 $\alpha \in S$에 대해 $f(\alpha) &lt; \alpha$라는 것이다. 다음이 동치이다.</p>
+
+  <ol>
+    <li>$S$는 정상 집합이다.</li>
+    <li>임의의 퇴행적 함수 $f: S \to \omega_1$에 대해, $f$는 어떤 무계 집합 $T \subseteq S$ 위에서 상수<sub>constant</sub>이다.</li>
+    <li>임의의 퇴행적 함수 $f: S \to \omega_1$에 대해, $f$는 어떤 정상 집합 $T \subseteq S$ 위에서 상수이다.</li>
+  </ol>
+</blockquote>
+
+<p><strong>증명.</strong> 3 ⇒ 2는 자명하므로, 1 ⇒ 3과 2 ⇒ 1을 증명하면 된다.</p>
+
+<h4 id="1--3">1 ⇒ 3</h4>
+
+<p>대우를 증명한다. 어떤 퇴행적 함수 $f: S \to \omega_1$에 대해, $S$의 모든 정상 부분집합 위에서 $f$가 상수가 아니라고 하자. 즉, 임의의 $\xi \in \omega_1$에 대하여 $A_\xi = f^{-1}(\lbrace  \xi \rbrace )$는 정상 집합이 아니다. 따라서 $A_\xi \cap C_\xi = \varnothing$인 클럽 집합 $C_\xi$가 존재한다.</p>
+
+<p>$D = \Delta_{\xi &lt; \omega_1} C_\xi$라고 하자. $D$는 클럽 집합이므로, 만약 $S$가 정상 집합이라면 $D \cap S \neq \varnothing$이다. $\alpha \in D \cap S$라고 하자. $\alpha \in D$이므로 임의의 $\xi &lt; \alpha$에 대하여 $\alpha \in C_\xi$이다. 즉, $\alpha \notin A_\xi$이므로 $f(\alpha) \neq \xi$이다. 그런데 $\alpha \in S$이므로 $f(\alpha) &lt; \alpha$이다. 이는 모순이므로 $S$는 정상 집합이 아니다. □</p>
+
+<h4 id="2--1">2 ⇒ 1</h4>
+
+<p>마찬가지로 대우를 증명한다. $S$가 정상 집합이 아니라고 하자. 그러면 어떤 클럽 집합 $C$에 대해 $S \cap C = \varnothing$이다. 다음의 함수를 정의하자.</p>
+
+\[f(\alpha) = \sup (C \cap \alpha)\]
+
+<p>임의의 $\alpha \in S$에 대하여 $f(\alpha) \leq \alpha$이다. 만약 $f(\alpha) = \alpha$라면, $C$는 $\alpha$로 수렴하는 서수열을 가진다. 그런데 $C$는 닫힌 집합이므로, $\alpha \in C$이다. 이는 $S \cap C = \varnothing$에 모순이다. 따라서 $f(\alpha) &lt; \alpha$이며, $f$는 퇴행적이다.</p>
+
+<p>만약 어떤 무계 집합 $T$ 위에서 $f$의 값이 $\gamma &lt; \omega_1$로 일정했다면, 어떤 무계인 서수열 $(\alpha_n)$에 대해 $\sup (C \cap \alpha_n) = \gamma$이다. 그런데 $C$는 무계이므로, 이는 $\sup \alpha_n = \gamma$를 함축한다. 그런데 $(\alpha_n)$이 무계이므로 $\sup \alpha_n = \omega_1$이다. 이는 모순이다. 따라서 $f$는 어떠한 무계 집합 위에서도 상수가 아닌 퇴행적 함수이다. ■</p>
+
+<p>위 정리는 다음의 정리로 일반화될 수 있다.</p>
+
+<blockquote>
+  <p><strong>포더 보조정리<sub>Fodor’s lemma</sub>.</strong> $\kappa$가 비가산 정칙 기수라고 하자. 임의의 $S \subseteq \kappa$에 대해 다음이 동치이다.</p>
+
+  <ol>
+    <li>$S$는 정상 집합이다.</li>
+    <li>임의의 퇴행적 함수 $f: S \to \omega_1$에 대해, $f$는 어떤 무계 집합 $T \subseteq S$ 위에서 상수이다.</li>
+    <li>임의의 퇴행적 함수 $f: S \to \omega_1$에 대해, $f$는 어떤 정상 집합 $T \subseteq S$ 위에서 상수이다.</li>
+  </ol>
+</blockquote>
+
+<h2 id="정상-집합의-응용">정상 집합의 응용</h2>
+
+<p>정상 집합의 한 응용으로서 조합론의 다음 정리를 보자.</p>
+
+<blockquote>
+  <p><strong>Δ-계 보조정리<sub>Δ-system lemma</sub>.</strong> $\lbrace A_\xi\rbrace _{\xi &lt; \omega_1}$가 $\omega_1$의 유한부분집합들의 모임이라고 하자. 어떤 무계인 $I \subseteq \omega_1$와 유한집합 $A$가 존재하여, 임의의 $i, j \in I, i \neq j$에 대해 $A_i \cap A_j = A$이다.</p>
+</blockquote>
+
+<p><strong>증명.</strong> 비둘기집의 원리에 의해 일반성을 잃지 않고, 임의의 $\xi &lt; \omega_1$에 대해 $|A_\xi | = n$이라고 가정할 수 있다. 다음과 같이 정의하자.</p>
+
+\[C = \{ \alpha &lt; \omega_1 : \forall \xi &lt; \alpha \;\; \operatorname{max}C_\xi &lt; \alpha \}\]
+
+<p>$C$는 클럽 집합이다. 또한 $0 \leq k \leq n$에 대해 다음과 같이 정의하자.</p>
+
+\[T_k = \{ \alpha \in C : |A_\alpha \cap \alpha | = k \}\]
+
+<p>$\bigcup_{0 \leq k \leq n} T_k = C$이므로 어떤 $m$에 대해 $T_m$은 정적 집합이다. 이제 $0 \leq l &lt; m$에 대해 다음의 함수를 정의하자.</p>
+
+\[f_l(\alpha) : T_m \to \omega_1; \quad \alpha \mapsto \text{$l$th element of $A_\alpha$}\]
+
+<p>$|A_\alpha \cap \alpha| &gt; l$이므로 $f_l(\alpha) &lt; \alpha$이다. 따라서 각 $l$에 대해 $f_l$는 퇴행적이다. 이제 다음의 단계를 반복한다.</p>
+
+<ul>
+  <li>$f_0$가 상수가 되는 정적 집합 $S_0 \subseteq T_m$이 존재한다.</li>
+  <li>$f_1 |_{S_0}$이 상수가 되는 정적 집합 $S_1 \subseteq S_0$가 존재한다.</li>
+  <li>$f_2 |_{S_1}$이 상수가 되는 정적 집합 $S_2 \subseteq S_1$이 존재한다.</li>
+  <li>…</li>
+  <li>$f_{m-1} |_{S_{m-2}}$가 상수가 되는 정적 집합 $S_{m-1} \subseteq S_{m-2}$가 존재한다.</li>
+</ul>
+
+<p>그러면 임의의 $0 \leq l &lt; m$에 대해 $f_l$은 $S_{m-1}$에서 상수이다. 이제 $S_{m-1} = I$가 찾고자 하는 집합임을 쉽게 확인할 수 있다. ■</p>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="en" style="display: none">
+      <h1 class="post-title">
         <a href="/2025/11/11/stationary-sets/en"> Club Sets and Stationary Sets </a>
       </h1>
     <span class="post-date">
@@ -1731,483 +2046,6 @@ x_2 &lt; y_2 \quad (\text{if }\hat{x} &lt; \hat{y}, x_1 = y_1) \\
 \[\aleph_\alpha \leq \aleph_\alpha^{\aleph_\beta} \leq \aleph_\alpha^{\aleph_\alpha} = 2^{\aleph_\alpha} = \aleph_{\alpha+1}\]
 
 <p>따라서 $\aleph_\alpha &lt; \aleph_\alpha^{\aleph_\beta}$임을 보이면 충분하다. 만약 $\aleph_\alpha = \aleph_\alpha^{\aleph_\beta}$라면 $\mathrm{cf}(\aleph_\alpha) = \mathrm{cf}(\aleph_\alpha^{\aleph_\beta}) &gt; \aleph_\beta$인데, 가정에 의해 $\mathrm{cf}(\aleph_\alpha) \leq \aleph_\beta$이므로 모순이다. ■</p>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="en" style="display: none">
-      <h1 class="post-title">
-        <a href="/2025/09/16/cardinal-arithmetics/en"> Cardinal Arithmetic </a>
-      </h1>
-    <span class="post-date">
-      16 Sep 2025
-      <a class="pdf-export" href="/2025/09/16/cardinal-arithmetics/en?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/mathematics/'">
-        Mathematics
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/set-theory/'">
-        Set Theory
-      </div>
-      
-    </div>
-     <blockquote>
-  <p>This post was originally written in Korean, and has been machine translated into English. It may contain minor errors or unnatural expressions. Proofreading will be done in the near future.</p>
-</blockquote>
-
-<p>In this article, all sets and cardinals are infinite.</p>
-
-<h2 id="1-cardinal-addition">1. Cardinal Addition</h2>
-
-<p>When dealing with cardinal arithmetic, it is important to know the precise definitions of each operation. It is easy to confuse definitions with theorems. Let us begin with cardinal addition.</p>
-
-<blockquote>
-  <p><strong>Definition.</strong> Let $A, B$ be disjoint sets with cardinalities $\kappa, \lambda$ respectively. Define $\kappa + \lambda$ as $|A \cup B |$.</p>
-</blockquote>
-
-<blockquote>
-  <p><strong>Theorem.</strong> Finite cardinal addition satisfies the commutative and associative laws.</p>
-</blockquote>
-
-<p>To show that the above definition is well-defined, we must prove that $\kappa + \lambda$ does not depend on the choice of $A, B$. This is easily provable in ZF. Moreover, finite cardinal addition is merely finding the maximum cardinal, making it quite easy to compute.</p>
-
-<blockquote>
-  <p><strong>Theorem.</strong></p>
-
-\[\kappa + \lambda = \mathrm{max}(\kappa, \lambda)\]
-</blockquote>
-
-<p><strong>Proof.</strong> By the lemma in “2. Cardinal Multiplication” and the Cantor-Bernstein theorem, $\aleph_\alpha = \aleph_\alpha + \aleph_\alpha$. Therefore, if $|A| \leq |B|$, then $|B| \leq |A + B| \leq |B + B| = |B|$. ■</p>
-
-<p>Extending the definition of cardinal addition to the infinite case,</p>
-
-<blockquote>
-  <p><strong>Definition.</strong> Given a family of pairwise disjoint sets $\lbrace  A_i \rbrace $ where each $A_i$ has cardinality $\kappa_i$ for $i \in I$, we define:</p>
-
-\[\sum_{i \in I} \kappa_i = \left| \bigcup_{i \in I}A_i \right|\]
-</blockquote>
-
-<p>Note that proving this definition is well-defined requires the axiom of choice. For each $i \in I$, we must be able to choose a bijection $A_i \to \kappa_i$. Therefore, when dealing with cardinal arithmetic, the axiom of choice is almost always presupposed.</p>
-
-<p>From the relation $\kappa + \lambda = \mathrm{max}(\kappa, \lambda)$, one might wish to derive the following relation, but note that this is not a valid equation.</p>
-
-<blockquote>
-  <p><strong>Warning.</strong> $\sum_{i \in I} \kappa_i = \sup \kappa_i$ does not hold in general.</p>
-</blockquote>
-
-<h2 id="2-cardinal-multiplication">2. Cardinal Multiplication</h2>
-
-<p>How then should we compute infinite cardinal addition? To understand this, let us first define cardinal multiplication.</p>
-
-<blockquote>
-  <p><strong>Definition.</strong> Let $A, B$ be sets with cardinalities $\kappa, \lambda$ respectively. Define $\kappa \cdot \lambda$ as $| A \times B|$.</p>
-</blockquote>
-
-<blockquote>
-  <p><strong>Theorem.</strong> Finite cardinal multiplication satisfies the commutative and associative laws.</p>
-</blockquote>
-
-<p>Very conveniently, the computation of finite cardinal multiplication is the same as that of finite cardinal addition.</p>
-
-<blockquote>
-  <p><strong>Theorem.</strong></p>
-
-\[\kappa \cdot \lambda = \mathrm{max}(\kappa, \lambda)\]
-</blockquote>
-
-<p><strong>Proof.</strong> This follows from the lemma below. ■</p>
-
-<blockquote>
-  <p><strong>Lemma.</strong> For any $\alpha \in \mathrm{Ord}$, $\aleph_\alpha \cdot \aleph_\alpha = \aleph_\alpha$</p>
-</blockquote>
-
-<p>The proof outline is as follows. For any $\alpha \in \mathrm{Ord}$, we show that the order $\prec$ defined as follows is a well-ordering of $\omega_\alpha \times \omega_\alpha$. When $\hat{x} = \mathrm{max}(x_1, x_2), \hat{y} = \mathrm{max}(y_1, y_2)$,</p>
-
-\[(x_1, x_2) \prec (y_1, y_2) \iff \begin{cases}
-\hat{x} &lt; \hat{y}\\
-x_1 &lt; y_1 \quad (\text{if }\hat{x} &lt; \hat{y}) \\
-x_2 &lt; y_2 \quad (\text{if }\hat{x} &lt; \hat{y}, x_1 = y_1) \\
-\end{cases}\]
-
-<p>That is, $\prec$ is the maximum-first then lexicographic order. By transfinite induction, we show that $\aleph_\alpha \cdot \aleph_\alpha = \aleph_\alpha$ when $\aleph_\beta \cdot \aleph_\beta = \aleph_\beta$ for all $\beta &lt; \alpha$. For this, it suffices to show that the order type of $(\omega_\alpha \times \omega_\alpha, \prec)$ does not exceed $\omega_\alpha$. We need to show that for any $(\gamma_1, \gamma_2) \in \omega_\alpha \times \omega_\alpha$,</p>
-
-\[X = \{ (\xi_1, \xi_2) : (\xi_1, \xi_2) \prec (\gamma_1, \gamma_2) \}\]
-
-<p>satisfies $|X| &lt; \aleph_\alpha$. Let $\gamma = \mathrm{max}(\gamma_1, \gamma_2) + 1$. Since $\omega_\alpha$ is a limit ordinal, $\gamma \in \omega_\alpha$, and therefore $|\gamma| = \aleph_\delta$ for some $\delta &lt; \alpha$. On the other hand, $X \subseteq \gamma \times \gamma$, so $|X| \leq \aleph_\delta \cdot \aleph_\delta$, which equals $\aleph_\delta$ by the induction hypothesis. ■</p>
-
-<p><strong>The definition of cardinal multiplication has no relation to cardinal addition.</strong> That is, there is no meaning like “adding $\kappa$ exactly $\lambda$ times” in the definition of cardinal multiplication. Nevertheless, the following <em>theorem</em> allows us to relate cardinal multiplication to cardinal addition.</p>
-
-<blockquote>
-  <p><strong>Theorem.</strong></p>
-
-\[\sum_{i \in I} \kappa = |I| \cdot \kappa\]
-</blockquote>
-
-<p><strong>Proof.</strong> Let $\lbrace  A_i \rbrace $ be a family of pairwise disjoint sets with $|A_i| = \kappa$. The left side is the cardinality of $\bigcup_{i \in I} A_i$, and the right side is the cardinality of $I \times A$ where $|A| = \kappa$. By the axiom of choice, for each $i \in I$ we can define a bijection $f_i : A_i \to A$. Define the following correspondence $f: \bigcup_{i \in I} A_i \to I \times A$:</p>
-
-\[f(x) = (i, f_i(x)) \quad (\text{if } x \in A_i)\]
-
-<p>It is easily verified that this function is a bijection. Therefore (left side) = (right side). ■</p>
-
-<p>From this, we can prove the correct relation corresponding to the aforementioned “warning”.</p>
-
-<blockquote>
-  <p><strong>Theorem.</strong></p>
-
-\[\sum_{i \in I} \kappa_i = |I| \cdot \sup \kappa_i\]
-</blockquote>
-
-<p><strong>Proof.</strong> Let $\kappa = \sup \lbrace  \kappa_i : i \in I \rbrace $, and denote the left side as $L$ and the right side as $R$. By the previous theorem, $|I| \cdot \kappa = \sum_{i \in I} \kappa$, and since $\kappa_i \leq \kappa$, we have $L ≤ R$. Conversely, $| I | = \sum_{i \in I} 1 \leq L$ and $\kappa = \sup \kappa_i \leq L$. By the lemma at the bottom of this article, $L = L \cdot L$, so $L \geq | I | \cdot \kappa = R$. Therefore, by the Cantor-Bernstein theorem, $L = R$. (The axiom of choice is implicitly used extensively in this proof, so interested readers may wish to write out the omitted arguments in detail.) ■</p>
-
-<p>Now let us generalise cardinal multiplication to the infinite case.</p>
-
-<blockquote>
-  <p><strong>Definition.</strong> Given a family of sets $\lbrace  A_i \rbrace $ where each $A_i$ has cardinality $\kappa_i$ for $i \in I$, we define:</p>
-
-\[\prod_{i \in I} \kappa_i = \left| \prod_{i \in I}A_i \right|\]
-</blockquote>
-
-<p>König’s theorem can be usefully employed when computing cardinal multiplication.</p>
-
-<blockquote>
-  <p><strong>König’s Theorem.</strong> For an index set $I$, suppose $\kappa_i &lt; \lambda_i$. The following holds:</p>
-
-\[\sum \kappa_i &lt; \prod \lambda_i\]
-</blockquote>
-
-<p>One might think this is obvious, but note that in general, not only do 1 and 2 fail to hold, but even 3 does not hold.</p>
-
-<ol>
-  <li>If $\kappa_i &lt; \lambda_i$, then $\sum \kappa_i &lt; \sum \lambda_i$</li>
-  <li>If $\kappa_i &lt; \lambda_i$, then $\prod \kappa_i &lt; \prod \lambda_i$</li>
-  <li>If $\kappa_i \leq \lambda_i$, then $\sum \kappa_i &lt; \prod \lambda_i$</li>
-</ol>
-
-<p>Of course, if we weaken the inequality in the conclusion from $&lt;$ to $\leq$ in 1, 2, and 3, they all hold. The distinctive feature of König’s theorem is that the conclusion involves a strict inequality.</p>
-
-<p><strong>Proof.</strong> Let $\lbrace  A_i \rbrace , \lbrace  B_i \rbrace $ be collections of (pairwise disjoint) sets with cardinalities $\kappa_i, \lambda_i$ respectively. By contradiction, suppose there exists an injective function $f: \prod B_i \to \cup A_i$. For any $i \in I$, by the injectivity of $f$, $|f^{-1}(A_i)| = |A_i|$. But since $|A_i| &lt; |B_i|$, $\pi_i (f^{-1}(A_i)) \subset B_i$ has strictly smaller cardinality than $B_i$, and accordingly there exists $b_i \in B_i \setminus \pi_i (f^{-1}(A_i))$. Choosing such $b_i$ for each $i$ and considering $b = (b_i)_{i \in I}$, we have $\pi_i(b) = b_i$ for any $i \in I$, so $f(b) \notin \cup A_i$, which is a contradiction. ■</p>
-
-<h2 id="3-cardinal-exponentiation">3. Cardinal Exponentiation</h2>
-
-<blockquote>
-  <p><strong>Definition.</strong> Let $A, B$ be sets with cardinalities $\kappa, \lambda$ respectively. Define $\kappa^\lambda$ as $|A^B |$, where $A^B$ is the set of functions from $B$ to $A$.</p>
-</blockquote>
-
-<p>As in the case of cardinal multiplication, although the definition of cardinal exponentiation has no relation to cardinal multiplication, the following theorem allows us to bridge the two.</p>
-
-<blockquote>
-  <p><strong>Theorem.</strong></p>
-
-\[\prod_{i \in I} \kappa = \kappa^{|I|}\]
-</blockquote>
-
-<p>Moreover, cardinal exponentiation shares several nice properties of ordinary exponentiation.</p>
-
-<blockquote>
-  <p><strong>Theorem.</strong> Cardinal exponentiation satisfies the laws of exponents. That is,</p>
-
-  <ul>
-    <li>$\kappa^{\lambda + \mu} = \kappa^\lambda \cdot \kappa^\mu$</li>
-    <li>$(\kappa^\lambda)^\mu = \kappa^{\lambda \cdot \mu}$</li>
-    <li>$(\kappa \cdot \lambda)^{\mu} = \kappa^\mu \cdot \lambda^\mu$</li>
-  </ul>
-</blockquote>
-
-<p>Nevertheless, computing cardinal exponentiation precisely is quite challenging, as the results obtainable without assuming the Generalised Continuum Hypothesis are limited. Let us first examine theorems that can be proved without the Generalised Continuum Hypothesis.</p>
-
-<blockquote>
-  <p><strong>Theorem.</strong></p>
-
-  <ol>
-    <li>$2^{\aleph_\alpha} &gt; \aleph_\alpha$</li>
-    <li>$\alpha \leq \beta \implies \kappa^{\aleph_\alpha} \leq \kappa^{\aleph_\beta}$</li>
-    <li>$\mathrm{cf}(\kappa^{\aleph_\alpha}) &gt; \aleph_\alpha$</li>
-  </ol>
-</blockquote>
-
-<p>Note that since $\mathrm{cf}(\kappa) \leq \kappa$, property 3 implies 1.</p>
-
-<p><strong>Proof.</strong> 1 is Cantor’s theorem, and 2 is trivial using the axiom of choice. The proof of 3 uses König’s theorem. Let $\mathrm{cf}(\kappa^{\aleph_\alpha}) = \aleph_\lambda$. By the definition of $\mathrm{cf}$, there exists $\lbrace  \xi_i \rbrace _{i &lt; \omega_\lambda}$ such that $\xi_i &lt; \kappa^{\aleph_\alpha}$ and $\sum_{i &lt; \omega_\lambda} \xi_i = \kappa^{\aleph_\alpha}$. By König’s theorem, the following holds:</p>
-
-\[\kappa^{\aleph_\alpha} = \sum_{i &lt; \omega_\lambda} \xi_i &lt; \prod_{i &lt; \omega_\lambda} \kappa^{\aleph_\alpha} = \kappa^{\aleph_\alpha \cdot \aleph_\lambda}\]
-
-<p>But if $\aleph_\lambda = \aleph_\alpha$, then $\kappa^{\aleph_\alpha \cdot \aleph_\lambda} = \kappa^{\aleph_\alpha}$, so the strict inequality $&lt;$ does not hold. Therefore $\aleph_\lambda &gt; \aleph_\alpha$. ■</p>
-
-<p>The following two theorems are particularly useful.</p>
-
-<blockquote>
-  <p><strong>Theorem.</strong></p>
-
-\[\aleph_\alpha^{\aleph_\beta} =
-\begin{cases}
-2^{\aleph_\beta} &amp; (\aleph_\alpha \leq \aleph_\beta) \\
-\mathrm{card} \{ A \subseteq \omega_\alpha : |A| = \aleph_\beta \} &amp; (\aleph_\beta &lt; \aleph_\alpha)
-\end{cases}\]
-</blockquote>
-
-<p><strong>Proof.</strong> The proof for the case $\aleph_\alpha \leq \aleph_\beta$ is as follows:</p>
-
-\[2^{\aleph_\beta} \leq \aleph_\alpha^{\aleph_\beta} \leq (2^{\aleph_\alpha})^{\aleph_\beta} = 2^{\aleph_\alpha \cdot \aleph_\beta} = 2^{\aleph_\beta}\]
-
-<p>Let us prove the case $\aleph_\alpha &gt; \aleph_\beta$. Let $S$ denote the set on the left. Each element of $S$ can be thought of as an injective function from $\aleph_\beta$ to $\aleph_\alpha$, so $|S| \leq {\aleph_\alpha}^{\aleph_\beta}$. To show the reverse direction, first observe that since $\aleph_\beta &lt; \aleph_\alpha$, we have $\aleph_\alpha = \aleph_\beta \cdot \aleph_\alpha$. Therefore,</p>
-
-\[|S| = |T| \quad \text{where} \quad T = \{ A \subseteq \omega_\beta \times \omega_\alpha : |A| = \aleph_\beta \}\]
-
-<p>But each element of $T$ can be thought of as the number of ways to choose $\aleph_\beta$ elements from $\omega_\alpha$ <em>with repetition allowed</em>. This defines a surjective relation from $T$ to ${\aleph_\alpha}^{\aleph_\beta}$. Therefore ${\aleph_\alpha}^{\aleph_\beta} = |S|$. ■</p>
-
-<p>A corollary of this is Hausdorff’s theorem.</p>
-
-<blockquote>
-  <p><strong>Hausdorff’s Theorem.</strong></p>
-
-\[\aleph_{\alpha+1}^{\aleph_\beta} = \aleph_\alpha^{\aleph_\beta} \cdot \aleph_{\alpha + 1}\]
-</blockquote>
-
-<p><strong>Proof.</strong> If $\beta &gt; \alpha$, then by the previous theorem the statement holds trivially. Therefore suppose $\beta \leq \alpha$. Since $\aleph_{\alpha+1}^{\aleph_\beta} \geq \aleph_\alpha^{\aleph_\beta}, \aleph_{\alpha + 1}$, the $\geq$ direction holds trivially. Therefore it suffices to show the $\leq$ direction.</p>
-
-<p>Since $\aleph_{\alpha + 1}$ is a successor cardinal, it is regular, and accordingly $\aleph_\beta &lt; \mathrm{cf}(\aleph_{\alpha + 1})$. Therefore $f \in \omega_\alpha^{\omega_\beta}$ has an upper bound. That is,</p>
-
-\[\aleph_{\alpha+1}^{\aleph_\beta} = \bigcup_{\gamma &lt; \omega_{\alpha + 1}} \gamma^{\omega_\beta}\]
-
-<p>where each $\gamma$ has cardinality at most $\aleph_\alpha$. Therefore the following holds:</p>
-
-\[\aleph_{\alpha+1}^{\aleph_\beta} \leq \sum_{\gamma &lt; \omega_{\alpha + 1}} |\gamma|^{\aleph_\beta} \leq \sum_{\gamma &lt; \omega_{\alpha + 1}} {\aleph_\alpha}^{\aleph_\beta} =  {\aleph_\alpha}^{\aleph_\beta} \cdot \aleph_{\alpha + 1} \quad \blacksquare\]
-
-<h2 id="4-under-the-generalised-continuum-hypothesis">4. Under the Generalised Continuum Hypothesis</h2>
-
-<p>Assuming the Generalised Continuum Hypothesis allows us to prove much stronger results.</p>
-
-<blockquote>
-  <p><strong>Theorem.</strong> If $\aleph_\alpha$ is a regular cardinal, the following holds:</p>
-
-\[\aleph_\alpha^{\aleph_\beta} = \begin{cases}
-\aleph_{\beta + 1} &amp; \aleph_\alpha \leq \aleph_\beta \\
-\aleph_{\alpha} &amp; \aleph_\beta &lt; \aleph_\alpha \end{cases}\]
-</blockquote>
-
-<p><strong>Proof.</strong> For the case $\aleph_\alpha \leq \aleph_\beta$, $\aleph_\alpha^{\aleph_\beta} = 2^{\aleph_\beta}$, so it holds by GCH. For the case $\aleph_\alpha &gt; \aleph_\beta$,</p>
-
-\[\aleph_\alpha^{\aleph_\beta} = |S| \quad \text{where} S = \{ A \subseteq \omega_\alpha : |A| = \aleph_\beta \}\]
-
-<p>Since $\aleph_\alpha$ is regular, each element of $S$ is bounded. Therefore,</p>
-
-\[S \subseteq \bigcup_{\lambda \in \omega_\alpha} \mathcal{P}(\lambda)\]
-
-<p>For any $\lambda \in \omega_\alpha$, let $|\lambda| = \aleph_\delta$. Then $\aleph_\delta &lt; \aleph_\alpha$, so $2^{|\lambda|} = \aleph_{\delta + 1} &lt; \aleph_\alpha$. Therefore the following holds:</p>
-
-\[\begin{align}
-|S| &amp;\leq \sum_{\lambda \in \omega_\alpha} 2^{|\lambda} \\
-&amp;\leq \sum_{\lambda \in \omega_\alpha} \aleph_\alpha \\
-&amp;= \aleph_\alpha \cdot \aleph_\alpha = \aleph_\alpha \quad \blacksquare
-\end{align}\]
-
-<blockquote>
-  <p><strong>Theorem.</strong> If $\aleph_\alpha$ is a singular cardinal, the following holds:</p>
-
-\[\aleph_\alpha^{\aleph_\beta} = \begin{cases}
-\aleph_{\beta + 1} &amp; \aleph_\alpha \leq \aleph_\beta \\
-\aleph_{\alpha + 1} &amp; \mathrm{cf}(\aleph_\alpha) \leq \aleph_\beta &lt; \aleph_\alpha \\
-\aleph_{\alpha} &amp; \aleph_\beta &lt; \mathrm{cf}(\aleph_\alpha) \end{cases}\]
-</blockquote>
-
-<p><strong>Proof.</strong> The first and third cases are almost the same as the proof of the previous theorem, so we examine only the second case. The following holds:</p>
-
-\[\aleph_\alpha \leq \aleph_\alpha^{\aleph_\beta} \leq \aleph_\alpha^{\aleph_\alpha} = 2^{\aleph_\alpha} = \aleph_{\alpha+1}\]
-
-<p>Therefore it suffices to show that $\aleph_\alpha &lt; \aleph_\alpha^{\aleph_\beta}$. If $\aleph_\alpha = \aleph_\alpha^{\aleph_\beta}$, then $\mathrm{cf}(\aleph_\alpha) = \mathrm{cf}(\aleph_\alpha^{\aleph_\beta}) &gt; \aleph_\beta$, but by assumption $\mathrm{cf}(\aleph_\alpha) \leq \aleph_\beta$, which is a contradiction. ■</p>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="ko" style="display: none">
-      <h1 class="post-title">
-        <a href="/2025/09/14/alien-natural-numbers"> 자연수라는 신기루: 짧은 논리학 이야기 </a>
-      </h1>
-    <span class="post-date">
-      14 Sep 2025
-      <a class="pdf-export" href="/2025/09/14/alien-natural-numbers?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/철학/'">
-        철학
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/논리학/'">
-        논리학
-      </div>
-      
-    </div>
-     <p>어느 날 디멘은 외계인을 만났습니다. 외계인이 디멘에게 물었습니다.</p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>외계인</strong>
-<p>인간들이 사용하는 개념 중에서 이해되지 않는 게 있어. 도대체 자연수가 뭐야?</p>
-</div>
-
-<p><img src="/public/low1.png" style="width: 100%; max-width: 500px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>디멘</strong>
-<p>뭐긴 뭐야. 자연수란 1부터 시작해서 2, 3, … 이렇게 순서대로 나아가는 수 체계야.</p>
-<strong>외계인</strong>
-<p>음…그러면 이것도 자연수야?</p>
-</div>
-
-<p><img src="/public/low2.png" style="width: 100%; max-width: 400px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>디멘</strong>
-<p>엥, 그럴 리가! 자연수는 끝없이 이어져.</p>
-<strong>외계인</strong>
-<p>끝없이 이어진다고? 고리를 이룬다는 말인가? 그럼 1, 2, 3, 4, 5, 3, 4, 5, 3, 4, 5, … 이렇게 끝없이 이어지는데.</p>
-</div>
-
-<p><img src="/public/low3.png" style="width: 100%; max-width: 400px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>디멘</strong>
-<p>맙소사, 그 뜻이 아니야. 고리 같은 거 없이 끝없이 이어져.</p>
-<strong>외계인</strong>
-<p>흠...그럼 중간에 가지라도 치나?</p>
-</div>
-
-<p><img src="/public/low4.png" style="width: 100%; max-width: 450px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>디멘</strong>
-<p>그것도 아니야! 가지는 없어!</p>
-<strong>외계인</strong>
-<p>알겠어. 그렇다면 혹시 $c$도 자연수니?</p>
-<strong>디멘</strong>
-<p>$c$라니, 무슨 말이야?</p>
-<strong>외계인</strong>
-<p>너가 알려준 자연수의 정의대로라면 $c$가 자연수가 아닐 이유는 없는데? 자연수는 끝없이 이어진다고 했지만 모든 자연수가 그러한 연쇄에 포함된다고 말하지는 않았잖아.</p>
-</div>
-
-<p><img src="/public/low5.png" style="width: 100%; max-width: 450px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>디멘</strong>
-<p>저건 또 뭐야... 자연수에는 자연수밖에 없어!</p>
-<strong>외계인</strong>
-<p>자연수에는 자연수밖에 없다니, 순환논법이 따로 없네.</p>
-<strong>디멘</strong>
-<p>너 지금 나 놀리는 거지?</p>
-<strong>외계인</strong>
-<p>무슨 소리야, 난 진짜 자연수가 뭔지 모르겠어. 너야말로 자연수의 정의를 제대로 알려줘야 내가 이해를 할 거 아니야.</p>
-<strong>디멘</strong>
-<p>자연수란...음...그러니까...하, 이걸 어떻게 설명하지!</p>
-</div>
-
-<p><img src="/public/low6.jpg" style="width: 100%; max-width: 500px; margin: 0 auto" /></p>
-
-<p>그 순간, 데데킨트라는 사람이 나타났습니다.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>데데킨트</strong>
-<p>내가 이 문제를 확실히 해결해 주지. 자연수란 다음 세 가지 조건을 만족하는 집합을 말해. 이 세 가지 조건을 만족하는 집합이 유일하다는 사실은 내가 증명해 놓았으니 더 이상 오해의 여지라고는 없지.</p>
-</div>
-
-<blockquote>
-  <p><strong>데데킨트의 자연수 정의.</strong> 집합 $A$, 원소 $e \in A$, 그리고 함수 $S: A \to A$가 다음 세 가지 조건을 만족한다면 $A, e, S$는 각각 자연수 집합, $0$, 그리고 $x \mapsto x + 1$에 대응된다.</p>
-
-  <ol>
-    <li>$S(x) = e$를 만족하는 $x$는 존재하지 않는다.</li>
-    <li>$S(x) = S(y)$라면 $x = y$이다.</li>
-    <li>$A$를 정의역으로 하는 임의의 명제 $P(x)$에 대해 다음 두 조건이 성립한다면 $P(x)$는 $A$의 모든 원소에 대해 참이다.
-      <ol>
-        <li>$P(e)$가 참이다.</li>
-        <li>$P(x)$가 참이라면 $P(S(x))$가 참이다.</li>
-      </ol>
-    </li>
-  </ol>
-</blockquote>
-
-<p>데데킨트의 대답에 외계인은 흡족해했지만, 이내 또다시 의아하다는 표정을 지었습니다.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>외계인</strong>
-<p>세 번째 조건에 "임의의 명제"라는 표현이 말이 돼? $P(x)$가 임의의 명제라면 $P(x)$는 "$x$가 자연수이다" 가 될 수도 있잖아. 하지만 자연수의 정의에 자연수에 대한 명제가 포함되는 건 순환논법일 텐데?</p>
-<strong>데데킨트</strong>
-<p>엇...그런가...?</p>
-<strong>외계인</strong>
-<p>애초에 "명제"라는 것이 정확히 뭐야? "$x$는 자기 자신을 포함하지 않는 집합이다" 는 잘 정의된 명제야?</p>
-<strong>디멘</strong>
-<p>(만약 $x$가 자기 자신을 포함하지 않는 집합이라면 $x$는 $x$의 정의에 해당하므로 자기 자신을 포함하게 되고, $x$가 자기 자신을 포함하는 집합이라면 $x$는 $x$의 정의에 해당하지 않으므로 자기 자신을 포함하지 않게 되고...엥?)</p>
-</div>
-
-<div style="margin: 1em auto"></div>
-<p>뜻밖의 지적에 데데킨트가 우물쭈물하자 옆에서 뢰벤하임이라는 사람이 끼어들었습니다.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>뢰벤하임</strong>
-<p>확실히 "임의의 명제"라는 표현은 문제가 있어 보이네. 아무래도 수학에서 이런 표현은 제한해야겠어. 이렇게 제한된 논리학을 <strong>1차 논리</strong>라고 부르자.</p>
-</div>
-
-<p><img src="/public/low7.jpg" style="width: 100%; max-width: 500px; margin: 0 auto" /></p>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>데데킨트</strong>
-<p>그렇다면 이제 어떻게 1차 논리로 자연수를 정확하게 정의할 수 있는지 알아봐야겠군.</p>
-</div>
-
-<div style="margin: 1em auto"></div>
-<p>이 말에 스콜렘이라는 사람이 불쑥 나타났습니다.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>스콜렘</strong>
-<p>맞아. 그리고 내가 이 질문에 대한 답을 발견했어.</p>
-</div>
-
-<div style="margin: 1em auto"></div>
-<p>스콜렘의 발언에 모두가 주의를 집중했습니다.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>스콜렘</strong>
-<p><strong>불가능해.</strong> 1차 논리로는 자연수의 필요충분조건을 기술할 수 없어. 구체적으로, 자연수의 정의를 시도하는 모든 1차 논리적 정의에는 자연수가 아닌 반례가 존재해. <strong>따라서 자연수는 논리로 환원될 수 없어.</strong> 자연수를 순환논법 없이는 정의할 수 없다는 말이야.</p>
-</div>
-
-<blockquote>
-  <p><strong>뢰벤하임-스콜렘 정리.</strong> 자연수를 비롯하여, 원소가 무한히 많은 수 체계는 1차 논리로 유일하게 특정될 수 없다.</p>
-</blockquote>
-
-<p><img src="/public/low8.jpg" style="width: 100%; max-width: 400px; margin: 2em auto" /></p>
-
-<p>순간 정적이 흘렀습니다.</p>
-<div style="margin: 2em auto"></div>
-
-<div style="display: grid; grid-template-columns: 5em 1fr;">
-<strong>외계인</strong>
-<p>그렇다면 인간들은 어떻게 자연수가 뭔지 아는 거야? 알고 보면 인간들은 저마다 자연수를 다르게 알고 있는 거 아냐?</p>
-</div>
-
-<div style="margin: 1em auto"></div>
-<p>외계인의 질문에 아무도 대답하지 못했습니다. 그들은 신기루 같은 자연수의 실체에 대해 할 말이 더 이상 남아 있지 않았습니다.</p>
-<div style="margin: 2em auto"></div>
-
-<p><img src="/public/low9.png" style="width: 100%; max-width: 400px; margin: 0 auto" /></p>
-
-<p><em>Note.</em> 이야기의 자연스러운 흐름을 위해 왜곡된 역사적 · 수학적 · 철학적 내용이 있습니다. 1차 논리의 탄생은 뢰벤하임을 비롯한 여러 수학자들의 점진적인 연구로 이루어졌습니다. 또한 데데킨트의 자연수 정의가 사용하는 2차 논리가 정말로 순환적인지에 관해서는 더 자세한 논의가 필요합니다. 마지막으로 스콜렘의 역설은 자연수에 관한 것이 아닌 집합론에 관한 것인데, 뢰벤하임-스콜렘 정리의 귀결이라는 점에서 두 현상은 유사하기 때문에 말풍선에 넣었습니다.</p>
-
-<h3 id="더-읽어보기">더 읽어보기</h3>
-
-<ul>
-  <li><a href="/2025/07/03/kripkenstein">크립키-비트겐슈타인 역설</a></li>
-  <li><a href="/2025/07/21/private-language">사적 언어</a></li>
-  <li><a href="/2025/04/10/completeness-theorem">뢰벤하임-스콜렘 정리</a></li>
-  <li><a href="https://plato.stanford.edu/entries/logic-higher-order/#SetTheoSheeClot">2차 논리는 “양의 탈을 쓴 집합론”인가?</a></li>
-</ul>
 
   </div>
   <div style="margin-bottom: 6em"></div>

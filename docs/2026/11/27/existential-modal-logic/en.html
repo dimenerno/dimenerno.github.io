@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+  <link href="http://gmpg.org/xfn/11" rel="profile" />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&display=swap" rel="stylesheet">
+  
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1"
+  />
+
+  
+  
+  <title data-title-ko="Existentialist Modal Logic · 디멘의 블로그" data-title-en="Existentialist Modal Logic · Jeongdam&#39;s Blog">Existentialist Modal Logic · Jeongdam&#39;s Blog</title>
+
+  <style>
+    .answer {
+      display: none;
+      margin-top: 10px;
+      color: var(--text);
+    }
+  </style>
+
+<style>
+  .lang-toggle-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    margin-right: 0.5em;
+  }
+
+  .lang-label {
+    font-size: 0.9em;
+    line-height: 1;
+  }
+
+  .switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+  }
+
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--border-strong);
+    transition: 0.4s;
+    border-radius: 24px;
+  }
+
+  .slider::before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+  }
+
+  .switch input:checked + .slider {
+    background-color: var(--text);
+  }
+
+  .switch input:checked + .slider::before {
+    transform: translateX(20px);
+  }
+
+  .lang-ko, .lang-en {
+  transition: opacity 0.3s ease;
+}
+</style>
+
+  <script>
+    function toggleAnswer(id) {
+      const answer = document.getElementById("answer" + id);
+      if (answer.style.display === "none" || answer.style.display === "") {
+        answer.style.display = "block";
+      } else {
+        answer.style.display = "none";
+      }
+    }
+  </script>
+
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [
+          ["$", "$"],
+          ["\\(", "\\)"],
+        ],
+        macros: {
+          // MathJax 4 draws \models as the tiny U+22A7; render it as the full-size ⊨ like LaTeX does
+          models: "\\vDash",
+        },
+      },
+      output: {
+        font: "mathjax-tex", // classic TeX font from MathJax 3 (the v4 default draws a small \vDash)
+        displayOverflow: "linebreak", // break long display equations to fit the column
+        linebreaks: { inline: true, width: "100%" }, // let inline math wrap with the text
+      },
+      svg: {
+        fontCache: "global",
+        scale: 0.9,
+      },
+    };
+  </script>
+  <script
+    type="text/javascript"
+    id="MathJax-script"
+    async
+    src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-svg-nofont.js"
+  ></script>
+
+  
+  <link rel="canonical" href="/2026/11/27/existential-modal-logic/en" />
+  
+
+  <link rel="stylesheet" href="/public/css/poole.css" />
+  <link rel="stylesheet" href="/public/css/syntax.css" />
+  <link rel="stylesheet" href="/public/css/lanyon.css" />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400"
+  />
+
+
+  <link
+    rel="apple-touch-icon-precomposed"
+    sizes="144x144"
+    href="/public/apple-touch-icon.png"
+  />
+  <link rel="shortcut icon" href="/public/favicon.ico" />
+  <link
+    rel="alternate"
+    type="application/rss+xml"
+    title="RSS"
+    href=""
+  />
+
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-PVGYLWF7GR"
+  ></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+
+    gtag("config", "G-PVGYLWF7GR");
+  </script>
+</head>
+
+
+  <style>
+    /* 검색 입력창 */
+    #search-input {
+      padding: 6px 12px;
+      font-family: inherit; /* use the site font (form fields don't inherit it by default) */
+      font-size: 15px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      outline: none;
+      transition: all 0.2s ease-in-out;
+      width: 90%;
+      max-width: 240px;
+      background-color: var(--bg-raised);
+    }
+
+    #search-input::placeholder {
+      color: var(--slate);
+    }
+
+    /* 입력창 포커스 시 */
+    #search-input:focus {
+      border-color: var(--border-strong);
+      background-color: var(--bg-raised);
+    }
+
+    @media (max-width: 600px) {
+      .lang-label {
+        display: none;
+      }
+    }
+  </style>
+
+  <body>
+    <!-- Target for toggling the sidebar `.sidebar-checkbox` is for regular styles, `#sidebar-checkbox` for behavior. -->
+<input type="checkbox" class="sidebar-checkbox" id="sidebar-checkbox" />
+
+<!-- Toggleable sidebar -->
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-item">
+    <p class="lang-ko"></p>
+    <p class="lang-en" style="display: none;"></p>
+  </div>
+
+  <nav class="sidebar-nav">
+    <a
+    class="sidebar-nav-item lang-ko"
+    href="/"
+    >메인</a>
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/"
+    >Main</a
+  >
+       
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/about/"
+      >저에 대하여</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/about/"
+    >About Me</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/archive-date/"
+      >날짜별로 보기</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/archive-date/"
+    >List by dates</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/archive-tag/"
+      >주제별로 보기</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/archive-tag/"
+    >List by topics</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/random/"
+      >랜덤 포스트</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/random/"
+    >Go to a random post</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/notes/"
+      >복습노트 아카이브</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/notes/"
+    >Maths Review Notes (Korean)</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/guestbook/"
+      >방명록</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/guestbook/"
+    >Guestbook</a
+  >
+          
+  </nav>
+
+  <div class="sidebar-item">
+    <p>&copy; 2026. All rights reserved.</p>
+    <p style="color: var(--sidebar-bg)">
+      &copy; 2026. 디멘 reserved by 곰댕.
+    </p>
+  </div>
+</div>
+
+
+    <!-- Wrap is the content to shift when toggling the sidebar. We wrap the
+         content to avoid any CSS collisions with our real content. -->
+    <div class="wrap">
+      <div class="masthead" style="width: 100%">
+        <div
+          class="container"
+          style="
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0px;
+            margin-left: 4em;
+            margin-right: 0;
+            max-width: none;
+            overflow-y: hidden;
+          "
+        >
+          <h3
+            class="masthead-title"
+            style="
+              display: flex;
+              flex-direction: row;
+              gap: 0.3em;
+              align-items: end;
+              line-height: 1;
+            "
+          >
+            <a
+              href="/"
+              style="white-space: nowrap"
+              class="lang-ko"
+              title="Home"
+              >디멘의 블로그</a>
+            <a
+              href="/"
+              style="white-space: nowrap"
+              class="lang-en"
+              title="Home"
+            >Jeongdam's Blog</a>
+            <small><div class="lang-ko"></div>
+              <div class="lang-en"></div></small>
+
+          </h3>
+          <form
+            id="search-form"
+            action="/search.html"
+            method="get"
+            style="display: flex; justify-content: end; padding-right: 1em"
+          >
+            <input
+              type="text"
+              name="q"
+              id="search-input"
+              placeholder="검색"
+            />
+          </form>
+
+          <div class="lang-toggle-wrapper">
+            <span class="lang-label">EN</span>
+            <label class="switch">
+              <input type="checkbox" id="lang-toggle"/>
+              <span class="slider round"></span>
+            </label>
+            <span class="lang-label">한</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container content"><div class="post">
+  <h1 class="post-title">Existentialist Modal Logic</h1>
+  <span class="post-date">
+    27 Nov 2026
+    <button type="button" class="pdf-export" onclick="exportPDF()" title="Save as PDF">PDF</button>
+  </span>
+  
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/philosophy/'" >Philosophy</div>
+      
+      <div class="tag" onclick="location.href='/tags/essay/'" >Essay</div>
+      
+      <div class="tag" onclick="location.href='/tags/logic/'" >Logic</div>
+      
+    </div>
+  
+  <p>People like dichotomies. We divide sex into male and female, academic disciplines into the humanities and the sciences, the mind into intellect and emotion, and ideology into left and right. Ever since Zoroaster, the habit of dividing the world into two camps, and furthermore of taking one of them as “our” camp, seems to have never left us.</p>
+
+<p>The clash between Heidegger and Cassirer over the interpretation of Kant at the 1929 Davos conference made it clear to the scholars of the time that a new dichotomy had been drawn within philosophy. One camp believed that the aim of philosophy was to understand the problems of existence arising from human finitude; the other believed that it was to understand the world as a whole through clear logic and method.</p>
+
+<p>As it happens, the former consisted largely of Germans, Frenchmen and literary figures, and the latter of Jews, Englishmen, mathematicians and scientists. It was only a matter of time before hostility grew beneath the surface of academic dispute. Eventually the two camps broke off, each dismissing the other’s philosophy as unintelligible wordplay or empty elitism. The loss this caused to philosophy cannot be overstated. For what philosophy aims at is neither an understanding of man nor an understanding of the world.</p>
+
+<p>The aim of philosophy is an understanding of <em>the world as seen by man</em>, and an understanding of <em>man as belonging to the world</em>. Behind Camus’s characterization of the absurd in <em>The Myth of Sisyphus</em> as “the confrontation between the human call and the unreasonable silence of the world,” and Sellars’s characterization of the aim of theory in “Philosophy and the Scientific Image of Man” as “making it our world and no longer an alien appendage,” lies the fact that the problems of philosophy are always dialectical. As long as we cling to dichotomies such as Anglo-American vs. Continental philosophy, analytic philosophy vs. phenomenology, or Frege-Russell-Carnap vs. Hegel-Marx-Husserl, we can solve neither the problems of logic nor those of existence.</p>
+
+<hr />
+
+<p>Recently, while thinking about various problems in modal logic and indexicals, I had the impression that these problems are dizzyingly close to existential ones. For instance, in <em>Being and Nothingness</em>, Sartre considers the following case while discussing the conditions of freedom. During a hike, I get tired and slump down by the roadside. My companions reproach me, saying that I could have endured my fatigue longer. It is certainly true that I could have walked further. But what would have had to be different for me to resist my fatigue? If it was possible only through a radical transformation of my being, then aren’t we imagining not “my becoming otherwise” but “becoming another me”?</p>
+
+<blockquote>
+  <p>Could I have done otherwise without markedly changing the organic totality of projects that I am, or would the fact of resisting my fatigue, rather than remaining a mere local and accidental modification of my behavior, be possible only with a radical transformation of my being-in-the-world — a transformation that is, moreover, possible? In other words, I could have done otherwise, agreed; but <em>at what cost?</em></p>
+
+  <p><em>Being and Nothingness</em>, p. 498 (French ed.)</p>
+</blockquote>
+
+<p>A deal that demands my being as its price is never a fair one. Replacing my being for the sake of freedom is a case of the cure being worse than the disease. The freedom thus gained is nothing more than a formal fantasy. It is like killing oneself in a prison cell in order to be freed from confinement. One would no longer be confined, but one would also have thrown away the original purpose of escaping confinement — the drive toward life and freedom.</p>
+
+<p>We have run into a dilemma. Freedom demands that I be able to become otherwise, and being demands that I be here now. But this dilemma does not show up only when we think about existence. In fact, one could say that stitching this dilemma together is the very aim of modal logic. Consider the following sentences.</p>
+
+<ol>
+  <li>I could have eaten rice instead of bread for breakfast this morning.</li>
+  <li>I could have been an astronomy student instead of a philosophy student.</li>
+  <li>I could have been a woman instead of a man.</li>
+  <li>I could have been my younger sibling instead of me.</li>
+  <li>I could have been Gödel instead of me.</li>
+  <li>I could have been bread instead of a human.</li>
+</ol>
+
+<p>1 seems clearly true. Some might argue for strong determinism and say that even 1 is false, but it seems to me that our intuition that 1 is true is far stronger than the grounds for strong determinism.</p>
+
+<p>2 demands more changes to reality than 1. For instance, if the book I loved in school had been <em>Cosmos</em> instead of <em>Gödel, Escher, Bach</em>, if the club I joined had been an astronomy club instead of a philosophy club, and if the philosophy department had admitted fewer students and the astronomy department more, then I might well have become an astronomy student. So 2, though less obvious than 1, also seems true.</p>
+
+<p>For 3 to be true, we must go back to the origin of my existence and make a change at the moment of fertilization. Since genetic sex is determined by the sex chromosome of the sperm, a different sperm would have had to fertilize the egg for me to be born a woman. But it is doubtful whether the “I” born from a different sperm could also be called me. This unclarity only grows in 4 and 5.</p>
+
+<p>Finally, 6 seems clearly false. It is hard to even make out what the statement that I could have been bread means. So somewhere between 1 and 5 lies a boundary that constitutes my “essence,” or something like it.</p>
+
+<p>The main task of modal logic is to construct a semantics that makes 1 and 2 (probably) true, 5 and 6 (probably) false, and handles 3 and 4 appropriately. Possible world theory, theories of epistemic indeterminacy, Kripke’s rigid designators, haecceitism and the like are all different answers to the question of where and how to draw this boundary.</p>
+
+<p>For instance, according to Lewis, “I could have eaten rice instead of bread this morning” is true because there exists a possible world in which my <em>counterpart</em> ate rice for breakfast. And my counterpart is not me, but merely someone sufficiently similar to me. How similar an object must be to qualify as my counterpart depends on what we take to be important. If we emphasize genetic origin, no female object in any possible world can be my counterpart; but if we emphasize the life one has lived, there can be a female counterpart of me.</p>
+
+<p>But who decides what is important? If the boundary between 1 and 5 is not drawn in advance by the world, that is, if the criteria for selecting counterparts are arbitrary, then it is ultimately I who draw the boundary. This is precisely the situation Sartre points to when he says that “existence precedes essence,” and that we feel anguish in the face of this fact.</p>
+
+<hr />
+
+<p>Evelyn, the protagonist of <em>Everything Everywhere All at Once</em>, travels across the multiverse and meets countless versions of herself. There is Evelyn the movie star, Evelyn the chef, Evelyn in a world where people have hot dogs for fingers, and even Evelyn as a rock in a world where life never arose. The vertigo she feels before these endless “I”s is the vertigo that comes when the qualifications for being a counterpart are infinitely loose. If even a rock can be my counterpart, then 6 is true as well.</p>
+
+<p>But let us imagine this. What if the criteria for counterparthood had been much stricter as Evelyn jumped across the multiverse — how would the film have been different? For example, if the counterpart relation between two universes (possible worlds) held only when one was not only born of the same origin but also lived a similar life, the possible “I”s that Evelyn would have met would have been far fewer, and the <strong>weight</strong> of existence that fell upon her would have been considerably lighter.</p>
+
+<p>Therefore, investigating the semantics of modal logic is not distinct from investigating human existence. A flexible modal logic brings on existential vertigo in return for freedom, and a strict modal logic limits the possibilities of freedom in return for a stable existence. Logic hands us the abacus for counting possibilities, and the fingers of existence flick its beads.</p>
+
+</div>
+
+
+
+<script>
+  // Wait for MathJax to finish typesetting so equations are in the PDF.
+  function exportPDF() {
+    var ready = (window.MathJax && MathJax.startup && MathJax.startup.promise) || Promise.resolve();
+    ready.then(function () { window.print(); });
+  }
+
+  // Opened from the main page's PDF link: export once everything has loaded.
+  if (new URLSearchParams(location.search).has("print")) {
+    window.addEventListener("load", function () {
+      history.replaceState(null, "", location.pathname);
+      exportPDF();
+    });
+  }
+</script>
+</div>
+    </div>
+
+    <label for="sidebar-checkbox" class="sidebar-toggle"></label>
+
+    <script src="/public/js/script.js"></script>
+    <script src="/public/js/lang.js"></script>
+  </body>
+</html>
