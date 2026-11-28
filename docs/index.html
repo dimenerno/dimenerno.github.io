@@ -2,7 +2,13 @@
 <html lang="en-us">
   <head>
   <link href="http://gmpg.org/xfn/11" rel="profile" />
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var lang = "en";
+      try { lang = localStorage.getItem("lang") || "en"; } catch (e) {}
+      document.documentElement.setAttribute("data-lang", lang === "ko" ? "ko" : "en");
+    })();
+  </script>
   
   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
 
@@ -116,7 +122,8 @@
       },
       svg: {
         fontCache: "global",
-        scale: 0.9,
+        // English (CMU Serif) pages use 1.0; Korean (Eulyoo1945) keeps 0.9
+        scale: document.documentElement.getAttribute("data-lang") === "en" ? 1.0 : 0.9,
       },
     };
   </script>
@@ -489,7 +496,7 @@
     <p class="fade-rise-3 lang-en">
       A blog on logic, philosophy, and mathematics.<br />
       You can read my most recent posts below.<br />
-      <small>한국어로 읽기 위해서는 상단의 토글을 눌러주세요.</small>
+      <small style="display: inline-block; margin-top: 0.8em">한국어로 읽기 위해서는 상단의 토글을 눌러주세요.</small>
     </p>
   </div>
 </div>

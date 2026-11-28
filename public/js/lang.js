@@ -1,5 +1,6 @@
 function updateLanguageUI(lang) {
   const isEnglish = lang === "en";
+  document.documentElement.setAttribute("data-lang", isEnglish ? "en" : "ko");
   document.querySelectorAll(".lang-ko").forEach((el) => {
     el.style.display = isEnglish ? "none" : "block";
   });

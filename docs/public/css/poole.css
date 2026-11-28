@@ -72,6 +72,39 @@ mjx-container {
   font-display: swap;
 }
 
+/* CMU Serif (Computer Modern) for English text */
+@font-face {
+  font-family: "CMU Serif";
+  src: url("./ttf/cmunrm.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CMU Serif";
+  src: url("./ttf/cmunti.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CMU Serif";
+  src: url("./ttf/cmunbx.ttf") format("truetype");
+  font-weight: 600 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CMU Serif";
+  src: url("./ttf/cmunbi.ttf") format("truetype");
+  font-weight: 600 900;
+  font-style: italic;
+  font-display: swap;
+}
+
 * {
   -webkit-box-sizing: border-box;
   -moz-box-sizing: border-box;
@@ -91,10 +124,18 @@ html {
   font-size: 17px;
   line-height: 1.85;
 }
+/* English mode: CMU Serif (Korean glyphs still fall back to Eulyoo1945) */
+html[data-lang="en"] {
+  font-family: "CMU Serif", "Eulyoo1945", serif;
+  line-height: 1.6;
+}
 @media (min-width: 38em) {
   html {
     font-size: 18.5px;
     line-height: 1.9;
+  }
+  html[data-lang="en"] {
+    line-height: 1.65;
   }
 }
 

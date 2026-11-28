@@ -3,8 +3,11 @@
   "configurations": [
     {
       "name": "site",
-      "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "4100", "--directory", "docs"],
+      "runtimeExecutable": "zsh",
+      "runtimeArgs": [
+        "-lc",
+        "LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 bundle exec jekyll serve --port 4100"
+      ],
       "port": 4100
     }
   ]
