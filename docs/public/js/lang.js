@@ -24,6 +24,36 @@ function updateLanguageUI(lang) {
   }
 }
 
+// MathJax scale per language (must match the initial value in _includes/head.html)
+function mathScaleFor(lang) {
+  return lang === "en" ? 1.0 : 0.9;
+}
+
+// Re-typeset math at the new language's scale without reloading the page
+// (used on pages like the home page, where the toggle doesn't navigate).
+function updateMathScale(lang) {
+  const scale = mathScaleFor(lang);
+  const mj = window.MathJax;
+  if (!mj) return;
+
+  // MathJax hasn't loaded yet: just change the config it will start with
+  if (!mj.startup || !mj.startup.output) {
+    if (mj.svg) mj.svg.scale = scale;
+    return;
+  }
+
+  const output = mj.startup.output;
+  if (output.options.scale === scale) return;
+  output.options.scale = scale;
+
+  const STATE = mj._ && mj._.core && mj._.core.MathItem && mj._.core.MathItem.STATE;
+  mj.startup.promise = mj.startup.promise.then(() => {
+    // Re-measure from METRICS too: the surrounding font changed with the language,
+    // and posts that were hidden when first typeset get measured properly.
+    mj.startup.document.rerender(STATE ? STATE.METRICS : undefined);
+  });
+}
+
 function maybeRedirectOnLang(lang) {
   const currentPath = window.location.pathname;
   const postPattern = /^\/(\d{4}\/\d{2}\/\d{2}\/[^\/]+)(\/en)?\/?$/;
@@ -41,12 +71,15 @@ function maybeRedirectOnLang(lang) {
     if (lang === "ko" && isEnglishPath) {
       console.log("🇰🇷 Redirecting to KO version:", basePath);
       window.location.replace(basePath + window.location.search);
+      return true;
     } else if (lang === "en" && !isEnglishPath) {
       const enPath = basePath + "/en";
       console.log("🇺🇸 Redirecting to EN version:", enPath);
       window.location.replace(enPath + window.location.search);
+      return true;
     }
   }
+  return false;
 }
 
 function waitForToggleAndInit() {
@@ -60,7 +93,10 @@ function waitForToggleAndInit() {
       const newLang = toggle.checked ? "ko" : "en";
       localStorage.setItem("lang", newLang);
       updateLanguageUI(newLang);
-      maybeRedirectOnLang(newLang);
+      // Pages that switch to another URL get the right scale on load
+      if (!maybeRedirectOnLang(newLang)) {
+        updateMathScale(newLang);
+      }
     });
   } else {
     requestAnimationFrame(waitForToggleAndInit);
