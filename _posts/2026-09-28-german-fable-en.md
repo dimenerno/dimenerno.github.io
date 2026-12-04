@@ -2,7 +2,7 @@
 layout: post
 title: "The Liar's Bridge"
 date: 2026-09-28
-tags: ["Logic"]
+tags: ["Logic", "Fable"]
 lang: en
 related:
 ---

@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Natural Numbers as a Mirage: A Short Story in Logic"
+title: "Natural Numbers as a Mirage"
 date: 2025-09-14
-tags: ["Philosophy", "Logic"]
+tags: ["Philosophy", "Logic", "Fable"]
 lang: en
 related:
 ---

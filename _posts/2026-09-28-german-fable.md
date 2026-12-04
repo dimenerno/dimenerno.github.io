@@ -2,7 +2,7 @@
 layout: post
 title: "거짓말쟁이 다리 이야기"
 date: 2026-09-28
-tags: ["논리학"]
+tags: ["논리학", "우화"]
 related:
 ---
 
