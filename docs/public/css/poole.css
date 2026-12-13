@@ -120,14 +120,13 @@ body {
 }
 
 html {
-  font-family: "Eulyoo1945", serif;
+  font-family: "Wanted Sans", sans-serif;
   font-size: 17px;
   line-height: 1.85;
 }
-/* English mode: CMU Serif (Korean glyphs still fall back to Eulyoo1945) */
+/* English mode: same font, tighter line height */
 html[data-lang="en"] {
-  font-family: "CMU Serif", "Eulyoo1945", serif;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 @media (min-width: 38em) {
   html {
@@ -135,7 +134,7 @@ html[data-lang="en"] {
     line-height: 1.9;
   }
   html[data-lang="en"] {
-    line-height: 1.7;
+    line-height: 1.8;
   }
 }
 
@@ -166,7 +165,7 @@ h4,
 h5,
 h6 {
   margin-bottom: 0.8rem;
-  font-weight: bold;
+  font-weight: 700; /* Wanted Sans Bold */
   line-height: 1.5;
   color: var(--text);
   text-rendering: optimizeLegibility;
@@ -175,7 +174,6 @@ h6 {
 h1 {
   font-size: 2rem;
   margin-bottom: 1.5rem;
-  font-weight: 800;
 }
 h2 {
   margin-top: 2.4rem;
