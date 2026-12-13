@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+  <link href="http://gmpg.org/xfn/11" rel="profile" />
+  <script>
+    (function () {
+      var lang = "en";
+      try { lang = localStorage.getItem("lang") || "en"; } catch (e) {}
+      document.documentElement.setAttribute("data-lang", lang === "ko" ? "ko" : "en");
+    })();
+  </script>
+  
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1"
+  />
+
+  
+  
+  <title data-title-ko="Proof of Immortality by Suicide · 디멘의 블로그" data-title-en="Proof of Immortality by Suicide · Jeongdam&#39;s Blog">Proof of Immortality by Suicide · Jeongdam&#39;s Blog</title>
+
+  <style>
+    .answer {
+      display: none;
+      margin-top: 10px;
+      color: var(--text);
+    }
+  </style>
+
+<style>
+  .lang-toggle-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    margin-right: 0.5em;
+  }
+
+  .lang-label {
+    font-size: 0.9em;
+    line-height: 1;
+  }
+
+  .switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+  }
+
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--border-strong);
+    transition: 0.4s;
+    border-radius: 24px;
+  }
+
+  .slider::before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+  }
+
+  .switch input:checked + .slider {
+    background-color: var(--text);
+  }
+
+  .switch input:checked + .slider::before {
+    transform: translateX(20px);
+  }
+
+  .lang-ko, .lang-en {
+  transition: opacity 0.3s ease;
+}
+</style>
+
+  <script>
+    function toggleAnswer(id) {
+      const answer = document.getElementById("answer" + id);
+      if (answer.style.display === "none" || answer.style.display === "") {
+        answer.style.display = "block";
+      } else {
+        answer.style.display = "none";
+      }
+    }
+  </script>
+
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [
+          ["$", "$"],
+          ["\\(", "\\)"],
+        ],
+        macros: {
+          // MathJax 4 draws \models as the tiny U+22A7; render it as the full-size ⊨ like LaTeX does
+          models: "\\vDash",
+        },
+      },
+      output: {
+        font: "mathjax-tex", // classic TeX font from MathJax 3 (the v4 default draws a small \vDash)
+        displayOverflow: "linebreak", // break long display equations to fit the column
+        linebreaks: { inline: true, width: "100%" }, // let inline math wrap with the text
+      },
+      svg: {
+        fontCache: "global",
+        // English (CMU Serif) pages use 1.0; Korean (Eulyoo1945) keeps 0.9
+        scale: document.documentElement.getAttribute("data-lang") === "en" ? 1.0 : 0.9,
+      },
+    };
+  </script>
+  <script
+    type="text/javascript"
+    id="MathJax-script"
+    async
+    src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-svg-nofont.js"
+  ></script>
+
+  
+  <link rel="canonical" href="/2026/12/13/quantum-immortality/en" />
+  
+
+  <link rel="stylesheet" href="/public/css/poole.css" />
+  <link rel="stylesheet" href="/public/css/syntax.css" />
+  <link rel="stylesheet" href="/public/css/lanyon.css" />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400"
+  />
+
+
+  <link
+    rel="apple-touch-icon-precomposed"
+    sizes="144x144"
+    href="/public/apple-touch-icon.png"
+  />
+  <link rel="shortcut icon" href="/public/favicon.ico" />
+  <link
+    rel="alternate"
+    type="application/rss+xml"
+    title="RSS"
+    href=""
+  />
+
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-PVGYLWF7GR"
+  ></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+
+    gtag("config", "G-PVGYLWF7GR");
+  </script>
+</head>
+
+
+  <style>
+    /* 검색 입력창 */
+    #search-input {
+      padding: 6px 12px;
+      font-family: inherit; /* use the site font (form fields don't inherit it by default) */
+      font-size: 15px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      outline: none;
+      transition: all 0.2s ease-in-out;
+      width: 90%;
+      max-width: 240px;
+      background-color: var(--bg-raised);
+    }
+
+    #search-input::placeholder {
+      color: var(--slate);
+    }
+
+    /* 입력창 포커스 시 */
+    #search-input:focus {
+      border-color: var(--border-strong);
+      background-color: var(--bg-raised);
+    }
+
+    @media (max-width: 600px) {
+      .lang-label {
+        display: none;
+      }
+    }
+  </style>
+
+  <body>
+    <!-- Target for toggling the sidebar `.sidebar-checkbox` is for regular styles, `#sidebar-checkbox` for behavior. -->
+<input type="checkbox" class="sidebar-checkbox" id="sidebar-checkbox" />
+
+<!-- Toggleable sidebar -->
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-item">
+    <p class="lang-ko"></p>
+    <p class="lang-en" style="display: none;"></p>
+  </div>
+
+  <nav class="sidebar-nav">
+    <a
+    class="sidebar-nav-item lang-ko"
+    href="/"
+    >메인</a>
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/"
+    >Main</a
+  >
+       
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/about/"
+      >저에 대하여</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/about/"
+    >About Me</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/archive-date/"
+      >날짜별로 보기</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/archive-date/"
+    >List by dates</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/archive-tag/"
+      >주제별로 보기</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/archive-tag/"
+    >List by topics</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/random/"
+      >랜덤 포스트</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/random/"
+    >Go to a random post</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/on-ai-use/"
+      >AI 사용에 관하여</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/on-ai-use/"
+    >On AI Use</a
+  >
+          
+  </nav>
+
+  <div class="sidebar-item">
+    <p>&copy; 2026. All rights reserved.</p>
+    <p style="color: var(--sidebar-bg)">
+      &copy; 2026. 디멘 reserved by 곰댕.
+    </p>
+  </div>
+</div>
+
+
+    <!-- Wrap is the content to shift when toggling the sidebar. We wrap the
+         content to avoid any CSS collisions with our real content. -->
+    <div class="wrap">
+      <div class="masthead" style="width: 100%">
+        <div
+          class="container"
+          style="
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0px;
+            margin-left: 4em;
+            margin-right: 0;
+            max-width: none;
+            overflow-y: hidden;
+          "
+        >
+          <h3
+            class="masthead-title"
+            style="
+              display: flex;
+              flex-direction: row;
+              gap: 0.3em;
+              align-items: end;
+              line-height: 1;
+            "
+          >
+            <a
+              href="/"
+              style="white-space: nowrap"
+              class="lang-ko"
+              title="Home"
+              >디멘의 블로그</a>
+            <a
+              href="/"
+              style="white-space: nowrap"
+              class="lang-en"
+              title="Home"
+            >Jeongdam's Blog</a>
+            <small><div class="lang-ko"></div>
+              <div class="lang-en"></div></small>
+
+          </h3>
+          <form
+            id="search-form"
+            action="/search.html"
+            method="get"
+            style="display: flex; justify-content: end; padding-right: 1em"
+          >
+            <input
+              type="text"
+              name="q"
+              id="search-input"
+              placeholder="검색"
+            />
+          </form>
+
+          <div class="lang-toggle-wrapper">
+            <span class="lang-label">EN</span>
+            <label class="switch">
+              <input type="checkbox" id="lang-toggle"/>
+              <span class="slider round"></span>
+            </label>
+            <span class="lang-label">한</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container content"><div class="post">
+  <h1 class="post-title">Proof of Immortality by Suicide</h1>
+  <span class="post-date">
+    13 Dec 2026
+    <button type="button" class="pdf-export" onclick="exportPDF()" title="Save as PDF">PDF</button>
+  </span>
+  
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/philosophy/'" >Philosophy</div>
+      
+    </div>
+  
+  <p>It is widely held that the brain is a biological computer and that consciousness is the program it runs. It is commonly called <strong>computationalism</strong> about consciousness. According to computationalism, a sufficiently advanced computer program is conscious. Perhaps today’s AI is conscious already.</p>
+
+<p>Another view that has gained wide currency is the <strong>multiverse theory</strong>. On this theory, whenever a probabilistic quantum event occurs, the universe branches into one in which the event occurs and one in which it does not. For instance, if we put a cat in a box that releases poison with probability $1/2$ and wait, our universe branches into one where the cat dies and one where the cat lives.</p>
+
+<p>Computationalism and the multiverse theory are not confined to science fiction. Computationalism is the de facto paradigm of contemporary neuroscience. The multiverse theory, meanwhile, resolves not only the interpretation problem of quantum mechanics but also the fine-tuning problem. This is the problem that our universe seems to have been “fine-tuned” for life to emerge. For example, had the cosmological constant $\Lambda$ differed at the 120th decimal place, either no star could have formed or the universe itself could not have held together. How could such a slim chance have been realized? The multiverse theory answers: there are countless universes, each with its own values of the constants, and we merely happen to be in one of them.</p>
+
+<p>Thus, the combination of computationalism and the multiverse theory resolves the hard problem of consciousness, the interpretation problem of quantum mechanics, and the fine-tuning problem all at once. It is arguably <em>the most promising metaphysics we have</em>. Its only drawback is that it cannot be tested.</p>
+
+<p>But what if there were a groundbreaking way to test computationalism and the multiverse theory <em>at the same time</em>? And what if it were something you could actually carry out?</p>
+
+<p>The experiment goes as follows. In a sealed room, set up a radiation detector facing a uranium particle. Wire the detector to a charcoal briquette so that the briquette ignites the moment the particle emits radiation. You then take enough sleeping pills to stay unconscious for a whole day, and enter the room.</p>
+
+<p>How does this prove the multiverse theory? Suppose that in any given hour, the particle emits radiation with probability 50%. If the multiverse theory is true, you will die in most branches, but in one branch you will spend the day and walk out unscathed. The onlookers in that branch will have to choose between two beliefs: that an event of probability $1/2^{24} \approx 0.00000006$ has just been realized, or that your survival has been “fine-tuned” by the multiverse. Which choice is the rational one seems clear.</p>
+
+<p>And there is better news. If you carry out this experiment, you will <strong>necessarily</strong> experience the branch in which you spend the day unscathed. For <em>death is not experienced.</em></p>
+
+<p>What does this mean? Imagine the following future. A tumor has developed in your brain and must be surgically removed. The operation is risky, and your brain may undergo necrosis on the table. Fortunately, in this future we have the technology to scan a brain perfectly. Hence the hospital scans your brain right before the operation, and decides that should anything go wrong, they will scrape out the original brain and implant an artificial one modeled on the scan. You lie on the operating table, go under general anesthesia, and the operation begins. Something does go wrong, and your brain is replaced with the artificial one.</p>
+
+<p>A few hours later, you wake up from anesthesia perfectly fine. Are you still you?</p>
+
+<p>According to computationalism, the answer is “yes.” For a neural network that duplicates your brain has the very same consciousness as you. The identity between you before the operation and you after it is thus as undeniable as the identity between you before falling asleep and you after waking up.</p>
+
+<p>Now consider a second scenario. This time artificial-brain technology is still premature: an artificial brain fails with probability 50% when it is first switched on. So when your brain undergoes necrosis, the surgical team builds <strong>two</strong> miniature copies of your artificial brain, implants one on the left side of your skull and the other on the right, and switches them on simultaneously. The left one fails; the right one works.</p>
+
+<p>A few hours later, you wake up from anesthesia perfectly fine. Are you still you?</p>
+
+<p>Again, the answer should be “yes,” since this case is in effect no different from the previous one. The identity between you before and after the operation is as undeniable as the identity between you before falling asleep and after waking up. The only difference is that, while you were asleep, a copy of your brain was briefly placed at your bedside and then cleared away.</p>
+
+<p>By now the reader will have anticipated my conclusion. Namely, the case in which one of the two artificial brains fails the moment it is switched on is <em>identical</em> to the case in which you die instantly in one of two parallel branches. Hence, if what you experience in the former case is going under anesthesia and waking up unscathed, then what you experience in the latter case is entering the sealed room and walking out unscathed.</p>
+
+<p>Therefore, if computationalism and the multiverse theory are true, you are <strong>destined</strong> to survive the day in the sealed room and walk out. You will experience the branch in which you prove the multiverse theory, because your consciousness is anchored to the branches of the multiverse in which you survive. Your consciousness enjoys immortality.</p>
+
+</div>
+
+
+
+<script>
+  // Wait for MathJax to finish typesetting so equations are in the PDF.
+  function exportPDF() {
+    var ready = (window.MathJax && MathJax.startup && MathJax.startup.promise) || Promise.resolve();
+    ready.then(function () { window.print(); });
+  }
+
+  // Opened from the main page's PDF link: export once everything has loaded.
+  if (new URLSearchParams(location.search).has("print")) {
+    window.addEventListener("load", function () {
+      history.replaceState(null, "", location.pathname);
+      exportPDF();
+    });
+  }
+</script>
+</div>
+    </div>
+
+    <label for="sidebar-checkbox" class="sidebar-toggle"></label>
+
+    <script src="/public/js/script.js"></script>
+    <script src="/public/js/lang.js"></script>
+  </body>
+</html>
