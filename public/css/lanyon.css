@@ -35,27 +35,27 @@
 /* Prevent scroll on narrow devices */
 
 :root {
-  /* Warm beige palette */
-  --bg: #faf8f5; /* page background (warm paper) */
-  --bg-raised: #fbfaf9; /* inputs, toggle button */
-  --fill: #f6f2ec; /* code, tables, message boxes */
-  --fill-strong: #f1ece2; /* tag hover, hairlines */
-  --border: #ece6db;
-  --border-strong: #e2d9c8; /* blockquote bar, focused input */
-  --text: #433c34; /* body and headings */
-  --text-soft: #7a7064; /* secondary text */
-  --text-muted: #a89d8c; /* dates, captions */
-  --text-faint: #d6cdbf;
-  --link: #a8683a; /* warm brown links */
-  --quote-bg: #f6f2ec; /* blockquote background */
-  --quote-bar: #e8dfcf; /* blockquote left bar */
-  --sidebar-bg: #2b2620;
-  --sidebar-text: #fdf9f0;
+  /* Soft warm palette on white (lighter, less saturated beige) */
+  --bg: #ffffff; /* page background */
+  --bg-raised: #fcfbfb; /* inputs, toggle button */
+  --fill: #f8f5f1; /* code, tables, message boxes */
+  --fill-strong: #f3f0ea; /* tag hover, hairlines */
+  --border: #efece5;
+  --border-strong: #e7e2d8; /* blockquote bar, focused input */
+  --text: #423c35; /* body and headings */
+  --text-soft: #80776d; /* secondary text */
+  --text-muted: #aaa194; /* dates, captions */
+  --text-faint: #dfd9d1;
+  --link: #a06942; /* warm brown links */
+  --quote-bg: #fbf9f6; /* blockquote background */
+  --quote-bar: #ece6dd; /* blockquote left bar */
+  --sidebar-bg: #2a2621;
+  --sidebar-text: #fdfaf5;
 
-  /* Existing names, now warm */
-  --slate: #bbb1a0;
-  --lighter-slate: #e7dfd2;
-  --lightest-slate: #f6f2ec;
+  /* Existing names, soft warm */
+  --slate: #bcb4a7;
+  --lighter-slate: #ebe7df;
+  --lightest-slate: #f8f5f1;
 }
 
 
@@ -168,7 +168,7 @@ h6 {
   visibility: hidden;
   overflow-y: auto;
   font-size: 0.875rem; /* 15px */
-  color: rgba(253, 249, 240, 0.6);
+  color: rgba(253, 250, 245, 0.6);
   background-color: var(--sidebar-bg);
   -webkit-transition: all 0.3s ease-in-out;
   transition: all 0.3s ease-in-out;
