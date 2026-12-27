@@ -443,6 +443,504 @@
   
     <div class="post fade-in-section" data-lang="en" style="display: none">
       <h1 class="post-title">
+        <a href="/2025/09/14/alien-natural-numbers/en"> Natural Numbers as a Mirage </a>
+      </h1>
+    <span class="post-date">
+      14 Sep 2025
+      <a class="pdf-export" href="/2025/09/14/alien-natural-numbers/en?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/philosophy/'">
+        Philosophy
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/logic/'">
+        Logic
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/fable/'">
+        Fable
+      </div>
+      
+    </div>
+     <blockquote>
+  <p>This post was originally written in Korean, and has been machine translated into English. It may contain minor errors or unnatural expressions. Proofreading will be done in the near future.</p>
+</blockquote>
+
+<p>One day, Dimen encountered an alien. The alien asked Dimen:</p>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Alien</strong>
+<p>There's a concept that humans use which I don't understand. What exactly are natural numbers?</p>
+</div>
+
+<p><img src="/public/low1.png" style="width: 100%; max-width: 500px; margin: 0 auto" /></p>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Dimen</strong>
+<p>What do you mean? Natural numbers are a number system that starts from 1 and proceeds sequentially: 2, 3, … and so on.</p>
+<strong>Alien</strong>
+<p>Hmm... Then are these also natural numbers?</p>
+</div>
+
+<p><img src="/public/low2.png" style="width: 100%; max-width: 400px; margin: 0 auto" /></p>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Dimen</strong>
+<p>No way! Natural numbers continue indefinitely.</p>
+<strong>Alien</strong>
+<p>Continue indefinitely? Do you mean they form a loop? Then they would continue indefinitely like this: 1, 2, 3, 4, 5, 3, 4, 5, 3, 4, 5, …</p>
+</div>
+
+<p><img src="/public/low3.png" style="width: 100%; max-width: 400px; margin: 0 auto" /></p>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Dimen</strong>
+<p>Good heavens, that's not what I meant. They continue indefinitely without any loops.</p>
+<strong>Alien</strong>
+<p>Hmm... Then do they branch somewhere?</p>
+</div>
+
+<p><img src="/public/low4.png" style="width: 100%; max-width: 450px; margin: 0 auto" /></p>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Dimen</strong>
+<p>That's not it either! There are no branches!</p>
+<strong>Alien</strong>
+<p>I see. Then is $c$ also a natural number by any chance?</p>
+<strong>Dimen</strong>
+<p>$c$? What do you mean?</p>
+<strong>Alien</strong>
+<p>According to the definition of natural numbers you've given me, there's no reason why $c$ shouldn't be a natural number. You said natural numbers continue indefinitely, but you didn't say that all natural numbers are included in such a chain.</p>
+</div>
+
+<p><img src="/public/low5.png" style="width: 100%; max-width: 450px; margin: 0 auto" /></p>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Dimen</strong>
+<p>What is that supposed to be... Natural numbers contain only natural numbers!</p>
+<strong>Alien</strong>
+<p>Natural numbers contain only natural numbers—that's nothing but circular reasoning.</p>
+<strong>Dimen</strong>
+<p>Are you making fun of me?</p>
+<strong>Alien</strong>
+<p>What are you talking about? I genuinely don't understand what natural numbers are. You need to give me a proper definition of natural numbers for me to understand.</p>
+<strong>Dimen</strong>
+<p>Natural numbers are... well... that is... ugh, how do I explain this!</p>
+</div>
+
+<p><img src="/public/low6.jpg" style="width: 100%; max-width: 500px; margin: 0 auto" /></p>
+
+<p>At that moment, a person named Dedekind appeared.</p>
+<div style="margin: 2em auto"></div>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Dedekind</strong>
+<p>I shall resolve this problem definitively. Natural numbers are a set that satisfies the following three conditions. I have proven that a set satisfying these three conditions is unique, so there is no room for further misunderstanding.</p>
+</div>
+
+<blockquote>
+  <p><strong>Dedekind’s definition of natural numbers.</strong> If a set $A$, an element $e \in A$, and a function $S: A \to A$ satisfy the following three conditions, then $A$, $e$, and $S$ correspond to the set of natural numbers, $0$, and $x \mapsto x + 1$, respectively.</p>
+
+  <ol>
+    <li>There exists no $x$ such that $S(x) = e$.</li>
+    <li>If $S(x) = S(y)$, then $x = y$.</li>
+    <li>For any proposition $P(x)$ with domain $A$, if the following two conditions hold, then $P(x)$ is true for all elements of $A$:
+      <ol>
+        <li>$P(e)$ is true.</li>
+        <li>If $P(x)$ is true, then $P(S(x))$ is true.</li>
+      </ol>
+    </li>
+  </ol>
+</blockquote>
+
+<p>The alien was satisfied with Dedekind’s answer, but soon looked puzzled again.</p>
+<div style="margin: 2em auto"></div>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Alien</strong>
+<p>Does the expression "any proposition" in the third condition make sense? If $P(x)$ is any proposition, then $P(x)$ could be "$x$ is a natural number". But including a proposition about natural numbers in the definition of natural numbers would be circular reasoning, wouldn't it?</p>
+<strong>Dedekind</strong>
+<p>Oh... is that so...?</p>
+<strong>Alien</strong>
+<p>What exactly is a "proposition" anyway? Is "$x$ is a set that does not contain itself" a well-defined proposition?</p>
+<strong>Dimen</strong>
+<p>(If $x$ is a set that does not contain itself, then $x$ satisfies the definition of $x$, so it contains itself; but if $x$ is a set that contains itself, then $x$ does not satisfy the definition of $x$, so it does not contain itself... huh?)</p>
+</div>
+
+<div style="margin: 1em auto"></div>
+<p>As Dedekind hesitated at this unexpected criticism, a person named Löwenheim interjected from the side.</p>
+<div style="margin: 2em auto"></div>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Löwenheim</strong>
+<p>Indeed, the expression "any proposition" seems problematic. We should restrict such expressions in mathematics. Let us call this restricted logic <strong>first-order logic</strong>.</p>
+</div>
+
+<p><img src="/public/low7.jpg" style="width: 100%; max-width: 500px; margin: 0 auto" /></p>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Dedekind</strong>
+<p>Then we must now discover how to define natural numbers precisely using first-order logic.</p>
+</div>
+
+<div style="margin: 1em auto"></div>
+<p>At these words, a person named Skolem suddenly appeared.</p>
+<div style="margin: 2em auto"></div>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Skolem</strong>
+<p>Precisely. And I have discovered the answer to this question.</p>
+</div>
+
+<div style="margin: 1em auto"></div>
+<p>Everyone focused their attention on Skolem’s statement.</p>
+<div style="margin: 2em auto"></div>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Skolem</strong>
+<p><strong>It's impossible.</strong> First-order logic cannot describe the necessary and sufficient conditions for natural numbers. Specifically, every first-order logical definition that attempts to define natural numbers has counterexamples that are not natural numbers. <strong>Therefore, natural numbers cannot be reduced to logic.</strong> Natural numbers cannot be defined without circular reasoning.</p>
+</div>
+
+<blockquote>
+  <p><strong>Löwenheim-Skolem theorem.</strong> Mathematical systems with infinitely many elements, including natural numbers, cannot be uniquely characterised by first-order logic.</p>
+</blockquote>
+
+<p><img src="/public/low8.jpg" style="width: 100%; max-width: 400px; margin: 2em auto" /></p>
+
+<p>A moment of silence followed.</p>
+<div style="margin: 2em auto"></div>
+
+<div style="display: grid; grid-template-columns: 5em 1fr;">
+<strong>Alien</strong>
+<p>Then how do humans know what natural numbers are? Don't humans actually understand natural numbers differently from one another?</p>
+</div>
+
+<div style="margin: 1em auto"></div>
+<p>No one could answer the alien’s question. They had nothing more to say about the mirage-like reality of natural numbers.</p>
+<div style="margin: 2em auto"></div>
+
+<p><img src="/public/low9.png" style="width: 100%; max-width: 400px; margin: 0 auto" /></p>
+
+<p><em>Note.</em> For the natural flow of the narrative, there are distorted historical, mathematical, and philosophical contents. The birth of first-order logic was achieved through the gradual research of several mathematicians, including Löwenheim. Moreover, whether Dedekind’s definition of natural numbers using second-order logic is truly circular requires more detailed discussion. Finally, Skolem’s paradox concerns set theory rather than natural numbers, but it was included in the speech bubble because the two phenomena are similar as consequences of the Löwenheim-Skolem theorem.</p>
+
+<h3 id="further-reading">Further Reading</h3>
+
+<ul>
+  <li><a href="/2025/07/03/kripkenstein">Kripke-Wittgenstein Paradox</a></li>
+  <li><a href="/2025/07/21/private-language">Private Language</a></li>
+  <li><a href="/2025/04/10/completeness-theorem">Löwenheim-Skolem Theorem</a></li>
+  <li><a href="https://plato.stanford.edu/entries/logic-higher-order/#SetTheoSheeClot">Is Second-Order Logic “Set Theory in Sheep’s Clothing”?</a></li>
+</ul>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="ko" style="display: none">
+      <h1 class="post-title">
+        <a href="/2025/09/13/natural-teleology-and-logic"> 자연주의적 목적론은 논리를 설명할 수 있는가? </a>
+      </h1>
+    <span class="post-date">
+      13 Sep 2025
+      <a class="pdf-export" href="/2025/09/13/natural-teleology-and-logic?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/철학/'">
+        철학
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/논리학/'">
+        논리학
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/언어철학/'">
+        언어철학
+      </div>
+      
+    </div>
+     <blockquote>
+  <p>이 글은 제가 작성한 소논문입니다. 원문은 영문입니다. PDF: <a href="/public/natural_teleology_and_logic.pdf">링크</a></p>
+</blockquote>
+
+<h2 id="초록">초록</h2>
+
+<p>이 글은 본래적 지향성(original intentionality)에 대한 데닛의 회의론과, 의미를 자연선택 및 자연적 목적론(natural teleology)에 정초하려는 그의 시도를 검토한다. 첫째, 나는 데닛의 회의론이 의존하는 불확정성 문제가 그 자체로는 본래적 지향성을 훼손하지 않는다고 논증한다. 둘째, 나는 자연적 목적론적 설명을 논리에 적용하면 선결문제 요구의 오류를 범한다고 논증한다. 그 설명은 진리 개념에 호소하는데, 타르스키적 분석은 진리 개념이 각 논리 결합사에 대한 확정적 의미를 전제함을 드러내기 때문이다. 결론적으로 나는 우리의 논리 사용이 본래적 지향성 교설이 전제되어야만 하는 영역을 보여 준다고 주장한다.</p>
+
+<h2 id="1-서론">1 서론</h2>
+
+<h3 id="11-본래적-지향성-교설">1.1 본래적 지향성 교설</h3>
+
+<p>데닛(Dennett, 1981)은 마음의 지향성을 둘러싼 논의에서 하나의 주요한 의견 대립을 관찰한다. 그 대립은 본래적 지향성 교설에 관한 것이다. 데닛은 이를 다음과 같이 표현한다.</p>
+
+<blockquote>
+  <p>본래적 지향성 교설이란, 우리의 인공물 중 일부는 우리에게서 파생된 지향성을 가질 수 있는 반면, 우리는 전적으로 파생되지 않은 본래적(또는 내재적) 지향성을 가진다는 주장이다.</p>
+</blockquote>
+
+<p>데닛은 이를 다음 예로 설명한다. 미국 25센트 동전(쿼터)을 받는 자판기를 하나 생각해 보자. 이를 “투비처(two-bitser)”라 부르자. 약간의 은유적 언어 사용을 허용한다면, 투비처가 쿼터를 받아들일 때 그 기계는 <em>x는 쿼터이다</em>를 “의미하는” 상태 Q에 들어간다고 말할 수 있다. 흥미롭게도 자판기는 파나마 발보아 동전과 미국 쿼터를 구별하지 못한다. 그렇다면 투비처가 발보아를 받아들일 때, 우리는 기계가 상태 Q에 들어간다고(따라서 “잘못된 표상”이라고) 말해야 하는가, 아니면 <em>x는 발보아이다</em>를 “의미하는” 새로운 상태 B에 들어간다고(따라서 “올바른 표상”이라고) 말해야 하는가?</p>
+
+<p>간단한 답은 그것이 설계자의 의도에 달려 있다는 것이다. 미국인 기술자가 미국 쿼터를 감지할 의도로 투비처를 설계하여 미국에 설치했다면, 기계는 상태 Q에 들어가며, 기계에 투입된 발보아는 잘못된 표상을 촉발한다. 설계자가 파나마인이었다면 그 반대였을 것이다. 따라서 기계의 지향성은 설계자의 지향성에서 파생된다.</p>
+
+<p>투비처는 “한낱 인공물”일 뿐이므로 여기까지는 논란의 여지가 없다. 논쟁은 인간에게도 같은 것이 참인지에 관한 것이다. 존스가 말을 보고 “말”이라고 발화할 때, 그는 <em>x는 말이다</em>를 의미하는 상태 H에 있다고 일견 여겨진다. 어느 날 존스는 슈모스(schmorse), 즉 말과 닮았지만 분류학적으로는 말이 아닌 생물과 마주친다. 이 마주침은 존스를 상태 H에 있게 하는가, 아니면 <em>x는 슈모스이다</em>를 의미하는 새로운 상태 SH에 있게 하는가? 혹은 존스가 줄곧 있었던 상태는 H가 아니라 <em>x는 말이거나 슈모스이거나 …이다</em>를 의미하는 상태 H*였을 수도 있는가? 바로 여기서 데닛은 전선을 긋는다.</p>
+
+<blockquote>
+  <p>그가 정확히 어떤 상태에 있는지 결정하기가 아무리 어렵다 하더라도, 그는 <strong><em>실제로</em></strong> 둘 중 하나의 상태에 있다… 이 직관을 거부할 수 없다고 느끼는 사람은 누구나 본래적 지향성을 믿는 것이며, 포더, 설, 드레츠키, 버지, 크립키라는 저명한 동료들을 두고 있다… 이 직관을 의심스럽거나 아예 무시해도 좋은 것으로 여기는 사람은 누구나 나와 처칠랜드 부부, 데이비슨, 하우글랜드, 밀리컨, 로티, 스톨네이커, 그리고 우리의 저명한 선배인 콰인과 셀라스와 함께 반대편 코너에 설 수 있다. (강조는 필자)</p>
+</blockquote>
+
+<h3 id="12-데닛의-대자연">1.2 데닛의 대자연</h3>
+
+<p>데닛은 개인에 관한 어떤 사실도 그의 정신 상태에 관한 불확정성 문제를 해결할 수 없다고 주장한다. 불확정성을 해소하는 데 필요한 것은, 우리의 지향성도 투비처의 지향성과 똑같이 파생된 것이며 다만 그 설계자가 인간이 아니라 “대자연(Mother Nature)”이라는 점을 인정하는 것이다.</p>
+
+<p>예를 들어, 개구리가 납 탄환을 파리로 “잘못” 알고 낚아챈다는 것은 잘 알려져 있다. 그런데 납 탄환을 낚아채는 것이 “실수”라고 말할 근거는 무엇인가? 개구리의 낚아챔과 연관된 상태가 <em>x는 파리이다</em>를 의미한다면 납 탄환을 낚아채는 것은 실수이다. 그러나 그 상태가 <em>x는 파리이거나 납 탄환이다</em>를 의미했다면, 납 탄환을 낚아채는 것은 실수가 아닐 것이다. 그렇다면 개구리의 낚아챔이 후자가 아니라 전자를 의미한다고 말할 근거는 무엇인가?</p>
+
+<p>데닛은 그 근거가 개구리의 신경생리학이 아니라, 개구리로 하여금 사물을 낚아채게끔 이끈 자연선택의 진화사에서 발견된다고 논증한다. 그러면 개구리의 낚아챔이 영양분을 얻는 기능을 위해 “선택되었다”는 것이 분명해지고, 따라서 납 탄환을 낚아채는 개구리는 실수를 범하는 것이다. 이렇게 투비처와 마찬가지로 개구리의 지향성은 그 설계자에게서 파생되며, 그 설계자는 “대자연”이다.</p>
+
+<p>그리고 개구리가 파생적 지향성을 가진다면, 우리 자신을 포함한 더 복잡한 유기체에게도 같은 것이 참일 것이다. 따라서 데닛주의자는 다음 조건이 성립한다면(그러나 반드시 그 경우에만 그런 것은 아니다) 존스가 슈모스를 “말”이라고 부르는 것은 실수라고 논증할 수 있다.</p>
+
+<ol>
+  <li>말을 보고 “말”이라고 발화하는 우리의 성향은 길들일 수 있고 탈 수 있는 동물을 알아보는 능력을 위해 “선택되었다”.</li>
+  <li>슈모스는 길들일 수 없거나 탈 수 없다.</li>
+</ol>
+
+<p>포더(Fodor, 1996)를 따라, 우리는 데닛의 입장을 세 부분으로 “해체”할 수 있다. (1) 적응주의는 자연선택에 대한 참된 설명이다. (2) 적응주의는 자연적 목적론(자연이 어떤 기관을 어떤 목적을 “위해” “선택한다”고 말하는 방식)을 정초한다. 즉, 적응주의는 자연적 목적론의 명제들에 진리 조건을 제공한다. (3) 자연적 목적론은 지향성과 의미를 정초한다.</p>
+
+<p>이 글에서 나는 우선 (1)과 (2)를 그대로 받아들이는 데서 시작할 것이다. 예를 들어, 피를 펌프질하는 심장과 소리를 내는 심장이 공외연적이라는 것은 아마도 법칙적 필연이겠지만, 나는 심장이 소리를 내는 능력이 아니라 피를 펌프질하는 능력을 위해 “선택되었다”는 것이 참임을 받아들인다. 이 글의 관심사는 자연적 목적론에 대한 이러한 관대한 독해가 지향성을 정초하기에 충분한가 하는 것이다.</p>
+
+<h2 id="2-문제의-재구성">2 문제의 재구성</h2>
+
+<h3 id="21-불확정성-문제는-제대로-제기되었는가">2.1 불확정성 문제는 제대로 제기되었는가?</h3>
+
+<p>데닛은 본래적 지향성을 의심할 주된 이유로 불확정성 문제를 들기 때문에, 그 문제의 정확한 구조를 다음과 같이 해명해 두는 것이 논의에 도움이 될 것이다.</p>
+
+<ol>
+  <li>지향적 실재론자(본래적 지향성의 옹호자)는 다음을 주장한다.
+    <ul>
+      <li>(a) 표상적 정신 상태라고 불리는 정신 상태의 부류가 있다.</li>
+      <li>(b) 각 표상적 정신 상태는 세계가 어떠하다고 표상하는 내용을 가진다.</li>
+      <li>(c) 행위자가 표상적 정신 상태에 있다면, 그가 어느 표상적 정신 상태에 있는지에 관해 불확정성이 있어서는 안 된다.</li>
+    </ul>
+  </li>
+  <li>(1b)로부터 다음이 따라 나온다.
+    <ul>
+      <li>(a) 주어진 표상적 정신 상태에 대해, 그것이 세계를 올바르게 표상하는지에 관해 불확정성이 있어서는 안 된다.</li>
+    </ul>
+  </li>
+  <li>(1c)와 (2a)로부터, 지향적 실재론자는 다음을 주장한다는 것이 따라 나온다.
+    <ul>
+      <li>(a) 행위자가 표상적 정신 상태에 있다면, 그의 상태가 세계를 올바르게 표상하는지에 관해 불확정성이 있어서는 안 된다.</li>
+    </ul>
+  </li>
+  <li>따라서 (3a)에 대한 반례가 있다면 지향적 실재론은 거짓이다.</li>
+</ol>
+
+<p>데닛은 앞서 언급한 말-슈모스 사례뿐 아니라 퍼트넘의 H₂O-XYZ 사례, 그리고 그 자신의 글럭(glug) 사례(Dennett, 1981)를 포함하여 (3a)에 대한 다양한 반례를 든다. 그러나 나는 위와 같이 진술된 불확정성 문제가 잘못 정식화되었다고 논증한다. 설령 지향적 실재론이 참이라 하더라도 (3a)에 대한 반례는 언제나 존재할 것이기 때문이다. (1a), (1b), (1c)를 인정하고, 존스가 “의자”라고 발화할 때 그가 <em>x는 의자이다</em>라는 내용을 가진 표상적 정신 상태에 있다고 하자. s₁은 의자이고 sₙ은 톱밥 더미인 더미 역설(sorites) 수열 (s₁, …, sₙ)을 생각해 보자. (3a)는 존스가 “의자”라고 발화할 때 1 ≤ i ≤ n인 각 sᵢ를 올바르게 표상하는지에 관한 원리적 기준이 있을 것을 요구한다. 그러나 그런 답은 찾을 수 없으므로 (3a)는 반증된다.</p>
+
+<p>하지만 이것은 지향적 실재론에 반대하는 타당한 논증일 수 없다. 기껏해야 이것은 “의자”와 연관된 내용이 모호한 외연을 가진다는 것을 드러낼 뿐이다. 오류는 (1b)에서 (2a)를 연역하는 데 있다.<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> 어떤 내용은 어떤 세계가 올바른지에 관한 미리 결정된 기준 없이도 세계가 어떠하다고 표상할 수 있다. 끌어내야 할 결론은 의미가 불확정적이라는 것이 아니라, 확정적인 의미가 반드시 확정적인 기준을 갖추고 있지는 않다는 것이다.</p>
+
+<p>그렇긴 하지만, 이 논점이 데닛의 예들에 어느 정도까지 적용되는지는 간단하지 않다. 반쯤 부서진 의자에 대해 “의자”라고 발화하는 것에 관한 모호성을, 슈모스에 대해 “말”이라고 발화하는 것에 관한 모호성과 동일시할 수 있는가? 생물학적 종에 관한 반실재론자는 그렇다고 생각하는 경향이 있겠지만, 본질주의자는 둘을 같은 선상에 놓는 것이 궁여지책이라고 논증할 것이다.<sup id="fnref:2"><a href="#fn:2" class="footnote" rel="footnote" role="doc-noteref">2</a></sup> 우리는 계속 나아가 이 문제를 해결하려 할 수도 있겠지만, 그것은 논의에 바람직하지 않은 형이상학적 짐을 지우는 일이 될 것이다.</p>
+
+<p>그러므로 나의 제안은 데닛의 불확정성 사례들이 지향적 실재론을 진정으로 위협하는지의 문제는 제쳐 두자는 것이다. 나는 물리적 대상, 즉 “자연종” 후보들을 사용하여 불확정성 문제를 제기하는 방식을 버리고, 대신 그 의미가—의미라는 것이 존재한다면—모호할 수 없는 언어로 문제를 한정하는 것이 더 나은 진행 방식이라고 생각한다. 이로써 초점은 논리로 옮겨 간다.</p>
+
+<h3 id="22-논리와-수학에서의-불확정성">2.2 논리와 수학에서의 불확정성</h3>
+
+<p>크립키(Kripke, 1982)의 유명한 회의적 역설은, 50보다 큰 수를 더해 본 적이 없는 화자가 ‘+’로 덧셈을 의미했는지 아니면 쿼덧셈(quaddition, 아래에서 정의)을 의미했는지에 관한 사실이 있는지를 묻는다.</p>
+
+\[x \oplus y = \begin{cases} x + y &amp; (x, y &lt; 50) \\ 5 &amp; (\text{otherwise}) \end{cases}\]
+
+<p>곧 분명해질 이유들로, 나는 크립키의 사례를 산술이 아닌 논리에 적용한 약간의 변형을 다룰 것이다. 실질 함축 기호 ‘→’를 생각해 보자.<sup id="fnref:3"><a href="#fn:3" class="footnote" rel="footnote" role="doc-noteref">3</a></sup> 쿼함축(quimplication)을, 토큰이 50개 미만인 문장에 나타나면 함축과 일치하고 그렇지 않으면 거짓으로 평가되는 연산이라 하자. 예를 들어 “p → p”는 참이지만, “(p₁ ∧ p₂ ∧ ⋯ ∧ p₅₀) → p₁”은 거짓이다.</p>
+
+<p>앨리스가 평생 동안 토큰이 50개를 넘는 문장을 단 한 번 다루었다고 해 보자. 더 극적인 효과를 위해 그녀가 이미 사망하여 그녀의 언어 사용에 관한 더 이상의 자료를 얻을 수 없다고 생각해도 좋다. 나아가 그 문장, 이를테면 σ가 참인데 앨리스는 그것을 거짓으로 평가했다고 가정하자. 알고 보니 ‘→’를 쿼함축을 나타내는 것으로 취하면 σ는 실제로 거짓이다. 이제 우리는 말-슈모스 사례와 유사한 불확정성에 직면한다. 나는 이 사례가 지향성을 논의하는 데 더 적합하다고 주장하는데, 이제는 불확정성을 내용 경계의 모호성 탓으로 돌릴 수 없기 때문이다.<sup id="fnref:4"><a href="#fn:4" class="footnote" rel="footnote" role="doc-noteref">4</a></sup> 그러므로 지향성의 불확정성 문제를 다음과 같이 재구성하자. 앨리스는 ‘→’로 함축을 의미했고 실수를 한 것인가, 아니면 ‘→’로 쿼함축을 의미한 것인가?</p>
+
+<h2 id="3-논리의-경우">3 논리의 경우</h2>
+
+<h3 id="31-데닛주의적-논리관">3.1 데닛주의적 논리관</h3>
+
+<p>순진한 데닛주의자는 “앨리스는 ‘→’로 함축을 의미한다”와 “앨리스는 ‘→’로 쿼함축을 의미한다”라는 진술이 똑같이 정당화된다고 여길 것이다. 실제로 둘 다 데닛(Dennett, 1991)이 제시한 “실재적 패턴(real patterns)”의 기준을 충족한다. 둘 다 앨리스의 ‘→’ 사용을 그녀의 행동 속 패턴, 즉 추론 규칙으로 기술한다. 예를 들어 그것들은 “앨리스가 ‘p’와 ‘p → q’를 승인하면, 그녀는 ‘q’를 승인하는 성향을 가진다”와 같은 관찰을 표현한다. 차이는 후자가 ‘p → q’의 토큰 수가 50개 미만일 것을 요구한다는 점이다. 그럼에도 두 패턴은 모두 실재적이다. 존스가 첫 번째 패턴을, 브라운이 두 번째 패턴을 사용하여 앨리스의 ‘→’ 사용을 예측하고 그에 따라 내기를 건다면 “둘 다 부자가 될 것”이라는 의미에서 그렇다.<sup id="fnref:5"><a href="#fn:5" class="footnote" rel="footnote" role="doc-noteref">5</a></sup></p>
+
+<p>그러나 보다 세련된 데닛주의자는 그렇게 쉽게 불확정성에 굴복하지 않으려 할 수 있다. 대신 그녀는 자연적 목적론에 호소하여 쿼함축 해석보다 함축 해석을 정당화하려 할 수 있다. 앞서 우리는 개구리가 사물을 낚아채는 능력이 영양분을 얻는 기능을 위해 “선택되었기” 때문에, 자연적 목적론이 납 탄환을 낚아채는 개구리를 실수라고 말할 자격을 준다는 것을 보았다. 즉 자연적 목적론은 “개구리의 낚아챔은 파리 잡기를 의미한다”를 “개구리의 낚아챔은 파리-또는-탄환 잡기를 의미한다”보다 정당화한다.</p>
+
+<p>데닛주의자가 이 추론을 논리의 영역으로 확장하여 쿼함축 해석을 배제하고 함축 해석을 택할 수 있는 방법은 두 가지이다. 나는 이를 강건한 추론(robust reasoning)과 사소한 추론(trivial reasoning)이라 부를 것이다.</p>
+
+<ul>
+  <li><strong>강건한 추론</strong>은 진화적 고려와 독립적으로 진리를 정의하고, 그 진리 정의로부터 다음을 주장한다.
+    <ol>
+      <li>진리는 유용성을 가진다.</li>
+      <li>따라서 진리 보존적 추론 규칙은 진리 보존적이지 않은 추론 규칙보다 진화적으로 더 유리하다.</li>
+      <li>‘→’를 쿼함축으로 취하는 추론은 진리 보존적이지 않은 반면, ‘→’를 함축으로 취하는 추론은 진리 보존적이다.</li>
+      <li>그러므로 앨리스는 ‘→’로 함축을 의미한다.</li>
+    </ol>
+  </li>
+  <li><strong>사소한 추론</strong>은 진리 개념을 우회하여, 어떤 추론 규칙이 다른 것보다 진화적으로 더 유리하다고 직접 주장한다. 그러면 앨리스의 추론 규칙은 진화적으로 가장 유리한 규칙으로 수렴할 것이고, 그 규칙은 마침 ‘→’를 함축으로 취하는 것이다.</li>
+</ul>
+
+<p>그러나 나는 두 추론 모두 문제가 있다고 논증한다. 강건한 추론은 퇴행적인데, 진리를 정의하는 일이 앨리스가 자신의 논리 상항으로 무엇을 의미하는지에 관한 선행 사실을 전제하기 때문이다. 사소한 추론은 무관한데, 자연적 목적론의 핵심 요소 중 하나인 내포성을 포착하지 못하기 때문이다.</p>
+
+<h3 id="32-강건한-추론">3.2 강건한 추론</h3>
+
+<p>강건한 추론부터 살펴보자. 강건한 추론이 순진한 대응론, 즉 어떤 문장은 그것이 표상하는 바가 사실일 때 그리고 오직 그때에만 참이라는 이론으로 진리를 정의할 수 없음은 분명하다. 그러한 진리 개념으로 작업하는 것은 데닛주의자들이 단호히 거부하는 정신적 표상의 존재를 인정하는 것이기 때문이다. 강건한 추론은 정신적 개념을 언급하지 않고 진리를 정의해야 한다.</p>
+
+<p>공교롭게도 이 목표를 달성하는 것은 타르스키가 자신의 진리론을 발전시킨 주된 동기 중 하나였다. 타르스키는 온건한 물리주의자였다. 즉 그는 모든 과학적 사실, 주장, 개념이 물리학과 논리학(집합론을 포함하는 것으로 해석된)의 그것들로 환원 가능하다고 믿었다. 그는 자신의 물리주의와 양립 가능한 진리 개념을 원했고, 그 최종 결과가 그의 진리론이었다.</p>
+
+<p>필드(Field, 1972)를 따라, 우리는 타르스키의 진리론을 두 단계로 구성된 것으로 이해할 수 있다. 첫 번째 단계는 대상 언어의 “원초적 지칭(primitive denotations)”을 열거한다. 장난감 예를 하나 들어 보자. L을 세 개의 이름 ⌜m⌝, ⌜v⌝, ⌜j⌝, 두 개의 일항 술어 기호 ⌜Terr⌝, ⌜Gas⌝, 그리고 두 개의 논리 상항 →̇, ¬̇을 가진 언어라 하자.<sup id="fnref:6"><a href="#fn:6" class="footnote" rel="footnote" role="doc-noteref">6</a></sup> L의 원초적 지칭은 다음과 같다.</p>
+
+<blockquote>
+  <ul>
+    <li>이름 n이 대상 o를 지칭한다 iff (n, o) ∈ {(⌜m⌝, 수성), (⌜v⌝, 금성), (⌜j⌝, 목성)}.</li>
+    <li>술어 P가 대상 o에 적용된다 iff (P, o) ∈ {(⌜Terr⌝, 수성), (⌜Terr⌝, 금성), (⌜Gas⌝, 목성)}.</li>
+  </ul>
+</blockquote>
+
+<p>두 번째 단계는 원초적 지칭에 기초하여 진리의 재귀적 정의를 제공한다.</p>
+
+<blockquote>
+  <p>L의 문장들을 범위로 하는 L-에서의-참 술어 $T_L$을 다음과 같이 정의한다.</p>
+
+  <ul>
+    <li>$T_L(⌜Pn⌝)$ iff $P$가 $n$이 지칭하는 대상에 적용된다.</li>
+    <li>$T_L(⌜A \dot{→} B⌝)$ iff $T_L(⌜A⌝)$가 $T_L(⌜B⌝)$를 함축한다.</li>
+    <li>$T_L(⌜\dot{\lnot}A⌝)$ iff $T_L(⌜A⌝)$인 것은 사실이 아니다.</li>
+  </ul>
+</blockquote>
+
+<p>타르스키의 진리 술어가 수학에서 갖는 의의는 의심의 여지가 없지만, 필드(1972)는 자연언어에 대한 철학적 탐구에 이를 사용하는 데 따르는 한계를 지적했다. 구체적으로, 그는 타르스키적 정의가 대상 언어의 원초적 지칭을 날것의 사실(brute fact)로 취한다고 지적했다. 이로부터 다음 문제가 생긴다. n이 o를 지칭하는지는 화자 및/또는 세계에 관한 사실(그것이 정신적이든, 물리적이든, 공동체적이든, 자연주의적이든, 행동적이든)에 달려 있다. 따라서 화자 및/또는 세계에 관한 사실이 달랐다면, ⌜m⌝은 목성을 지칭할 수 있었을 것이고 ⌜Gas(m)⌝은 (L에서) 참일 수 있었을 것이다. 그러나 현재의 설정에서는 이 반사실문이 성립하지 않는다. 타르스키적 정의에는 화자나 세계에 관한 사실이 전혀 들어 있지 않기 때문이다.</p>
+
+<p>필드는 원초적 지칭에 대한 일반적 환원을 제공함으로써 이 문제를 극복하고 타르스키의 물리주의 프로그램을 완성하려 했다. 구체적으로 그는 다음 조항의 빈칸을 화자 및/또는 세계에 관한 물리적 사실로 채우고자 했다.</p>
+
+<blockquote>
+  <ul>
+    <li>화자 S가 사용하는 n이 o를 지칭한다 iff ＿＿＿.</li>
+    <li>화자 S가 사용하는 P가 o에 적용된다 iff ＿＿＿.</li>
+  </ul>
+</blockquote>
+
+<p>필드의 원래 착상은 크립키가 제안한 종류의 인과적 지칭 이론으로 빈칸을 채우는 것이었다. 그러나 이후 인과적 이론이 지칭의 필요충분조건이라는 데 대해 수많은 반론이 제기되었고(Adams and Aizawa (2021), 4절 참조), 이는 결국 필드로 하여금 자신의 프로젝트를 포기하게 했다.</p>
+
+<p>그렇다면 바로 이 지점에서 강건한 추론이 바통을 이어받아야 할 것으로 보인다. 데닛주의자는 인과적 이론에 매달릴 필요가 없으므로, 언뜻 보기에 전망은 낙관적이다. 데닛주의자는 대신 타르스키적 정의의 첫 번째 단계, 즉 원초적 지칭을 자연적 목적론적 설명으로 보충할 수 있다. 그러면 두 번째 단계가 그대로 진행되어 강건한 진리 정의가 얻어질 것이다.</p>
+
+<p>그러나 솜즈(Soames, 1984)는 필드가 자기 비판의 위력을 과소평가했다고 지적한다. ⌜m⌝이 수성을 지칭하는지가 화자에 관한 사실에 달려 있는 것과 마찬가지로, →̇이 함축을 지칭하는지 역시 화자에 관한 사실에 달려 있다. 그런데 타르스키적 정의의 다음 조항은</p>
+
+<blockquote>
+  <p>$T_L(⌜A \dot{\to} B⌝)$ iff $T_L(⌜A⌝)$가 $T_L(⌜B⌝)$를 함축한다,</p>
+</blockquote>
+
+<p>화자가 →̇을 함축을 지칭하는 데 사용한다는 것을 날것의 사실로 취한다. 따라서 일반적인 진리 정의는 위 조항을 다음 조항들의 집합으로 대체해야 하며, 그 빈칸은 화자 및/또는 세계에 관한 사실로 채워져야 한다.</p>
+
+<blockquote>
+  <ul>
+    <li>S가 사용하는 →̇이 논리 연산자 ξ를 지칭한다 iff ＿＿＿.</li>
+    <li>$T_L(⌜A \dot{\to} B⌝)$ iff S가 사용하는 →̇이 ξ를 지칭하고 $ξ(T_L(⌜A⌝), T_L(⌜B⌝))$.</li>
+  </ul>
+</blockquote>
+
+<p>솜즈는 이 논점을 사용하여 필드가 구상한 물리주의 프로그램에 도전한다. 그러나 이 논점은 강건한 추론에 훨씬 더 심각한 문제를 제기한다. 첫 번째 조항이야말로 강건한 추론이 설명하고자 했던 바로 그것이기 때문이다. 화자가 ‘→’로 함축을 의미하는지 쿼함축을 의미하는지 결정하기 위해, 강건한 추론은 먼저 진화적 고려와 독립적으로 진리를 정의하고, 이어서 진리 보존성을 근거로 쿼함축보다 함축을 택하자고 제안했다. 그런데 그러한 진리 정의 자체가 화자가 사용하는 각 논리 상항이 어떻게 해석되어야 하는지에 대한 선행 명세를 요구한다는 것이 드러나며, 이로써 자기 퇴행이 발생한다. 진리 보존적인 것이 ‘→’를 함축으로 취하는 추론인지 아니면 쿼함축으로 취하는 추론인지는, 화자가 ‘→’로 함축을 의미하는지 쿼함축을 의미하는지에 악순환적으로 의존한다.</p>
+
+<h3 id="33-사소한-추론">3.3 사소한 추론</h3>
+
+<p>강건한 추론이 실패했으니 사소한 추론을 살펴보자. 다시 말하자면, 사소한 추론은 진리 개념을 우회하여 어떤 추론 규칙이 다른 것보다 진화적으로 더 유리하다고 직접 주장한다.</p>
+
+<p>이 추론의 초기 그럴듯함은 다음 사고 실험이 시사한다. 세 언어 공동체 C₁, C₂, C₃를 생각해 보자. C₁의 구성원은 임의의 전제 p로부터 임의의 결론 q를 연역하는 마이티 포넨스(mighty ponens)를 타당한 추론 규칙으로 받아들인다. 분명 C₁은 잘 지내지 못할 것이다. 그 구성원들은 언제든 자살이 바람직하다고 “추론”할 수 있으므로, C₁은 꽤 빨리 멸종할 것이다. 한편 C₂의 구성원은 p로부터 p를 연역하는 피블 포넨스(feeble ponens)를 유일한 타당한 추론 규칙으로 받아들인다. C₂가 C₁보다는 나을지 모르지만 그다지 대단한 것은 아니다. 그 구성원들이 활용할 수 있는 정보는 직접적 감각 자료에 한정되며, 그토록 빈약해서는 그들 역시 머지않아 종말을 맞을 것이다. 마지막으로 C₃의 구성원은 전건긍정을 받아들인다. 즉, 어떤 기호 ‘→’가 그 구성원들에 의해 다음과 같이 사용된다. p와 p → q를 받아들이면 q를 받아들이는 성향을 가진다. 우리의 진화적 성공이 입증하듯이, 이 추론 규칙은 너무 강한 마이티 포넨스와 너무 약한 피블 포넨스 사이의 최적점을 맞힌다. 요컨대 이 사고 실험은 조잡하나마 어떤 추론 규칙이 다른 것보다 진화적으로 더 유리하다는 말을 정당화한다.</p>
+
+<p>사소한 추론의 문제는 이 관찰이 자연적 목적론의 이론과 무관하다는 것이다. 자연적 목적론은 자연이 어떤 기관을 어떤 목적을 “위해” “선택한다”(또는 성향을 “발달시킨다”)고 말하는 방식이다. 자연적 목적론의 핵심 교의는 여기서의 “위해”가 내포적이라는 것이다. 따라서 소리를 내는 심장과 피를 펌프질하는 심장이 공외연적이라 하더라도, “심장은 소리를 내기 위해 선택되었다”는 거짓인 반면 “심장은 피를 펌프질하기 위해 선택되었다”는 참이다. 이는 데닛에게 중요한데, 데닛은 내포성을 “지향성의 결정적 표지”로 여기기 때문이다(Dennett, 1981). 사람은 어떤 천체가 샛별이라고 믿으면서도 그것이 개밥바라기라고는 믿지 않을 수 있다. 따라서 의미와 지향성을 자연선택에 정초한다는 목표를 이루려면, 그는 자연적 목적론의 그림에서 내포성이 어떻게 나타나는지 설명해야 한다. 그가 제시하는 설명은 다음과 같다.</p>
+
+<blockquote>
+  <p>거대분자 수준에서 내포성이 사라진다는 것은 처음에는 그 수준을 특징짓는 데 지향적 어법을 고집하는 것에 대한 결정적 반론처럼 보인다. 그러나 거기서 멈춘다면, 사라진 내포성이 다시 나타나는 더 깊은 수준을 놓치게 된다. 합성효소는 이소류신-AMP가 중간체 아미노산이기를 욕구하지 않을지도 모르지만, 이소류신이 조금이라도 “욕구”되는 것은 오직 중간체로서일 뿐이다… 그리고 교정 효소는 자신이 오류를 오류로서 수정하고 있다는 것을 전혀 눈치채지 못하지만, 대자연은 안다! 즉, 그렇게 제거된 항목들이 애초에 효소의 “교정” 능력의 창출을 촉발한 것은 오직 오류로서일 뿐이다. 효소 자체는 자연의 비천한 병사 중 하나일 뿐이어서, “이유를 묻는 것은 그들의 몫이 아니요, 그들의 몫은 행하거나 죽는 것뿐”이지만, 그들이 하는 일을 하는 데에는 이유가, 자연선택 자체에 의해 “인정된” 이유가 있다…</p>
+
+  <p>자연선택은 지성 없이 어떻게 이렇게 할 수 있는가? 그것은 이러한 근거들을 의식적으로 찾아 나서지 않지만, 그것들과 우연히 마주치면 복제의 냉혹한 요구 조건이 자연선택으로 하여금 그 가치를 “인정”하게끔 보장한다. 지성의 환상은 그 과정에 대한 우리의 제한된 관점 때문에 생겨난다. 진화는 “영리한 수”뿐 아니라 “어리석은 수”도 모두 시도해 보았을 수 있지만, 어리석은 수들은 실패했기에 시야에서 사라졌다. 우리가 보는 것은 끊어지지 않는 승리의 연쇄뿐이다. 왜 그것들이 승리였는지 설명하는 과제를 스스로에게 부과할 때, 우리는 사물들의 이유, 즉 그러한 사물들을 갖춘 유기체들의 상대적 성공에 의해 이미 “인정된” 이유를 발견한다.</p>
+</blockquote>
+
+<p>그러나 심장이 피를 펌프질하기 위해 선택되었고 이소류신이 중간체 아미노산으로서 선택되었다는 것을 인정하더라도, 이는 우리의 ‘→’ 사용이 함축으로서 선택(발달)되었다는 것을 정당화하기에는 부족하다. 인용된 구절에서 강조되었듯이, 심장이 피를 펌프질하기 위해 선택되었다고 말할 수 있는 이유는 피를 펌프질하는 것을 심장을 가진 유기체의 진화적 성공에 대한 설명으로 받아들이는 것이 이치에 맞기 때문이다. 같은 추론을 논리에 적용하려면, 전건긍정을 우리의 ‘→’ 사용 방식이 거둔 진화적 성공에 대한 설명으로 받아들이는 것이 이치에 맞아야 한다. 그러나 사소한 추론은 그러한 이치를 만들어 내지 못한다. 사소한 추론은 단지 다음 사실들에 대한 관찰일 뿐이다.</p>
+
+<ol>
+  <li>우리가 ‘→’를 사용하는 방식은 진화적으로 유리한 것임에 틀림없다. 우리는 진화의 최종 산물이기 때문이다.</li>
+  <li>전건긍정은 우리가 ‘→’를 사용하는 방식과 공외연적이다.</li>
+</ol>
+
+<p>따라서 사소한 추론은 전건긍정의 외연에만 관여한다. 그러므로 그것은 전건긍정과 외연적으로 동치인 어떤 추론 규칙으로의 대체도 허용한다. 예를 들어, 스키두스 포넨스(skidus ponens)를, 눈이 희다면 p와 p → q로부터 q를 연역하는 추론 규칙이라 하자. p가 q를 함축하고 눈이 흴 때 그리고 오직 그때에만 p가 q를 스키함축(skimply)한다고 하자. 그렇다면 적어도 사소한 추론에 따르면, 전건긍정이 ‘→’를 함축으로 사용하는 우리의 성공적인 사용에 대한 설명이라면, 스키두스 포넨스도 ‘→’를 스키함축으로 사용하는 우리의 성공적인 사용에 대한 설명일 것이다.</p>
+
+<p>간단히 말해, 사소한 추론은 너무 사소해서 자연적 목적론의 내포성을 충족시킬 수 없다. 빠진 내포성을 채우려면 진리와 같은 메타논리적 개념이 필요하다. 그러면 우리는 우리의 논리 상항 사용이 진리 보존을 위해 선택되었다고 말할 수 있을 것이다. 이는 스키함축 설명을 비정합적으로 만들 것이다. 눈이 희다는 것은 진리 보존으로서의 설명에서 아무런 역할도 하지 않기 때문이다. 그러나 이는 우리가 퇴행적이라고 결론 내린 강건한 추론으로 되돌아가는 것이다.</p>
+
+<h3 id="34-논리의-불확정성은-용인-가능한가">3.4 논리의 불확정성은 용인 가능한가?</h3>
+
+<p>데닛주의자에게 남은 선택지는 앨리스의 논리 상항 해석에서의 불확정성을 가장 완전한 의미에서 받아들이는 것이다. 이는 다른 모든 사람에게도 똑같이 적용될 것이므로, 논리 전체는 절대적이지도 규범적이지도 않으며 인간이 일반적으로 따르는 경향이 있는 사고 패턴에 대한 한 묶음의 기술일 뿐이라는 결론이 나온다.</p>
+
+<p>그러나 19세기와 20세기 독일어권에서 두드러지게 나타난, 잘 발전된 한 사상적 계보는 그러한 논리관이 불합리한 추론(non sequitur)이라고 주장한다. 이 계보는 당시 유행하던 심리주의에 대한 반발로 발전했다. 심리주의는 심리학이 사람들이 왜 이러저러하게 생각하는지를 설명하는 경험과학이고 논리학은 사고의 규칙성에 관한 것이므로, 논리학은 심리학에 포섭된다고 주장한다.</p>
+
+<p>데닛의 견해를—신경생리학과 행동주의를 포함하는 것으로 해석된 “심리학”과 더불어—심리주의와 동일시하고 싶은 유혹이 들지만, 그 자체로 이러한 비난은 부당했을 것이다. 데닛은 어떤 의미의 규범성이나 올바름을 확보할 수도 있었던 자연적 목적론 이야기도 갖추고 있기 때문이다. 그러나 이제 우리가 이 이야기가 논리에 대해서는 효력이 없음을 보았으므로, 데닛주의적 견해는 정말로 완전한 심리주의에 헌신하며 그에 대해 제기된 난점들에 취약한 것으로 보인다.</p>
+
+<p>그러나 다른 이들이 이미 상당 부분 수행했고 지금도 수행하고 있는(Kusch (2024) 참조) 이 난점들에 대한 탐구 대신, 이 글에서는 심리주의의 난점들이 어떻게든 극복될 수 있다 하더라도 그것이 데닛주의적 견해와 정합적일 수 있는지 의심할 추가적인 이유가 있음을 지적하는 것이 더 적절할 것이다. 데닛주의적 견해의 고유한 점은 그것이 정신적 내용에 관한 제거주의와 실재론 사이의 중간 입장에 머무르려 한다는 것이기 때문이다. 데닛은 통속 심리학의 힘을 인정하고 의미나 믿음의 귀속이 정당화된다고 주장함으로써 제거주의와 거리를 두며, 동시에 어떤 사람이 진정으로 무엇을 의미하거나 믿는지에 대한 답은 없다고 주장함으로써 실재론과도 거리를 둔다. 그래서 그는 “한 개인에 대해 두 가지 [서로 어긋나는] 믿음 귀속 체계가 있을 수 있으며… 그러면서도 어느 쪽이 그 개인의 실제 믿음에 대한 기술이고 다른 쪽은 아닌지를 확립해 줄 더 깊은 사실은 없을 수 있다”(Dennett, 1991)와 같은 주장에 이른다.</p>
+
+<p>프레게(Frege, 1884)는 불일치라는 개념이 공통의 논리 틀을 배경으로 해서만 의미를 가진다는 점을 제기한 것으로 유명하다. 프레게의 논점이 어떻게 관련되는지 예시하기 위해, 존스와 브라운이 앨리스에게 논리에 관한 서로 다른 두 믿음 체계를 귀속하는 시나리오를 생각해 보자. 존스는 “‘p’와 ‘p → q’로부터 ‘q’를 연역해야 한다”와 같은 표준적인 믿음을 귀속하는 반면, 브라운은 기이하지만 앨리스의 행동을 똑같이 잘 설명하는 믿음들을 귀속한다. 프레게라면 이렇게 물을 것이다. 브라운과 존스가 귀속한 체계가 진정으로 다르다는 것은 어떻게 입증될 수 있는가? 어쩌면 브라운과 존스는, $L_A$를 앨리스의 언어라 할 때 “$L_A$-에서의-참”이 무엇이라고 생각하는지를 다음과 같이 적어 볼 것이다.</p>
+
+<ul>
+  <li>존스의 주장: “$T_A(⌜φ \dot{\to} ψ⌝)$ iff $T_A(⌜φ⌝)$가 $T_A(⌜ψ⌝)$를 함축한다.”</li>
+  <li>브라운의 주장: “$T_A(⌜φ \dot{\to} ψ⌝)$ iff $T_A(⌜φ⌝)$가 $T_A(⌜ψ⌝)$를 함축하고, 눈이 희다.”</li>
+</ul>
+
+<p>그러나 이것으로는 그들의 귀속이 다르다는 것을 결정적으로 보이기에 부족하다. 존스가 “함축한다”로 우연히 스키함축을 의미하여 두 귀속이 동치가 될 수도 있기 때문이다. 즉, $L_J$를 존스의 언어라 하고 “$L_J$-에서의-참”을 $T_J$로 쓰면, 다음과 같은 것으로 드러날 수도 있다.</p>
+
+<blockquote>
+  <p>$T_J(⌜φ \dot{\to} ψ⌝)$ iff $T_J(⌜φ⌝)$가 $T_J(⌜ψ⌝)$를 함축하고, 눈이 희다.</p>
+</blockquote>
+
+<p>이러한 퇴행에서 벗어나려면 공유된 논리 틀이 확고히 자리 잡고 있어야 한다. 브라운과 존스가 둘 다 “함축한다”로 함축을 의미한다는 것이 단적으로(simpliciter) 주어질 때에만, 우리는 그들이 앨리스에게 논리에 관한 서로 다른 믿음 체계를 귀속한다고 정당하게 말할 수 있다. 그러나 그렇다면 그 “단적으로”라는 구절은 이 시나리오를 상정한 회의론 자체, 즉 본래적 지향성 교설에 대한 회의론을 논박한다.</p>
+
+<p>결론적으로, 데닛주의적 견해는 논리에 적용될 때 딜레마에 직면한다. 그것은 진리의 유용성에 호소하는 것이 금지되어 있으므로 자연적 목적론적 설명을 제공할 수 없다. 그렇다고 불확정성을 그냥 받아들일 수도 없는데, 그렇게 되면 서로 다른 믿음 귀속이 있다는 것이 이해 불가능해질 것이기 때문이다. 두 경우 모두 우리는 우리의 논리 상항에 대한 정신 상태가 확정적인 의미를 가진다는 결론에 이른다.</p>
+
+<h2 id="4-결론">4 결론</h2>
+
+<p>『다윈의 위험한 생각(Darwin’s Dangerous Idea)』에서 데닛(Dennett, 1995)은 지향성이 “스카이후크”, 즉 본래적 지향성 교설에 의존하지 않고 오로지 “크레인”—자연선택이라는 마음 없는 과정—만으로 설명될 수 있음을 보이려는 자신의 프로젝트를 상술한다. 그러나 나는 이 그림이 크레인이 애초에 설 수 있게 해 주는 바로 그 “기반암”, 즉 논리를 간과한다고 논증했다.</p>
+
+<p>독자들은 이것이 논리와 관련하여 우리를 어디에 남겨 두는지 궁금해할 것이다. 더 강력한 이론이 궁극적으로 우리의 가장 기본적인 지향성을 해명하여 없앨 수 있는지 궁금해할 수도 있다. 그 질문을 추구하는 것은 이 글의 범위를 넘어선다. 나의 목표는 더 소박했다. 논리에 대한 자연적 목적론적 설명의 문제들을 예시하는 것이다. 그러므로 여기서 글을 맺지만, 나는 칸트, 프레게, 비트겐슈타인, 퍼트넘에게서 발견되는 사상적 계보, 즉 논리는 설명을 요구하는 무언가가 아니라 모든 설명 행위에 전제되어 있다는 생각에 동조한다는 짧은 언급을 덧붙인다. (이 생각에 대한 명료한 개관으로는 Conant (1992)를 보라.)</p>
+
+<h2 id="참고문헌">참고문헌</h2>
+
+<ul>
+  <li>Adams, F. and K. Aizawa (2021). Causal Theories of Mental Content. In E. N. Zalta (Ed.), <em>The Stanford Encyclopedia of Philosophy</em> (Fall 2021 ed.). Metaphysics Research Lab, Stanford University.</li>
+  <li>Conant, J. (1992). The Search for Logically Alien Thought. <em>Philosophical Topics</em> 20(1), 115–180.</li>
+  <li>Dennett, D. C. (1981). Evolution, Error, and Intentionality. In <em>The Intentional Stance</em>, pp. 287–321. Cambridge, MA: MIT Press.</li>
+  <li>Dennett, D. C. (1991). Real Patterns. <em>The Journal of Philosophy</em> 88(1), 27–51.</li>
+  <li>Dennett, D. C. (1995). <em>Darwin’s Dangerous Idea: Evolution and the Meanings of Life</em>. New York: Simon &amp; Schuster.</li>
+  <li>Ellis, B. (2001). <em>Scientific Essentialism</em>. Cambridge Studies in Philosophy. Cambridge: Cambridge University Press.</li>
+  <li>Field, H. (1972). Tarski’s Theory of Truth. <em>The Journal of Philosophy</em> 69(13), 347–375.</li>
+  <li>Fodor, J. A. (1996). Deconstructing Dennett’s Darwin. <em>Mind &amp; Language</em> 11(3), 246–262.</li>
+  <li>Frege, G. (1884). <em>The Foundations of Arithmetic: A Logico-Mathematical Enquiry into the Concept of Number</em>. Evanston, IL: Northwestern University Press. Original work published 1884. Translated by J. L. Austin.</li>
+  <li>Kripke, S. A. (1980). <em>Naming and Necessity: Lectures Given to the Princeton University Philosophy Colloquium</em>. Cambridge, MA: Harvard University Press.</li>
+  <li>Kripke, S. A. (1982). <em>Wittgenstein on Rules and Private Language: An Elementary Exposition</em>. Cambridge, MA: Harvard University Press.</li>
+  <li>Kusch, M. (2024). Psychologism. In E. N. Zalta and U. Nodelman (Eds.), <em>The Stanford Encyclopedia of Philosophy</em> (Spring 2024 ed.). Metaphysics Research Lab, Stanford University.</li>
+  <li>Soames, S. (1984). What Is a Theory of Truth? <em>The Journal of Philosophy</em> 81(8), 411–429.</li>
+</ul>
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1">
+      <p>정신 상태가 존재한다고 인정한다면, (1b)에서, 즉 정신 상태에 내용을 귀속하는 데에서 불확정성이 있을 수 없다는 것은 선험적 진리인 것으로 보인다. 정신 상태의 본질적 속성을 구성하고, 따라서 그것을 고정 지시하는 근거가 되는 것은 무엇보다도 내용일 것이기 때문이다. 비슷한 견해의 표현으로는 Kripke (1980), pp. 146–155를 보라. <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:2">
+      <p>더 일반적으로 말하면, 어떤 이들은 “자연종”이 범주적으로 구별된다고, 즉 한 종에서 다른 종으로의 매끄러운 이행이 있을 수 없다고 주장한다(Ellis, 2001). 이 가정하에서라면 자연종에 한정된 불확정성 문제는 (1b)에서 (2a)를 추론하는 것을 허용할지도 모른다. 그래도 나는 여전히 어려움이 남는다고 생각하는데, 필요한 전제는 존스의 정신 상태 후보 중 모호한 내용을 가진 것이 하나도 없다는 것이기 때문이다. 이는 존스의 정신 상태 후보 모두가 모호한 내용을 가지는 것은 아니라는 진술보다 훨씬 강하다. <a href="#fnref:2" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:3">
+      <p>편의상 형식 논리의 기호를 사용하여 예시하지만, 이 기호들은 자연언어를 포괄하는 것으로 넓게 해석되어야 한다. 따라서 ‘→’는 “함축한다”, “만약 ~라면” 같은 자연언어 표현도 나타내며, “p → q”는 “만약 p라면 q이다”라는 문장도 나타낸다. <a href="#fnref:3" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:4">
+      <p>크립키(1982)도 이 점을 강조한다. “요점은… 내 머릿속에 있는 그 어떤 것도 (내가 사용하는) ‘plus’가 어떤 함수를 지칭하는지 미결정으로 남겨 둔다는 것이다… 회의적 문제는 (초록색 개념에 모호성이 있는 방식의) 모호성이 덧셈 개념에 있음을 가리키지 않는다… 회의적 요점은 다른 데 있다.” <a href="#fnref:4" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:5">
+      <p>실제로 브라운이 존스보다 더 부자가 될 것이다. σ에 대한 앨리스의 반응을 올바르게 예측한 사람은 그뿐일 것이기 때문이다. <a href="#fnref:5" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:6">
+      <p>모서리 따옴표와 점은 대상 언어와 메타언어를 구별하는 역할을 한다. <a href="#fnref:6" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="en" style="display: none">
+      <h1 class="post-title">
         <a href="/2025/09/13/natural-teleology-and-logic/en"> Can Natural Teleology Ground Logic? </a>
       </h1>
     <span class="post-date">
@@ -1721,709 +2219,6 @@
     </li>
   </ol>
 </div>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="en" style="display: none">
-      <h1 class="post-title">
-        <a href="/2025/07/21/private-language/en"> Is Private Language Possible? </a>
-      </h1>
-    <span class="post-date">
-      21 Jul 2025
-      <a class="pdf-export" href="/2025/07/21/private-language/en?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/philosophy/'">
-        Philosophy
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/philosophy-of-language/'">
-        Philosophy of Language
-      </div>
-      
-    </div>
-     <blockquote>
-  <p>This post was originally written in Korean, and has been machine translated into English. It may contain minor errors or unnatural expressions. Proofreading will be done in the near future.</p>
-</blockquote>
-
-<p>In the <a href="https://dimenerno.github.io/2025/07/03/kripkenstein">previous post</a>, I examined the Kripke-Wittgenstein paradox. To summarise, the Kripke-Wittgenstein paradox is based on the consideration that there are no normative facts encompassing the infinite cases in which a particular word can be used. From this, Kripke-Wittgenstein draws the following conclusion:</p>
-
-<blockquote>
-  <p>“Speaker A means M by symbol s” corresponds to no fact.</p>
-</blockquote>
-
-<p>According to Kripke’s reading, Wittgenstein offers a “sceptical solution” to this conclusion. That is, he accepts the above conclusion as it stands—there is no fact corresponding to “Alice means addition by ‘+’“—while explaining how it can be used meaningfully, unlike “Alice’s thoughts are green”. The gist of the explanation is to emphasise the <strong>publicity of language</strong>: the meaning of language is inextricably linked to the function it has in the community, and therefore discussions of meaning are vacuous at the level of individual speakers but valid at the community level.</p>
-
-<h2 id="1-from-the-tractus-to-the-investigations">1. From the <em>Tractus</em> to the <em>Investigations</em></h2>
-
-<p>Kripke belongs to the so-called “traditional interpretation” school, which sees a stark difference between early Wittgenstein, symbolised by the <em>Tractatus Logico-Philosophicus</em>, and later Wittgenstein, symbolised by the <em>Philosophical Investigations</em>. Kripke summarises the characteristics of the view of language presented in the <em>Tractus</em> as follows:</p>
-
-<ul>
-  <li><strong>Logical atomism.</strong> All meaningful propositions are analysed as logical compositions of atomic propositions.</li>
-  <li><strong>Picture theory.</strong> Atomic propositions and the states of affairs they represent correspond to each other like pictures. When the state of affairs represented by an atomic proposition obtains, the proposition is true.</li>
-  <li><strong>Truth-conditional theory.</strong> The meaning of a proposition lies in its truth conditions—that is, what state of affairs corresponds to that proposition.</li>
-  <li><strong>A priori approach.</strong> The characteristics of language outlined above can be inferred through a priori reasoning.</li>
-</ul>
-
-<p>By contrast, Kripke analyses that the <em>Investigations</em> reveals two views of language that contrast with the <em>Tractus</em>.</p>
-
-<ul>
-  <li><strong>Assertability-conditional theory.</strong> The meaning of a proposition lies in its assertability conditions—that is, in what circumstances the proposition can be asserted or rejected.<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></li>
-  <li><strong>Pragmatism.</strong> Consideration of what role or function asserting or rejecting a particular proposition plays in our lives is central to a proper understanding of language.<sup id="fnref:2"><a href="#fn:2" class="footnote" rel="footnote" role="doc-noteref">2</a></sup></li>
-</ul>
-
-<p>Here, assertability-conditional theory can be found in other philosophical positions even before Wittgenstein. Brouwer’s intuitionist mathematics and logical positivism’s verificationism are representative examples. Kripke sees Wittgenstein’s originality as lying in the second characteristic, namely pragmatism. Wittgenstein criticises the word-object correspondence demanded by Frege and others, urging instead that we consider the actual situations in which words are used. To take numbers as an example, Frege argues that there must be objects to which numbers refer.<sup id="fnref:3"><a href="#fn:3" class="footnote" rel="footnote" role="doc-noteref">3</a></sup> However, Wittgenstein mentions actual situations in which numbers are used—counting goods in the marketplace, teachers counting students—and emphasises that in these situations, if the alphabet had been recited instead of numbers, the purpose of the linguistic act would still have been achieved. In short, numbers are not, as Frege would have it, “language that refers to natural numbers” but “language that engages in the activity of counting things”.</p>
-
-<h2 id="2-the-sceptical-solution">2. The Sceptical Solution</h2>
-
-<p>From the perspective of Wittgenstein’s later view of language based on assertability-conditional theory, the sceptical argument does not immediately suggest that “Alice means addition by ‘+’” is meaningless. Even if there is no state of affairs corresponding to the proposition, the existence of a state of affairs is not—unlike the truth-conditional view of language—a necessary condition for a proposition to be meaningful.</p>
-
-<p>On the other hand, pragmatism provides a separate necessary condition for “Alice means addition by ‘+’” to be regarded as a meaningful proposition. That is, the proposition must play a useful role in the language game. Kripke explains the role played by this proposition in connection with another thought experiment that appears in the <em>Investigations</em>, the “private language argument”. But before that, let us consider the characteristics of Wittgenstein’s sceptical solution in comparison with the scepticism of Berkeley and Hume.</p>
-
-<h3 id="21-berkeleys-scepticism">2.1. Berkeley’s Scepticism</h3>
-
-<p>By the expression “sceptical solution”, Kripke collectively refers to arguments with the following characteristics:</p>
-
-<ol>
-  <li>Present a proposition P that we consider self-evident.</li>
-  <li>Present a “sceptical paradox” that claims that proposition P is in fact contradictory, incomprehensible, or unjustifiable.</li>
-  <li>Nevertheless, explain why we can regard P as a legitimate proposition in everyday life by reinterpreting the meaning of P, despite the sceptical paradox.</li>
-  <li>As a bonus, one can propagate that the meaning of P reinterpreted in 3 is the “real meaning”, the “meaning of ordinary people”, and that the meaning of P rejected in 2 is the “false meaning”, the “meaning misled by philosophers”.</li>
-</ol>
-
-<p>Consider, for example, Berkeley’s idealism. Berkeley points out that what an individual can perceive is only the mental images that occur within him. Therefore, we can never prove the independent existence of ‘external objects’. This is because inferring the existence of external objects from a collection of internal mental images cannot be logically justified. To outline this in accordance with the three stages presented above:</p>
-
-<ol>
-  <li>We regard the proposition “There is an apple in my hand” as legitimate.</li>
-  <li>However, since what an individual can perceive is limited to internal mental images, the proposition in 1 cannot be justified.</li>
-  <li>Nevertheless, the reason we can regard the proposition in 1 as a legitimate proposition is that the real meaning of the proposition in 1 is actually “I am experiencing red visual sensations, sour olfactory sensations, spherical hard tactile sensations, etc.”</li>
-</ol>
-
-<p>(Kripke clearly shows his distaste for this kind of argument in the original paper. In my view, this may stem from resentment at the way American functionalist philosophers have—in Kripke’s view—unjustifiably pushed such “sceptical solutions”.)</p>
-
-<h3 id="22-humes-scepticism">2.2. Hume’s Scepticism</h3>
-
-<p>As another example, consider Hume’s scepticism about causation. Hume asks whether there is empirical evidence for the proposition “Event A is the cause of event B” that can be presented beyond “Event A and event B occurred in succession”. Such evidence would consist of observations of causal nexuses that actually exist in nature, but Hume points out that observations of such nexuses are beyond the realm of human experience. What we can experience is only regularities of events. That is, when we observe several times that when an event token belonging to event type A occurs, an event token belonging to event type B occurs, we say that causation obtains between types A and B.</p>
-
-<p>Kripke points out that the conclusion of Hume’s causal scepticism is the <strong>impossibility of private causation</strong>. If, as Hume argues, causation is a statement about regularities between two event <em>types</em>, then it is meaningless to discuss causation for event <em>tokens</em> that are so peculiar that they cannot even be typed. For example, the proposition “Helium was generated by the collision of a meson and a trion” is meaningful as a statement that there are several particle tokens corresponding to the types “meson”, “trion”, and “helium”, and that regularity was discovered by colliding these particles repeatedly. However, if there are particles X and Y that exist only once in the universe, then even if particle Z were generated by colliding them, we could not say “Z was generated <em>because of</em> the collision of X and Y”. All we can say is “Z was generated <em>immediately after</em> the collision of X and Y”.</p>
-
-<p>Kripke suggests reading Wittgenstein’s private language argument with Hume’s argument in mind. According to Kripke’s reading, the flow of arguments between Wittgenstein and Hume is very similar.</p>
-
-<h2 id="3-the-private-language-argument">3. The Private Language Argument</h2>
-
-<h3 id="31-traditional-interpretation">3.1. Traditional Interpretation</h3>
-
-<p>Now let us examine the private language argument proper. Wittgenstein presents the following case in the <em>Investigations</em>. Alice has difficulty expressing a particular emotion she feels in language. So she gives that emotion the name ‘S’ and writes “feeling S” in her diary whenever she feels that emotion. After several years, Alice feels that she has become familiar with the use of ‘S’. Here Wittgenstein poses a question. Can we say that Alice has given her own meaning to the symbol ‘S’, that is, that she has formed a <strong>private language</strong>?</p>
-
-<p>Wittgenstein’s answer is negative. However, as Kripke also points out, Wittgenstein’s reasons for rejecting private language were puzzling to interpreters. The most standard interpretation is as follows. The reason Wittgenstein argues that private language is impossible is that an individual alone cannot receive confirmation that he is using this symbol correctly. For instance, Alice can escape from scepticism about whether the emotion she calls ‘S’ today really matches the emotion she called ‘S’ years ago. The only way Alice can escape from solipsistic scepticism is to belong to a linguistic community that uses unified symbols and receive confirmation from them that her use of symbols is correct.</p>
-
-<p>However, this argument is, as numerous scholars including Ayer have long pointed out, extremely flimsy. For instance, when I am uncertain whether I may now call my emotion ‘happiness’, does receiving confirmation from others saying “You are indeed happy now” improve the situation? How can we be certain that their judgement is correct? Rather, the reverse argument that “Even if others tell me that I am now in a state of happiness, I cannot be certain that their judgement is really correct, so I myself must check my inner state” is more plausible. Moreover, considering that community confirmation is also ultimately received through an individual’s private senses, including sight and hearing, there is essentially no difference between an individual checking his own inner state and receiving confirmation from the community.</p>
-
-<h3 id="32-kripkes-interpretation">3.2. Kripke’s Interpretation</h3>
-
-<p>However, Kripke argues that understanding the private language argument in this way is a misunderstanding. Wittgenstein’s intention is not to <em>banish</em> private language to the realm of impossibility. Rather, according to the sceptical paradox, <em>all language</em>—whether private or public—is impossible. Wittgenstein seeks to rescue the possibility of language in response to this. Because the strategy of this rescue appeals to the publicity of language, private language <em>remains</em> in the realm of impossibility.</p>
-
-<p>Wittgenstein’s “solution” to the sceptical paradox can be understood by considering the following three cases. The first is the case where Alice is the only person in this universe who uses the ‘+’ symbol. Alice uses ‘+’ according to her own inclination towards ‘+’ (of course, this is a tautological statement). From time to time Alice will make calculation errors with ‘+’, and in extreme cases when she is under the influence of drugs, she may use ‘+’ in bizarre ways like quaddition. But in all cases Alice will believe that she is using ‘+’ according to legitimate rules. And according to the Kripke-Wittgenstein paradox, there are no facts that refute Alice’s belief, so this is all that can be said about Alice’s use of ‘+’. To borrow Kripke’s words:</p>
-
-<blockquote>
-  <p>It is part of our language game of speaking of rules that a speaker <strong>may</strong>, without ultimately giving any justification, follow his own confident inclination that this way (say, responding ‘125’) is the <em>right</em> way to respond, rather than another way (e.g. responding ‘5’). That is, the ‘assertability conditions’ that license an individual to say that, on a given occasion, he ought to follow his rule this way rather than that are, ultimately, that he does what he is inclined to do. […] All we can say, if we consider a single person in isolation, is that our ordinary practice licenses him to apply the rule in the way it strikes him.</p>
-
-  <p>(Italics are the original emphasis, bold is my emphasis. The statement “It is part of our language game of speaking of rules that a speaker may say…” can be understood by analogy to “Castling is part of chess”, showing that such statements are no different from part of the definition of the language game of ‘speaking of rules’. That is, a language game in which such speech is not possible cannot be called the language game of ‘speaking of rules’.)</p>
-</blockquote>
-
-<p>But as Kripke points out, this is not what we expect from the language game of ‘speaking of rules’. For instance, imagine someone playing chess alone against a wall. He sets a chess clock for one hour and makes the first move as white, then waits for his “opponent”, the wall, to respond. But the “opponent” does not respond and loses by timeout after an hour. Therefore white always wins. Let us call this <em>private chess</em>. Private chess satisfies all the rules of chess, but it is not chess at all. At least, it is not the chess we expect. In normal chess, white <em>must be able to lose</em>. Similarly, private rules, even if they satisfy the rules of the ‘rule-speaking’ language game, are not the ‘rule-speaking’ language game we expect. In the normal ‘rule-speaking’ language game, the speaker <em>must be able to make mistakes</em> in following rules.</p>
-
-<p>Now let us move on to the next case. The second is the case where Alice and Smith are the two people in this universe who use the ‘+’ symbol. Their inclinations towards ‘+’ may match or diverge. If Alice answers ‘125’ and Smith answers ‘5’ to ‘68 + 57’, Alice will point out that Smith is not using ‘+’ according to the correct rule. However, this pointing out is something Smith can also do to Alice. And according to the Kripke-Wittgenstein paradox, there are no facts corresponding to which of their pointings out is more correct, so this is all that can be said about their use of ‘+’.</p>
-
-<p>Finally, there is the case where those who use the ‘+’ symbol in this universe form a sufficiently large community, not just Alice. In this case, although there may initially be speakers who use ‘+’ in ways that conflict with the community, these speakers will gradually disappear from the community because they interfere with the function that the ‘+’ symbol performs in the community (here the reason why Wittgenstein values pragmatic considerations becomes apparent). For example, one of the functions of ‘+’ is to manage accounts. However, people who use ‘+’ like quaddition will manage accounts in a non-standard way, which gives those who use ‘+’ like addition reason not to delegate the use of ‘+’ to them any longer. In this way, the sustained process of approval and expulsion based on linguistic function converges to a community of speakers who follow consistent rules. Thus “Alice means addition by ‘+’” is <em>useful</em> as an expression that the community approves of Alice’s use of ‘+’, and therefore <em>meaningful</em>.</p>
-
-<p>Note that what Kripke calls <strong>inversion of a conditional</strong> is employed here as a philosophical technique. Inversion of a conditional means asserting “if not Q then not P” instead of the proposition “if P then Q”. Of course, the two conditionals are contrapositives and therefore extensionally equivalent, but they differ in setting the priority between P and Q. In the former case, the obtaining of P determines the obtaining of Q, whereas in the latter case, the obtaining of Q determines the obtaining of P.</p>
-
-<p>According to the traditional view of language, the fact that speakers use the same symbol in the same way is explained by the fact that they assign the same meaning to that symbol. According to this view, the following conditional obtains:</p>
-
-<blockquote>
-  <p>Alice means addition by ‘+’ -&gt; Alice answers ‘125’ to ‘68 + 57’</p>
-</blockquote>
-
-<p>However, the sceptical solution inverts this conditional as follows:</p>
-
-<blockquote>
-  <p>Alice does not answer ‘125’ to ‘68 + 57’ -&gt; Alice does not mean addition by ‘+’</p>
-</blockquote>
-
-<p>More precisely, considering that the sceptical solution is based on assertability conditions rather than truth conditions:</p>
-
-<blockquote>
-  <p>Alice does not answer ‘125’ to ‘68 + 57’ -&gt; In the context of the language game of ‘speaking of rules’, we cannot say “Alice means addition by ‘+’”.</p>
-</blockquote>
-
-<p>Of course, we would not immediately draw the extreme conclusion that Alice does not mean addition by ‘+’ simply because she did not answer ‘125’ to ‘68 + 57’. We would probably think that Alice made a calculation error. However, if Alice uses the ‘+’ symbol in a very unacceptable way, such as answering ‘5’ to ‘68 + 57’, we would withdraw the statement that she means addition by ‘+’.</p>
-
-<p>In short, Kripke-Wittgenstein understands the process by which the language game of ‘speaking of rules’ transforms from a trivial language game to a useful language game as an emergent process through community.</p>
-
-<h2 id="4-characteristics-of-the-sceptical-solution">4. Characteristics of the Sceptical Solution</h2>
-
-<h3 id="41-form-of-life">4.1. Form of Life</h3>
-
-<p>The legitimacy of the sceptical solution is based on the fact that language users <strong>converge</strong> on performing the same operation, namely addition, with ‘+’. If individuals each gave different answers to ‘68 + 57’—A giving 125, B giving 7, C giving 58—the sceptical solution could not obtain.</p>
-
-<p>According to Kripke’s reading, Wittgenstein calls the agreement we show in the use of symbols (answering ‘125’ to ‘68 + 57’) and the series of activities thereby made possible (thus being able to pay for a computer costing £125,000 in instalments of £68,000 and £57,000) a “form of life”. According to Wittgenstein, the reason we can give the consistent answer ‘125’ to ‘68 + 57’ is not because we mean the same operation, namely addition, by ‘+’. Rather, the reason we can say that we mean addition by ‘+’ is that we are participating in a language game based on a common form of life. In Wittgenstein’s analysis, the fact that we give the consistent answer ‘125’ to ‘68 + 57’ is simply a given fact, not a phenomenon to be explained.</p>
-
-<blockquote>
-  <p>(Personal note: Compare Kripke’s footnote 76 with the <a href="https://dimenerno.github.io/2025/06/02/wittgenstein-conant">logical alien thought experiment</a>.)</p>
-
-  <p>76. Can we imagine forms of life other than our own, that is, can we imagine creatures who follow rules in bizarre quus-like ways? It seems to me that there may be a certain tension in Wittgenstein’s philosophy here. On the one hand, it would seem that Wittgenstein’s paradox argues that there is no a <em>priori</em> reason why a creature could not follow a quus-like rule, and thus in this sense we ought to regard such creatures as conceivable. On the other hand, it is supposed to be part of our very form of life that we find it natural and, indeed, inevitable that we follow the rule for addition in the particular way that we do. (See §231: ““But surely you can see . . . ?” That is just the characteristic expression of someone who is under the compulsion of a rule.”) But then it seems that we should be unable to understand ‘from the inside’ (cf. the notion of ‘<em>Verstehen’</em> in various German writers) how any creature could follow a quus-like rule. We could describe such behaviour extensionally and behaviouristically, but we would be unable to find it intelligible how the creature finds it natural to behave in this way. This consequence does, indeed, seem to go with Wittgenstein’s conception of the matter.</p>
-
-  <p>Of course we can define the quus function, introduce a symbol for it, and follow the appropriate rule for computing its values. I have done so in this very essay. <strong>What it seems may be unintelligible to us is how an intelligent creature could get the very training we have for the addition function, and yet grasp the appropriate function in a quus-like way. If such a possibility were really completely intelligible to us, would we find it so inevitable to apply the plus function as we do? Yet this inevitability is an essential part of Wittgenstein’s own solution to his problem.</strong></p>
-
-  <p>The point is even stronger with respect to a term like ‘green’. Can we grasp how someone could be presented with a number of green objects, and be told to apply the term ‘green’ just to ‘things like these’, and yet apply the term learnt as if it meant ‘grue’? It would seem that if we find our own continuation to be inevitable, in some sense we cannot.</p>
-</blockquote>
-
-<h3 id="42-external-criteria-for-psychological-phenomena">4.2. External Criteria for Psychological Phenomena</h3>
-
-<p>The sceptical solution that agreement in the use of symbols is the very content of the statement that a speaker uses that symbol with a particular meaning leads to the following statement by Wittgenstein about the philosophy of mind:</p>
-
-<blockquote>
-  <p>“An ‘inner process’ stands in need of outward criteria.” (§580)</p>
-</blockquote>
-
-<p>Consider the case where a young child learns the two words ‘table’ and ‘hurt’. In the former case, if the child points to a table and says ‘table’, the parents will approve the utterance, and if they point to a chair and say ‘table’, they will tell them it is wrong. Through this process, the child comes to agree with the linguistic community in the use of the symbol ‘table’. However, in the case of ‘hurt’, this is impossible. The child cannot directly reveal the emotion they experience to receive confirmation that this corresponds to ‘hurt’. Instead, the child will show <em>external</em> behaviour such as bursting into tears or frowning, and based on that behaviour, the parents will decide whether the child’s utterance of ‘hurt’ is legitimate. If this is the meaning of §580, then §580 is not—as traditionally considered—a <em>premise</em> that Wittgenstein prepares for the private language argument, but rather an <em>implication</em> of the sceptical paradox, just like the private language argument.</p>
-
-<blockquote>
-  <p>In this regard, Kripke presents both liberal and strict interpretations of §580. If §580 is interpreted strictly, each expression belonging to psychological language must have a natural expression associated with that expression. For example, the natural expression associated with pain is grimacing. Therefore, if a child learning language grimaces and says “Ow!”, we approve it. In this way, all psychological expressions have natural behaviours associated with them, and the observability of these behaviours prevents these expressions from degenerating into private language.</p>
-
-  <p>However, Kripke presents a more liberal interpretation. According to this, what requires external criteria is not individual psychological expressions but “psychological language” itself. Kripke sees this as a more accurate consideration of how psychological language operates. If there is a speaker who shows sufficient mastery of psychological expressions that have clear external criteria—for instance, pain—we judge that they have mastered psychological language in general, and therefore, if they state that they have grasped a particular emotion or quale in their inner state, even if that emotion and quale have no external criteria, we acknowledge that statement as legitimate. (In my view, “I have consciousness” would seem to be an example of such a statement.)</p>
-
-  <p>For this, see footnotes 81, 82, and 83 in the main text. (Incidentally, these three footnotes are substantial enough to constitute a section on their own…)</p>
-</blockquote>
-
-<h3 id="43-is-the-sceptical-solution-circular">4.3. Is the Sceptical Solution Circular?</h3>
-
-<p>At the end of the paper, Kripke warns that the sceptical solution can be misunderstood as follows:</p>
-
-<blockquote>
-  <p>That a linguistic community means addition by ‘+’ is that the majority of members of that community use ‘+’ as addition.</p>
-</blockquote>
-
-<p>Or, more precisely:</p>
-
-<blockquote>
-  <p>That the operation a linguistic community means by ‘+’ is f means that the majority of members of that community answer f(x, y) to ‘x + y’.</p>
-</blockquote>
-
-<p>According to Kripke, this is a mistaken understanding. The sceptical solution interpreted in this way is virtually no different from a dispositional analysis at the community level, and therefore has—if not all, then at least some of—the difficulties faced by dispositional analysis. Moreover, the above interpretation provides truth conditions for “a linguistic community means … by …”. This fundamentally misses Wittgenstein’s project of moving from truth-conditional theory to assertability-conditional theory.</p>
-
-<p>Kripke emphasises that Wittgenstein’s sceptical solution does not seek to provide new truth conditions for “a linguistic community means … by …” but merely focuses on the environment that makes such statements possible and the advantages gained by using such statements. To quote from the text:</p>
-
-<blockquote>
-  <p>What follows from these assertability conditions is <em>not</em> that the answer everyone gives to an addition problem is, by definition, the correct one, but rather the platitude that, <strong>if everyone agrees upon a certain answer, then no one will feel justified in calling the answer wrong.</strong></p>
-</blockquote>
-
-<p>Kripke probably (accurately) predicted that this passage would be the subject of much criticism. So he later added a long footnote 87. Footnote 87 is a sketch of an explanation against the criticism that Wittgenstein’s sceptical solution is circular or still falls into the infinite regress of scepticism.</p>
-
-<blockquote>
-  <p>87. <strong>If Wittgenstein had been attempting to give a necessary and sufficient condition to show that ‘125’, not ‘5’, is the ‘right’ response to ‘68+ 57’, he might be charged with circularity.</strong> For he might be taken to say that my response is correct if and only if it agrees with that of others. But even if the sceptic and I both accept this criterion in advance, might not the sceptic maintain that just as I was wrong about what ‘+’ meant in the past, so I was wrong about ‘agree’? Indeed, to attempt to reduce the rule for addition to another rule - “Respond to an addition problem exactly as others do!” - falls foul of Wittgenstein’s strictures on ‘a rule for interpreting a rule’ just as much as any other such attempted reduction. Such a rule, as Wittgenstein would emphasise, also describes what I do wrongly: I do not consult others when I add. (We wouldn’t manage very well, if everyone had to follow a rule of the proposed form - no one would respond without waiting for everyone else.)</p>
-
-  <p><strong>What Wittgenstein <em>is</em> doing is describing the utility in our lives of a certain practice. Necessarily he must give this description in our own language.</strong> As in the case of any such use of our language, a participant in another form of life might apply various terms in the description (such as “agreement”) in a non-standard ‘quus-like’ way. Indeed, we may judge that those in a given community ‘agree’, while someone in another form of life would judge that they do not. This cannot be an objection to Wittgenstein’s solution unless he is to be prohibited from any use of language at all.</p>
-</blockquote>
-
-<p>However, several questions still remain. First, there remains a question about whether Kripke’s defence that “This cannot be an objection to Wittgenstein’s sceptical solution” is valid. Second, even if the intention of the sceptical solution is not to provide truth conditions for meaning statements (the answer everyone gives to a particular addition problem is the correct answer) but to describe the function of meaning statements (if everyone agrees upon a certain answer, then no one will feel justified in calling the answer wrong), questions may remain about whether the latter description is correct. That is, if everyone really agrees upon a certain answer, will no one feel justified in calling the answer wrong? Regarding this, let us look at Kripke’s following footnote:</p>
-
-<blockquote>
-  <p><strong>Does it make any sense to <em>doubt</em> whether a response we all agree upon is ‘correct’?</strong> Clearly in some cases an individual may doubt whether the community may correct, later, a response it had agreed upon at a given time. [Author’s note: Think of the community’s change of position on “adultery is a crime”] But <strong>may the individual doubt whether the community may not in fact <em>always</em> be wrong, even though it never corrects its error?</strong> It <em>is</em> hard to formulate such a doubt within Wittgenstein’s framework, since it looks like a question, whether, as a matter of ‘fact’, we might always be wrong; and there is no such fact.</p>
-</blockquote>
-
-<p>However, this does not mean that Kripke-Wittgenstein attributes full authority over the rules of meaning solely to the community. In the following footnote, Kripke leaves a clause guaranteeing the realm of autonomy that individuals have in meaning and rule-following:</p>
-
-<blockquote>
-  <p>On the other hand, within Wittgenstein’s framework it is still true that, for me, no assertions about community responses for all time need establish the result of an arithmetical problem; that <em>I</em> can legitimately calculate the result for myself, even given this information, is part of our ‘language game’. [Author’s note: Compare this with <a href="https://en.wikipedia.org/wiki/Asch_conformity_experiments">Asch’s conformity experiments</a>.]</p>
-</blockquote>
-
-<p>The reader will probably be confused about what exactly Kripke is trying to say. The problem is that I too am very confused. And in my view, Kripke himself seems to have felt confusion about this point. Kripke’s footnote concludes with the following admission:</p>
-
-<blockquote>
-  <p>I feel some uneasiness may remain regarding these questions. Considerations of time and space, as well as the fact that I might have to abandon the role of advocate and expositor in favour of that of critic, have led me not to carry out a more extensive discussion.</p>
-</blockquote>
-
-<p>To summarise the key points:</p>
-
-<ol>
-  <li>
-    <p>It is wrong to understand the sceptical solution as follows: The necessary and sufficient condition for “‘125’ is the right answer to ‘68 + 57’” to be true is that the community shows a unanimous answer of ‘125’ to ‘68 + 57’.</p>
-  </li>
-  <li>
-    <p>The sceptical solution should be understood as follows: The necessary and sufficient condition for “‘125’ is the right answer to ‘68 + 57’” to be accepted within the community is that the community shows a unanimous answer of ‘125’ to ‘68 + 57’.</p>
-
-    <ul>
-      <li>Put differently, if the community shows a unanimous answer of ‘125’ to ‘68 + 57’, then the utterance “‘125’ is the wrong answer to ‘68 + 57’” will not be legitimately accepted in that community.</li>
-    </ul>
-  </li>
-  <li>
-    <p>The following questions can be raised about 2:</p>
-
-    <ol>
-      <li>It is unclear why 1 is circular but 2 is not circular.</li>
-      <li>In some cases, it seems that an individual can legitimately raise questions about whether an answer is really correct even in situations where the community shows a unanimous answer.</li>
-    </ol>
-  </li>
-</ol>
-
-<p>These questions were explained somewhat unclearly in Kripke’s original paper, and indeed the criticisms subsequently raised against the sceptical solution focus on these questions. I shall try to organise these in a separate post if the opportunity arises in the future.</p>
-
-<hr />
-
-<div class="footnotes" role="doc-endnotes">
-  <ol>
-    <li id="fn:1">
-      <p>Although I have used the expression “assertability conditions”, it must not be overlooked that Wittgenstein in the <em>Investigations</em> considers various types of sentences including imperatives, interrogatives, and exclamations, not just declaratives. Therefore, the expression “justification conditions”—in what circumstances is the utterance of a sentence justified?—might be more appropriate than “assertability conditions”. However, this expression also has dubious points, because there are cases where there are no independent grounds for justifying the utterance of a particular sentence other than the speaker’s intention to utter that sentence (according to Wittgenstein, “Ow!” is such a case). Therefore, Kripke uses the expression “assertability conditions” despite the disadvantage that it implicitly prioritises declaratives. In this regard, see footnote 63 of Kripke’s original paper. <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
-    </li>
-    <li id="fn:2">
-      <p>Of course, Wittgenstein’s pragmatism is distinct from the American pragmatist school. “Pragmatism” in the text is an expression used for convenience of explanation, and its precise meaning will become apparent in the subsequent content. <a href="#fnref:2" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
-    </li>
-    <li id="fn:3">
-      <p>See Frege’s Caesar problem. <a href="#fnref:3" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
-    </li>
-  </ol>
-</div>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="ko" style="display: none">
-      <h1 class="post-title">
-        <a href="/2025/07/18/boolean-algebra"> 불 대수 구조의 아이디얼과 필터 </a>
-      </h1>
-    <span class="post-date">
-      18 Jul 2025
-      <a class="pdf-export" href="/2025/07/18/boolean-algebra?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/수학/'">
-        수학
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/논리학/'">
-        논리학
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/대수학/'">
-        대수학
-      </div>
-      
-    </div>
-     <h2 id="불-대수">불 대수</h2>
-
-<p>불 대수<sub>boolean algebra</sub>는 거짓을 의미하는 $0$과 참을 의미하는 $1$ 위에서 정의되는 $\lor, \land, \lnot$ 등의 논리 연산으로 이루어진 대수이다.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>$a$</th>
-      <th>$b$</th>
-      <th>$a \lor b$</th>
-      <th>$a \land b$</th>
-      <th>$\lnot a$</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>$0$</td>
-      <td>$0$</td>
-      <td>$0$</td>
-      <td>$0$</td>
-      <td>$1$</td>
-    </tr>
-    <tr>
-      <td>$0$</td>
-      <td>$1$</td>
-      <td>$1$</td>
-      <td>$0$</td>
-      <td>$1$</td>
-    </tr>
-    <tr>
-      <td>$1$</td>
-      <td>$0$</td>
-      <td>$1$</td>
-      <td>$0$</td>
-      <td>$0$</td>
-    </tr>
-    <tr>
-      <td>$1$</td>
-      <td>$1$</td>
-      <td>$1$</td>
-      <td>$1$</td>
-      <td>$0$</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>여기서 $0$과 $1$을 거짓과 참을 나타내는 형식적 기호로서가 아닌, 대소 비교가 가능한 실제 수로서 간주하면, $\lor$는 $\max$에, $\land$은 $\min$에, $\lnot$은 켤레 연산 $\bar{(\cdot)}: 0 \mapsto 1, 1 \mapsto 0$에 대응됨을 확인할 수 있다.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>$a$</th>
-      <th>$b$</th>
-      <th>$\max (a, b)$</th>
-      <th>$\min (a, b)$</th>
-      <th>$\bar{a}$</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>$0$</td>
-      <td>$0$</td>
-      <td>$0$</td>
-      <td>$0$</td>
-      <td>$1$</td>
-    </tr>
-    <tr>
-      <td>$0$</td>
-      <td>$1$</td>
-      <td>$1$</td>
-      <td>$0$</td>
-      <td>$1$</td>
-    </tr>
-    <tr>
-      <td>$1$</td>
-      <td>$0$</td>
-      <td>$1$</td>
-      <td>$0$</td>
-      <td>$0$</td>
-    </tr>
-    <tr>
-      <td>$1$</td>
-      <td>$1$</td>
-      <td>$1$</td>
-      <td>$1$</td>
-      <td>$0$</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>이에 착안하여, 우리는 불 대수의 정의역을 $\lbrace 0, 1 \rbrace$에서 $[0, 1]$로 자연스럽게 확장할 수 있다. 가령 $0.2 \lor 0.7 = 0.7, 0.3 \land \lnot(0.9) = 0.1$와 같이 말이다. 이 생각을 발전시켜 보면, 적절한 순서 관계가 주어진 집합 위에서는 불 대수와 구조적으로 비슷한 연산을 정의할 수 있으며, 반대로 불 대수와 구조적으로 비슷한 연산이 정의된 집합에는 적절한 순서 관계를 줄 수 있을 듯하다. 이것이 불 대수 구조의 발상이다.</p>
-
-<blockquote>
-<p><b>정의.</b> 어떤 두 원소 $0$과 $1$을 가지는 집합 $A$ 위에서 정의된 이항연산 $\lor, \land$과 단항연산 $\lnot$이 다음의 공리를 만족할 때, $(A, 0, 1, \lor, \land, \lnot)$을 <b>불 대수 구조<sub>Boolean algebraic structure</sub></b>라고 부른다.</p>
-<table style="font-size: 0.9em">
-<tr>
-<th>공리</th>
-<th>$\lor$</th>
-<th>$\land$</th>
-</tr>
-<tr>
-<td>결합</td>
-<td>$a \lor (b \lor c) = (a \lor b) \lor c$</td>
-<td>$a \land (b \land c) = (a \land b) \land c$</td>
-</tr>
-<tr>
-<td>교환</td>
-<td>$a \lor b = b \lor a$</td>
-<td>$a \land b = b \land a$</td>
-</tr>
-<tr>
-<td>분배</td>
-<td>$a \lor (b \land c) = (a \lor b) \land (a \lor c)$</td>
-<td>$a \land (b \lor c) = (a \land b) \lor (a \land c)$</td>
-</tr>
-<tr>
-<td>항등원</td>
-<td>$a \lor 0 = a$</td>
-<td>$a \land 1 = a$</td>
-</tr>
-<tr>
-<td>쌍역원</td>
-<td>$a \lor \lnot a = 1$</td>
-<td>$a \land \lnot a = 0$</td>
-</tr>
-<tr>
-<td>흡수</td>
-<td>$a \lor (a \land b) = a$</td>
-<td>$a \land (a \lor b) = a$</td>
-</tr>
-</table>
-</blockquote>
-
-<p><strong>Remark.</strong></p>
-
-<ul>
-  <li>
-    <p>흡수법칙은 나머지 다섯 공리로부터 증명이 가능하다.</p>
-  </li>
-  <li>
-    <p>“쌍역원”이라는 표현은, 원래 $x$에 곱의 역원 $x^{-1}$을 곱하면 곱의 항등원 $1$이 나오고, 합의 역원 $-x$를 더하면 합의 항등원 $0$이 나와야 하지만, 불 대수 구조의 경우 $x \lor \lnot x$의 결과가 $\lor$의 항등원 $0$이 아닌 $\land$의 항등원 $1$이고, $x \land \lnot x$의 결과가 $\land$의 항등원 $1$이 아닌 $\lor$의 항등원 $0$이기 때문에, 혼동의 여지를 줄이고자 도입했다.</p>
-  </li>
-</ul>
-
-<p>서론의 두 예시는 불 대수 구조임을 확인하라. 또다른 예시로, 집합 $X = \lbrace  p, q, r \rbrace $의 멱집합 $\mathcal{P}(X)$를 보자. 다음과 같이 두었을 때 $\mathcal{P}(X)$는 불 대수 구조가 됨을 확인하라.</p>
-
-<ul>
-  <li>$a \lor b = a \cup b$</li>
-  <li>$a \land b = a \cap b$</li>
-  <li>$\lnot a = X \setminus a$</li>
-  <li>$1 = X$</li>
-  <li>$0 = \varnothing$</li>
-</ul>
-
-<p>$X$가 임의의 집합일 때에도 일반적으로 $X$의 멱집합은 불 대수 구조를 이룬다.</p>
-
-<p>불 대수 구조에는 자연스러운 방식으로 부분순서<sub>partial order</sub>를 줄 수 있다.</p>
-
-<blockquote>
-  <p><strong>정리.</strong> $A$가 불 대수 구조라고 하자. 다음의 이항관계를 정의한다.</p>
-
-\[a \leq b \iff a = a \land b\]
-
-  <p>$\leq$는 $A$의 부분순서이다. $1$과 $0$은 각각 $\leq$의 최대 원소, 최소 원소이다. $\lor$와 $\land$는 각각 $\leq$에 대한 상한과 하한을 내놓는 연산이다.</p>
-</blockquote>
-
-<p>마찬가지로 증명은 생략한다. 이와 같이 불 대수 구조 $A$ 위에는 자연스러운 방식으로 부분순서 $\leq$를 줄 수 있으므로, $\leq$에 따라 $A$의 하세 다이어그램<sub>Hasse diagram</sub>을 그릴 수 있다. 일례로 앞서 본 $X = \lbrace p, q, r\rbrace $에 대해 $\mathcal{P}(X)$가 이루는 불 대수 구조를 보자.</p>
-
-\[a \leq b \iff a = a \land b \iff a = a \cap b \iff a \subseteq b\]
-
-<p>이므로, 이 경우 불 대수 구조의 하세 다이어그램은 집합의 포함 다이어그램과 같다.</p>
-
-<p><img src="/public/boolalg-1.png" style="width: 100%; max-width: 300px; margin: 0 auto;" /></p>
-
-<h2 id="불-환">불 환</h2>
-
-<p>불 대수 구조는 두 개의 연산과, 각 연산에 해당되는 항등원을 요구한다는 점에서 환<sub>ring</sub>과 정의가 비슷하다. 이는 단순한 우연이 아니다.</p>
-
-<blockquote>
-  <p><strong>정의.</strong> 환 $R$이 <strong>불 환<sub>Boolean ring</sub></strong>이라는 것은, 임의의 $x \in R$에 대해 $x^2 = x$라는 것이다.</p>
-</blockquote>
-
-<p>불 대수 구조와 불 환은 일대일 대응된다. 즉, 다음이 성립한다.</p>
-
-<blockquote>
-  <p><strong>정리.</strong> $(R, 0, 1, +, \cdot)$가 불 환이라면, $(R, 0, 1, \lor, \cdot, (\cdot)^{-1})$은 불 대수 구조이다. 여기서 $\lor, \lnot$은 다음과 같이 정의된다.</p>
-
-\[\begin{gather}
-x \lor y = x + y + xy \\
-\lnot x = 1 + x
-\end{gather}\]
-
-  <p>역으로, $(A, 0, 1, \lor, \land, \lnot)$이 불 대수 구조라면 $(A, 0, 1, +, \land)$은 불 환이다. 여기서 $+$는 다음과 같이 정의된다.</p>
-
-\[x + y = (x \lor y) \land \lnot (x \land y)\]
-</blockquote>
-
-<p>증명은 공리를 따라 계산해 보면 되므로 생략한다.</p>
-
-<h2 id="아이디얼">아이디얼</h2>
-
-<p>대수학에서 다음의 정의를 상기하자.</p>
-
-<blockquote>
-  <p><strong>정의.</strong> 환 $R$에 대해 공집합이 아닌 $I \subseteq R$이 <strong>아이디얼<sub>ideal</sub></strong>이라는 것은, $I$가 덧셈에 대해 군을 이루며, 임의의 $a \in R$과 $x \in I$에 대해 $ax \in I$라는 것이다. 즉, $aI \subseteq I$이다.</p>
-</blockquote>
-
-<p>불 대수 구조와 불 환 대응에서 드러난 유사성에 착안하여, 다음과 같이 정의하자.</p>
-
-<blockquote>
-  <p><strong>정의.</strong> 불 대수 구조 $A$에 대해 공집합이 아닌 $I \subseteq A$가 <strong>아이디얼</strong>이라는 것은, $I$가 $\lor$에 대해 닫혀 있고, 임의의 $a \in A$와 $x \in I$에 대해 $a \land x \in I$라는 것이다. 즉, $a \land I \subseteq I$이다.</p>
-</blockquote>
-
-<p>예를 들어 다음의 색칠된 영역은 $\mathcal{P}(\lbrace p, q, r\rbrace )$의 아이디얼이다.</p>
-
-<p><img src="/public/boolalg-2.png" style="width: 100%; max-width: 300px; margin: 0 auto;" /></p>
-
-<p>불 대수 구조를 불 환에 대응시키면, $I$가 전자에서 아이디얼이라는 것은 곧 후자에서 아이디얼이라는 것과 같다. 즉 다음이 성립한다.</p>
-
-<blockquote>
-  <p><strong>정리.</strong> 불 대수 구조 $A$에 대해 $I \subseteq A$가 (불) 아이디얼일 필요충분조건은, 대응되는 불 환 $A$에서 $I$가 (환) 아이디얼인 것이다.</p>
-</blockquote>
-
-<p>따라서 불 대수 구조에서도 소 아이디얼<sub>prime ideal</sub>과 극대 아이디얼<sub>maximal ideal</sub>을 정의할 수 있다.</p>
-
-<blockquote>
-  <p><strong>정의.</strong> $I$가 불 대수 구조 $A$의 아이디얼이라고 하자. $I$가 <strong>소 아이디얼</strong>이라는 것은, 임의의 $a, b \in A$에 대해, $a \land b \in I$라면 $a \in I$이거나 $b \in I$라는 것이다. $I$가 <strong>극대 아이디얼</strong>이라는 것은, $J$가 $I$를 엄격히 포함하는 아이디얼일 때, $J = A$라는 것이다.</p>
-</blockquote>
-
-<p>이들 개념 또한 불 환의 소 아이디얼과 극대 아이디얼에 정확히 상응한다. 앞서 본 아이디얼의 예시는 소 아이디얼인 동시에 극대 아이디얼임을 확인하라. 곧 드러나듯이, 이는 우연이 아니다.</p>
-
-<p>몇 가지 사실을 관찰해 보자. $I \subset A$가 아이디얼이라고 하자.</p>
-
-<ul>
-  <li>
-    <p>임의의 $a \in I$에 대해, 아이디얼의 정의로부터 $a \land \lnot a = 0 \in I$임이 따라 나온다. 따라서 불 대수의 아이디얼은 항상 $0$을 원소로 가진다.</p>
-  </li>
-  <li>
-    <p>만약 $1 \in I$라면, 임의의 $a \in A$에 대해 $1 \land a = a \in I$임이 따라 나온다. 따라서 $1$을 원소로 가지는 아이디얼은 전체 구조가 유일하다.</p>
-  </li>
-  <li>
-    <p>$I$가 소 아이디얼이라면, 임의의 $a \in A$에 대해 $a \land \lnot a = 0 \in I$이므로, $a \in I$ 또는 $\lnot a \in I$이다. 즉, 소 아이디얼은 언제나 임의의 원소 또는 그 부정을 포함한다.</p>
-  </li>
-  <li>
-    <p>$I$가 극대 아이디얼이라고 하자. 만약 어떤 $a \in A$가 존재하여 $a \not\in I, \lnot a \not\in I$라면 $I \cup \lbrace  x \land a : x \in A \rbrace$가 $I$를 엄격히 포함하며 $A$ 전체는 아닌 아이디얼이므로 $I$는 극대가 아니다. 따라서 극대 아이디얼 또한 언제나 임의의 원소 또는 그 부정을 포함한다.</p>
-  </li>
-</ul>
-
-<p>위 사실로부터 조금의 추론을 거치면 다음을 알 수 있다.</p>
-
-<blockquote>
-  <p><strong>정리.</strong> $A$가 불 대수 구조이고 $I$가 $A$의 아이디얼이라고 하자. 다음은 동치이다.</p>
-
-  <ul>
-    <li>$I$는 소 아이디얼이다.</li>
-    <li>$I$는 극대 아이디얼이다.</li>
-    <li>임의의 $x \in A$에 대해, $x \in I$이거나 $\lnot x \in I$이다.</li>
-  </ul>
-</blockquote>
-
-<h2 id="필터">필터</h2>
-
-<p>필터<sub>filter</sub>에 관해서는 <a href="https://dimenerno.github.io/2025/01/22/hypernaturals">이전 글</a>에서 다룬 바가 있다. 정의를 상기해 보자.</p>
-
-<blockquote>
-  <p><strong>정의.</strong> $X$가 집합이라고 하자. $X$의 부분집합들로 이루어진 집합 $\mathcal{F}$가 다음을 만족할 때, $X$의 필터라고 부른다.</p>
-
-  <ol>
-    <li>$X \in \mathcal{F}$</li>
-    <li>$\varnothing \not\in \mathcal{F}$</li>
-    <li>상위집합 닫힘: $A \in \mathcal{F}, A \subset B \implies B \in \mathcal{F}$</li>
-    <li>유한 교집합 닫힘: $A, B \in \mathcal{F} \implies A \cap B \in \mathcal{F}$</li>
-  </ol>
-</blockquote>
-
-<p>이 정의를 불 대수 구조로 옮기면 다음과 같다.</p>
-
-<blockquote>
-  <p><strong>정의.</strong> 불 대수 구조 $A$에 대해 $F \subseteq A$가 <strong>필터</strong>라는 것은, $F$가 $\land$에 대해 닫혀 있고, 임의의 $a \in A$와 $x \in I$에 대해 $a \lor x \in I$라는 것이다. 즉, $a \lor I \subseteq I$이다.</p>
-</blockquote>
-
-<p>$\land$에 대해 닫혀 있음이 기존의 “유한 교집합 닫힘” 조건에 해당하고, $a \lor I \subseteq I$가 기존의 “상위집합 닫힘” 조건에 해당한다. 특히 $a \lor I \subseteq I$는, 불 대수 구조를 $\leq$ 방향으로 흐르는 일련의 물의 흐름으로 생각했을 때, $x \in I$에서 잉크를 떨어뜨리면 잉크가 퍼져나가는 영역이 모두 $I$에 포섭된다는 의미이다 (이를 <a href="https://dimenerno.github.io/2025/01/22/hypernaturals">이전 글</a>에서 든 잉크의 예시와 비교해 보라). 예를 들어 다음의 색칠된 영역은 $\mathcal{P}(\lbrace  p, q, r\rbrace )$의 필터이다.</p>
-
-<p><img src="/public/boolalg-3.png" style="width: 100%; max-width: 300px; margin: 0 auto;" /></p>
-
-<h2 id="아이디얼과-필터의-쌍대성">아이디얼과 필터의 쌍대성</h2>
-
-<p>아이디얼과 필터의 정의를 비교해 보면 흥미로운 사실을 발견할 수 있다. 한쪽 정의에서 $\land$과 $\lor$을 맞바꾸면 정확히 다른 쪽 정의가 된다. 이를 두고, 아이디얼과 필터는 서로 <strong>쌍대<sub>dual</sub></strong>라고 말한다.</p>
-
-<p>쌍대성으로 인해, 한쪽 개념에 대해 증명된 사실은 자연스럽게 다른 쪽 개념에서도 성립한다. 일례로 다음이 성립한다.</p>
-
-<blockquote>
-  <p><strong>정리.</strong> $A$가 불 대수 구조이고 $F$가 $A$의 필터라고 하자. 다음은 동치이다.</p>
-
-  <ul>
-    <li>$x \lor y \in F$라면 $x \in F$이거나 $y \in F$이다.</li>
-    <li>$G$가 $F$를 엄격히 포함하는 필터라면 $G = A$이다.</li>
-    <li>임의의 $x \in A$에 대해, $x \in F$이거나 $\lnot x \in F$이다.</li>
-  </ul>
-</blockquote>
-
-<p>여기서 첫 번째 조건을 만족하는 필터를 소 필터, 두 번째 조건을 만족하는 필터를 극대 필터라고 부른다. 아이디얼의 경우와 달리 필터의 경우에는 세 번째 조건을 만족하는 필터에도 <strong>초필터<sub>ultrafilter</sub></strong>라는 이름이 붙어있다 (마찬가지로 <a href="https://dimenerno.github.io/2025/01/22/hypernaturals">이전 글</a> 참조).</p>
-
-<h2 id="초필터를-사용한-불-대수-구조의-불-대수화">초필터를 사용한 불 대수 구조의 불 대수화</h2>
-
-<p>일반적인 불 대수 구조는, 우리에게 익숙한 불 대수와는 달리, 각각의 원소가 참 또는 거짓으로 이분화되지 않는다. $p$는 $p \land q$에 비해 $1$(참)로부터 같거나 더 가까운 “거리”만큼 떨어져 있지만, 그 자체로는 $0$도 아니고 $1$도 아니다.</p>
-
-<p>그러나 불 대수 구조 $A$의 초필터, 또는 소 아이디얼이 주어졌을 때, 해당 필터(아이디얼)에 속하는 여부에 따라 $A$의 원소들을 “참” 또는 “거짓”으로 이분화할 수 있다. 앞서 본 아이디얼의 예시(왼쪽)와 필터의 예시(오른쪽)을 다시 보자. 왼쪽은 소 아이디얼이고, 오른쪽은 초필터이다.</p>
-
-<p><img src="/public/boolalg-4.png" style="width: 100%; margin: 0 auto;" /></p>
-
-<p>둘은 정확히 서로의 여집합임에 주목하라. 일반적으로 다음이 성립한다.</p>
-
-<blockquote>
-  <p><strong>정리.</strong> 불 대수 구조 $A$의 부분집합 $I$에 대해, $I$가 소(극대) 아이디얼일 필요충분조건은 $A \setminus I$가 초(소, 극대) 필터인 것이다.</p>
-</blockquote>
-
-<p>이에 착안하여, $A$의 원소 중 소 아이디얼 $I$에 속하는 원소는 $0$에, 속하지 않는 원소는 $1$에 대응하자. 또는 $A$의 원소 중 초필터 $F$에 속하는 원소는 $1$에, 속하지 않는 원소는 $0$에 대응하자. 방금의 예시를 사용하면 다음과 같다.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>원소</th>
-      <th>값</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>$\lbrace \rbrace $</td>
-      <td>$0$</td>
-    </tr>
-    <tr>
-      <td>$\lbrace p\rbrace $</td>
-      <td>$1$</td>
-    </tr>
-    <tr>
-      <td>$\lbrace q\rbrace $</td>
-      <td>$0$</td>
-    </tr>
-    <tr>
-      <td>$\lbrace r\rbrace $</td>
-      <td>$0$</td>
-    </tr>
-    <tr>
-      <td>$\lbrace p, q\rbrace $</td>
-      <td>$1$</td>
-    </tr>
-    <tr>
-      <td>$\lbrace p, r\rbrace $</td>
-      <td>$1$</td>
-    </tr>
-    <tr>
-      <td>$\lbrace q, r\rbrace $</td>
-      <td>$0$</td>
-    </tr>
-    <tr>
-      <td>$\lbrace p, q, r\rbrace $</td>
-      <td>$1$</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>이때, 위 대응은 명제 논리의 모델을 이룬다. 특히, $P = \lbrace  p \rbrace , Q = \lbrace  q \rbrace , R = \lbrace  r \rbrace $로 두고, $\cup \leftrightarrow \lor, \cap \leftrightarrow \land$ 대응에 따라 표를 다시 작성하면 다음과 같다.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>원소</th>
-      <th>값</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>$\varnothing$</td>
-      <td>$0$</td>
-    </tr>
-    <tr>
-      <td>$P$</td>
-      <td>$1$</td>
-    </tr>
-    <tr>
-      <td>$Q$</td>
-      <td>$0$</td>
-    </tr>
-    <tr>
-      <td>$R$</td>
-      <td>$0$</td>
-    </tr>
-    <tr>
-      <td>$P \lor Q$</td>
-      <td>$1$</td>
-    </tr>
-    <tr>
-      <td>$P \lor R$</td>
-      <td>$1$</td>
-    </tr>
-    <tr>
-      <td>$Q \lor R$</td>
-      <td>$0$</td>
-    </tr>
-    <tr>
-      <td>$P \lor Q \lor R$</td>
-      <td>$1$</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>이는 $P$가 참이고 $Q, R$은 거짓인 명제 논리의 모델이다. 이와 같이 일반적으로 불 대수 구조에 소 아이디얼 또는 초필터가 주어지면, 해당 정보를 바탕으로 논리적 모델을 구성할 수 있다. 이는 추후 살펴 볼 <strong>스톤 표현 정리<sub>Stone representation theorem</sub></strong>으로 가는 길목이다.</p>
 
   </div>
   <div style="margin-bottom: 6em"></div>
