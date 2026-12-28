@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Tractatus, Chapters 1 and 2"
-date: 2026-12-27
+title: "Tractatus, Propositions 1 and 2"
+date: 2026-12-26
 tags: ["Philosophy", "Logic"]
 related:
 lang: en
