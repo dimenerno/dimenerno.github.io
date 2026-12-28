@@ -21,7 +21,7 @@
 <p>범주론은 집합의 일종의 일반화를 제공한다. 그 바탕에는 다음 관찰이 있다.</p>
 
 <blockquote>
-  <p>$I$가 어떤 범주의 시작 대상<sub>initial object</sub>이라고 하자. 사상 $I \to X$는 집합론적인 의미에서 $X$의 원소처럼 행동한다.</p>
+  <p>$I$가 어떤 범주의 종대상<sub>terminal object</sub>이라고 하자. 사상 $I \to X$는 집합론적인 의미에서 $X$의 원소처럼 행동한다.</p>
 </blockquote>
 
 <p>실제로 $\mathbf{Set}$에서 함수 $1 \to X$는 $X$의 원소 하나를 고르는 것과 같다. 모노이드는 집합이므로, 집합의 일반화로부터 모노이드의 일반화를 얻을 수 있으리라 기대할 수 있다. 다음 정의는 그 준비 작업이다.</p>
@@ -136,7 +136,7 @@ a \cdot (b + c) &amp;= \mu\bigl(a \otimes (b + c)\bigr)\\ &amp;= \mu(a \otimes b
 <p>Category theory provides a sort of generalization of sets. It employs the following observation:</p>
 
 <blockquote>
-  <p>Let $I$ be an initial object of a category. A morphism $I \to X$ behaves like an element of $X$, in a set-theoretic sense.</p>
+  <p>Let $I$ be a terminal object of a category. A morphism $I \to X$ behaves like an element of $X$, in a set-theoretic sense.</p>
 </blockquote>
 
 <p>Indeed, in $\mathbf{Set}$, a map $1 \to X$ picks out an element of $X$. Since a monoid is a set, we expect a generalization of sets to yield a generalization of monoids. The following definition prepares for one.</p>

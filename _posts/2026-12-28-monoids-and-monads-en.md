@@ -10,7 +10,7 @@ Recall that a monoid is a set with an associative binary operation and a unit el
 
 Category theory provides a sort of generalization of sets. It employs the following observation:
 
-> Let $I$ be an initial object of a category. A morphism $I \to X$ behaves like an element of $X$, in a set-theoretic sense.
+> Let $I$ be a terminal object of a category. A morphism $I \to X$ behaves like an element of $X$, in a set-theoretic sense.
 
 Indeed, in $\mathbf{Set}$, a map $1 \to X$ picks out an element of $X$. Since a monoid is a set, we expect a generalization of sets to yield a generalization of monoids. The following definition prepares for one.
 
