@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Monoids and Monads"
-date: 2026-12-27
+date: 2026-12-28
 lang: en
 tags: ["Category Theory", "Mathematics"]
 ---

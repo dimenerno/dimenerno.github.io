@@ -19,7 +19,7 @@
 
   
   
-  <title data-title-ko="모노이드와 모나드 · 디멘의 블로그" data-title-en="모노이드와 모나드 · Jeongdam&#39;s Blog">모노이드와 모나드 · Jeongdam&#39;s Blog</title>
+  <title data-title-ko="Monoids and Monads · 디멘의 블로그" data-title-en="Monoids and Monads · Jeongdam&#39;s Blog">Monoids and Monads · Jeongdam&#39;s Blog</title>
 
   <style>
     .answer {
@@ -135,7 +135,7 @@
   ></script>
 
   
-  <link rel="canonical" href="/2026/12/27/monoids-and-monads" />
+  <link rel="canonical" href="/2026/12/28/monoids-and-monads/en" />
   
 
   <link rel="stylesheet" href="/public/css/poole.css" />
@@ -365,51 +365,51 @@
       </div>
 
       <div class="container content"><div class="post">
-  <h1 class="post-title">모노이드와 모나드</h1>
+  <h1 class="post-title">Monoids and Monads</h1>
   <span class="post-date">
-    27 Dec 2026
+    28 Dec 2026
     <button type="button" class="pdf-export" onclick="exportPDF()" title="Save as PDF">PDF</button>
   </span>
   
     <div class="tag-container">
       
-      <div class="tag" onclick="location.href='/tags/범주론/'" >범주론</div>
+      <div class="tag" onclick="location.href='/tags/category-theory/'" >Category Theory</div>
       
-      <div class="tag" onclick="location.href='/tags/수학/'" >수학</div>
+      <div class="tag" onclick="location.href='/tags/mathematics/'" >Mathematics</div>
       
     </div>
   
-  <p>모노이드<sub>monoid</sub>란 결합법칙을 만족하는 이항연산과 항등원을 갖춘 집합이다. 쉽게 말해, 역원의 존재를 요구하지 않는 군이다.</p>
+  <p>Recall that a monoid is a set with an associative binary operation and a unit element. Basically, it is a group that does not require inverses.</p>
 
-<p>범주론은 집합의 일종의 일반화를 제공한다. 그 바탕에는 다음 관찰이 있다.</p>
+<p>Category theory provides a sort of generalization of sets. It employs the following observation:</p>
 
 <blockquote>
-  <p>$I$가 어떤 범주의 종대상<sub>terminal object</sub>이라고 하자. 사상 $I \to X$는 집합론적인 의미에서 $X$의 원소처럼 행동한다.</p>
+  <p>Let $I$ be a terminal object of a category. A morphism $I \to X$ behaves like an element of $X$, in a set-theoretic sense.</p>
 </blockquote>
 
-<p>실제로 $\mathbf{Set}$에서 함수 $1 \to X$는 $X$의 원소 하나를 고르는 것과 같다. 모노이드는 집합이므로, 집합의 일반화로부터 모노이드의 일반화를 얻을 수 있으리라 기대할 수 있다. 다음 정의는 그 준비 작업이다.</p>
+<p>Indeed, in $\mathbf{Set}$, a map $1 \to X$ picks out an element of $X$. Since a monoid is a set, we expect a generalization of sets to yield a generalization of monoids. The following definition prepares for one.</p>
 
 <blockquote>
-  <p><strong>정의.</strong> <strong>모노이드 범주</strong><sub>monoidal category</sub>란 순서쌍 $(\mathcal{C}, \otimes, I, \alpha, \lambda, \rho)$로, $\otimes : \mathcal{C} \times \mathcal{C} \to \mathcal{C}$는 쌍함자<sub>bifunctor</sub>, $I$는 단위 대상<sub>unit object</sub>이며,</p>
+  <p><strong>Definition.</strong> A <strong>monoidal category</strong> is a tuple $(\mathcal{C}, \otimes, I, \alpha, \lambda, \rho)$ where $\otimes : \mathcal{C} \times \mathcal{C} \to \mathcal{C}$ is a bifunctor, $I$ is a unit object, and</p>
 
 \[\alpha_{A,B,C} : (A \otimes B) \otimes C \xrightarrow{\ \sim\ } A \otimes (B \otimes C)\\\lambda_A : I \otimes A \xrightarrow{\ \sim\ } A\\\rho_A : A \otimes I \xrightarrow{\ \sim\ } A\]
 
-  <p>는 몇 가지 자연성 공리(즉, 오각형 및 삼각형 정합성 공리<sub>coherence axiom</sub>)를 만족하는 자연 동형사상<sub>natural isomorphism</sub>이다.<sup id="fnref:Greek"><a href="#fn:Greek" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></p>
+  <p>are natural isomorphisms satisfying certain naturality axioms (i.e., pentagon and triangle coherence axioms).<sup id="fnref:Greek"><a href="#fn:Greek" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></p>
 </blockquote>
 
-<p>맥락상 $\alpha, \lambda, \rho$를 복원할 수 있을 때에는 흔히 이들을 생략한다.</p>
+<p>Often we suppress $\alpha, \lambda, \rho$ when they are recoverable from context.</p>
 
 <blockquote>
-  <p><strong>정의.</strong> 모노이드 범주 $(\mathcal{C}, \otimes, I)$에서의 <strong>모노이드</strong>란 곱셈과 단위</p>
+  <p><strong>Definition.</strong> A <strong>monoid</strong> in a monoidal category $(\mathcal{C}, \otimes, I)$ is an object $M$ with a multiplication and a unit,</p>
 
 \[\mu : M \otimes M \to M, \qquad \eta : I \to M\]
 
-  <p>를 갖춘 대상 $M$으로, 다음 결합법칙과 단위법칙을 만족하는 것이다.</p>
+  <p>satisfying associativity and the unit laws:</p>
 
 \[\mu \circ (\mu \otimes 1_M) = \mu \circ (1_M \otimes \mu), \qquad \mu \circ (\eta \otimes 1_M) = 1_M = \mu \circ (1_M \otimes \eta).\]
 </blockquote>
 
-<p>결합법칙은 다음 두 합성이 같다는 것을 말한다.</p>
+<p>Associativity asserts the identity between:</p>
 
 \[\begin{array}{ccc}
 M \otimes M &amp; &amp; M \\
@@ -427,7 +427,7 @@ M &amp; \otimes &amp; M \\
 &amp; M &amp;
 \end{array}\]
 
-<p>$\eta$가 항등원을 나타낸다는 것은 앞서 본 관찰로부터 짐작할 수 있다. $\mu$가 원소 사이의 이항연산을 나타낸다는 것은 다음 도식으로 설명된다.</p>
+<p>That $\eta$ represents the unit element is suggested by the aforementioned Observation. That $\mu$ represents the binary operation of elements is explained in the following diagram:</p>
 
 \[\begin{CD}
 I \\
@@ -440,23 +440,23 @@ M
 \end{CD} \qquad \text{where} \quad
 x \cdot y = \mu \circ (x \otimes y) \circ s.\]
 
-<p>여기서 $s$는 $\lambda, \rho$로부터 주어지는 표준 동형사상<sub>canonical isomorphism</sub>이다.</p>
+<p>Here, $s$ is the canonical isomorphism given by $\lambda, \rho$.</p>
 
-<p><strong>예시 1.</strong> $(\mathbf{Set}, \times, 1)$을 모노이드 범주로 보자. 이 범주에서의 모노이드가 통상적인 모노이드라는 것은 쉽게 확인할 수 있다.</p>
+<p><strong>Example 1.</strong> Consider $(\mathbf{Set}, \times, 1)$ as a monoidal category. It is routine to check that a monoid in this category is an ordinary monoid.</p>
 
-<p><strong>예시 2.</strong> $(\mathbf{Ab}, \otimes, \mathbb{Z})$를 모노이드 범주로 보자. 여기서 $\otimes$는 텐서곱이다. 이 범주에서 $\mu : M \otimes M \to M$을 갖춘 모노이드 $M$을 생각하자. $M \otimes M$은 다음 관계를 만족하는 기호 $a \otimes b$들로 생성된다.</p>
+<p><strong>Example 2.</strong> Consider $(\mathbf{Ab}, \otimes, \mathbb{Z})$ as a monoidal category, where $\otimes$ is the tensor product. Consider a monoid $M$ in this category equipped with $\mu : M \otimes M \to M$. $M \otimes M$ is generated by symbols $a \otimes b$ subject to the relations:</p>
 
 \[a \otimes (b + b') = a \otimes b + a \otimes b', \quad (a + a') \otimes b = a \otimes b + a' \otimes b.\]
 
-<p>$M$에서의 곱셈을 $a\cdot b := \mu(a \otimes b)$로 정의하자. 그러면</p>
+<p>Define multiplication in $M$ by $a\cdot b := \mu(a \otimes b)$. It follows that</p>
 
 \[\begin{align}
 a \cdot (b + c) &amp;= \mu\bigl(a \otimes (b + c)\bigr)\\ &amp;= \mu(a \otimes b + a \otimes c) \\&amp;= \mu(a \otimes b) + \mu(a \otimes c) \\&amp;= a \cdot b + a \cdot c
 \end{align}\]
 
-<p>이다. 즉, 아벨 군 범주에서의 모노이드는 환이다.</p>
+<p>That is, a monoid in the category of abelian groups is a ring.</p>
 
-<p><strong>예시 3.</strong> 자기함자<sub>endofunctor</sub> 범주 $([\mathcal{C}, \mathcal{C}], \circ, \mathrm{id})$를 생각하자. 이 범주에서의 모노이드 $(T, \mu, \eta)$는 다음으로 이루어진다.</p>
+<p><strong>Example 3.</strong> Consider the category of endofunctors $([\mathcal{C}, \mathcal{C}], \circ, \mathrm{id})$. A monoid $(T, \mu, \eta)$ in this category consists of</p>
 
 <ul>
   <li>$T: \mathcal{C} \to \mathcal{C}$</li>
@@ -464,18 +464,18 @@ a \cdot (b + c) &amp;= \mu\bigl(a \otimes (b + c)\bigr)\\ &amp;= \mu(a \otimes b
   <li>$\eta: \mathrm{id} \Rightarrow T$</li>
 </ul>
 
-<p>이들은 다음을 만족한다.</p>
+<p>satisfying,</p>
 
 \[\mu_A \circ T\mu_A = \mu_A \circ \mu_{TA} \qquad \text{(associativity)} \\\\\mu_A \circ T\eta_A = \mathrm{id}_{TA} = \mu_A \circ \eta_{TA} \qquad \text{(unit laws)}\]
 
-<p>즉, 자기함자 범주에서의 모노이드는 모나드<sub>monad</sub>이다.</p>
+<p>That is, a monoid in the category of endofunctors is a monad.</p>
 
 <hr />
 
 <div class="footnotes" role="doc-endnotes">
   <ol>
     <li id="fn:Greek">
-      <p>그리스 문자는 다음과 같은 이유로 선택되었다. $\alpha$는 결합법칙(“A”ssociativity), $\lambda$는 좌단위법칙(“L”eft unit law), $\rho$는 우단위법칙(“R”ight unit law)에서 따왔다. <a href="#fnref:Greek" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+      <p>The Greek letters are chosen for the following reason: $\alpha$ for “A”ssociativity, $\lambda$ for “L”eft unit law, and $\rho$ for “R”ight unit law. <a href="#fnref:Greek" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
   </ol>
 </div>

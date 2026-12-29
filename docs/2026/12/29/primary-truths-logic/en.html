@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+  <link href="http://gmpg.org/xfn/11" rel="profile" />
+  <script>
+    (function () {
+      var lang = "en";
+      try { lang = localStorage.getItem("lang") || "en"; } catch (e) {}
+      document.documentElement.setAttribute("data-lang", lang === "ko" ? "ko" : "en");
+    })();
+  </script>
+  
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1"
+  />
+
+  
+  
+  <title data-title-ko="Philosophy of Logic in Leibniz, “Primary Truths” · 디멘의 블로그" data-title-en="Philosophy of Logic in Leibniz, “Primary Truths” · Jeongdam&#39;s Blog">Philosophy of Logic in Leibniz, “Primary Truths” · Jeongdam&#39;s Blog</title>
+
+  <style>
+    .answer {
+      display: none;
+      margin-top: 10px;
+      color: var(--text);
+    }
+  </style>
+
+<style>
+  .lang-toggle-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    margin-right: 0.5em;
+  }
+
+  .lang-label {
+    font-size: 0.9em;
+    line-height: 1;
+  }
+
+  .switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+  }
+
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--border-strong);
+    transition: 0.4s;
+    border-radius: 24px;
+  }
+
+  .slider::before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+  }
+
+  .switch input:checked + .slider {
+    background-color: var(--text);
+  }
+
+  .switch input:checked + .slider::before {
+    transform: translateX(20px);
+  }
+
+  .lang-ko, .lang-en {
+  transition: opacity 0.3s ease;
+}
+</style>
+
+  <script>
+    function toggleAnswer(id) {
+      const answer = document.getElementById("answer" + id);
+      if (answer.style.display === "none" || answer.style.display === "") {
+        answer.style.display = "block";
+      } else {
+        answer.style.display = "none";
+      }
+    }
+  </script>
+
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [
+          ["$", "$"],
+          ["\\(", "\\)"],
+        ],
+        macros: {
+          // MathJax 4 draws \models as the tiny U+22A7; render it as the full-size ⊨ like LaTeX does
+          models: "\\vDash",
+        },
+      },
+      output: {
+        font: "mathjax-tex", // classic TeX font from MathJax 3 (the v4 default draws a small \vDash)
+        displayOverflow: "linebreak", // break long display equations to fit the column
+        linebreaks: { inline: true, width: "100%" }, // let inline math wrap with the text
+      },
+      svg: {
+        fontCache: "global",
+        // English (CMU Serif) pages use 1.0; Korean (Eulyoo1945) keeps 0.9
+        scale: document.documentElement.getAttribute("data-lang") === "en" ? 1.0 : 0.9,
+      },
+    };
+  </script>
+  <script
+    type="text/javascript"
+    id="MathJax-script"
+    async
+    src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-svg-nofont.js"
+  ></script>
+
+  
+  <link rel="canonical" href="/2026/12/29/primary-truths-logic/en" />
+  
+
+  <link rel="stylesheet" href="/public/css/poole.css" />
+  <link rel="stylesheet" href="/public/css/syntax.css" />
+  <link rel="stylesheet" href="/public/css/lanyon.css" />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400"
+  />
+
+
+  <link
+    rel="apple-touch-icon-precomposed"
+    sizes="144x144"
+    href="/public/apple-touch-icon.png"
+  />
+  <link rel="shortcut icon" href="/public/favicon.ico" />
+  <link
+    rel="alternate"
+    type="application/rss+xml"
+    title="RSS"
+    href=""
+  />
+
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-PVGYLWF7GR"
+  ></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+
+    gtag("config", "G-PVGYLWF7GR");
+  </script>
+</head>
+
+
+  <style>
+    /* 검색 입력창 */
+    #search-input {
+      padding: 6px 12px;
+      font-family: inherit; /* use the site font (form fields don't inherit it by default) */
+      font-size: 15px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      outline: none;
+      transition: all 0.2s ease-in-out;
+      width: 90%;
+      max-width: 240px;
+      background-color: var(--bg-raised);
+    }
+
+    #search-input::placeholder {
+      color: var(--slate);
+    }
+
+    /* 입력창 포커스 시 */
+    #search-input:focus {
+      border-color: var(--border-strong);
+      background-color: var(--bg-raised);
+    }
+
+    @media (max-width: 600px) {
+      .lang-label {
+        display: none;
+      }
+    }
+  </style>
+
+  <body>
+    <!-- Target for toggling the sidebar `.sidebar-checkbox` is for regular styles, `#sidebar-checkbox` for behavior. -->
+<input type="checkbox" class="sidebar-checkbox" id="sidebar-checkbox" />
+
+<!-- Toggleable sidebar -->
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-item">
+    <p class="lang-ko"></p>
+    <p class="lang-en" style="display: none;"></p>
+  </div>
+
+  <nav class="sidebar-nav">
+    <a
+    class="sidebar-nav-item lang-ko"
+    href="/"
+    >메인</a>
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/"
+    >Main</a
+  >
+       
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/about/"
+      >저에 대하여</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/about/"
+    >About Me</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/archive-date/"
+      >날짜별로 보기</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/archive-date/"
+    >List by dates</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/archive-tag/"
+      >주제별로 보기</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/archive-tag/"
+    >List by topics</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/random/"
+      >랜덤 포스트</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/random/"
+    >Go to a random post</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/on-ai-use/"
+      >AI 사용에 관하여</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/on-ai-use/"
+    >On AI Use</a
+  >
+          
+  </nav>
+
+  <div class="sidebar-item">
+    <p>&copy; 2026. All rights reserved.</p>
+    <p style="color: var(--sidebar-bg)">
+      &copy; 2026. 디멘 reserved by 곰댕.
+    </p>
+  </div>
+</div>
+
+
+    <!-- Wrap is the content to shift when toggling the sidebar. We wrap the
+         content to avoid any CSS collisions with our real content. -->
+    <div class="wrap">
+      <div class="masthead" style="width: 100%">
+        <div
+          class="container"
+          style="
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0px;
+            margin-left: 4em;
+            margin-right: 0;
+            max-width: none;
+            overflow-y: hidden;
+          "
+        >
+          <h3
+            class="masthead-title"
+            style="
+              display: flex;
+              flex-direction: row;
+              gap: 0.3em;
+              align-items: end;
+              line-height: 1;
+            "
+          >
+            <a
+              href="/"
+              style="white-space: nowrap"
+              class="lang-ko"
+              title="Home"
+              >디멘의 블로그</a>
+            <a
+              href="/"
+              style="white-space: nowrap"
+              class="lang-en"
+              title="Home"
+            >Jeongdam's Blog</a>
+            <small><div class="lang-ko"></div>
+              <div class="lang-en"></div></small>
+
+          </h3>
+          <form
+            id="search-form"
+            action="/search.html"
+            method="get"
+            style="display: flex; justify-content: end; padding-right: 1em"
+          >
+            <input
+              type="text"
+              name="q"
+              id="search-input"
+              placeholder="검색"
+            />
+          </form>
+
+          <div class="lang-toggle-wrapper">
+            <span class="lang-label">EN</span>
+            <label class="switch">
+              <input type="checkbox" id="lang-toggle"/>
+              <span class="slider round"></span>
+            </label>
+            <span class="lang-label">한</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container content"><div class="post">
+  <h1 class="post-title">Philosophy of Logic in Leibniz, “Primary Truths”</h1>
+  <span class="post-date">
+    29 Dec 2026
+    <button type="button" class="pdf-export" onclick="exportPDF()" title="Save as PDF">PDF</button>
+  </span>
+  
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/philosophy/'" >Philosophy</div>
+      
+      <div class="tag" onclick="location.href='/tags/logic/'" >Logic</div>
+      
+    </div>
+  
+  <blockquote>
+  <p>Citations are from <em>Leibniz: Philosophical Essays</em> (trans. ed. Ariew &amp; Garber).</p>
+</blockquote>
+
+<p><em>Primary Truths</em> is a work by Leibniz, dated around 1686. Although lesser known than his other works such as <em>Monadology</em> or <em>Discourse on Metaphysics</em>, it presents his philosophy in arguably more systematic form, and contains passages that are, I suggest, remarkable precursors of important ideas in modern logic and physics. This essay discusses the logic part. The physics part will be covered in a subsequent essay.</p>
+
+<h2 id="truth">Truth</h2>
+
+<p>Leibniz opens his essay with a discussion of truth.</p>
+
+<blockquote>
+  <p>[All] truths are reduced to primary truths with the help of definitions, that is, through the resolution of notions.</p>
+</blockquote>
+
+<p>Two clarifications are needed. 1) What is a primary truth? 2) What counts as a definition of a notion?</p>
+
+<p>First, Leibniz writes that primary truths are what can be included under the name “identity.” Among the examples he gives are: “A is A,” “A is not not-A,” “if it is true that A is B, then it is false that A is not B or that A is not-B,” “nothing is greater than itself.” One plausible rendering, using a mix of second-order logic and abuse of notation, is:</p>
+
+<ol>
+  <li>$A = A$</li>
+  <li>$A \neq \lnot A$</li>
+  <li>$(A = B) \to \lnot(A \neq B)$</li>
+  <li>$(A = B) \to \lnot(A = \lnot B)$</li>
+  <li>$\not\exists X (X &gt; X)$</li>
+</ol>
+
+<p>This should strike modern readers as odd, since aside from (1), none of his examples is a proper identity relation. A charitable reading is needed here. Let us thus understand primary truths as <strong>logical truths</strong>, with the possible inclusion of order, modality, tense, etc. as logic.<sup id="fnref:log"><a href="#fn:log" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></p>
+
+<p>Second, what counts as a definition? Leibniz does not give an explicit account, but I think the following interpretation would be most charitable to making sense of Leibniz’s metaphysics.</p>
+
+<p>Recall that a <em>language</em> $\mathcal{L}$ is a set of non-logical symbols, and an $\mathcal{L}$-<em>theory</em> $T$ is a set of sentences that are well-formed in $\mathcal{L}$. Each sentence of $T$ is called an <em>axiom</em>.</p>
+
+<p>Call a formula $\psi(x)$ <strong>intrinsic</strong> if it is a Boolean combination of monadic predicates applied to $x$. An intrinsic formula mentions no individual other than $x$, and contains neither relations, nor quantifiers, nor the identity sign. For each individual constant $c$ of $\mathcal{L}$, let the <strong>definition</strong> of $c$ be the collection of all intrinsic formulas that $T$ proves of $c$:</p>
+
+\[D_c(x) = \{ \psi(x) \text{ intrinsic} : T \vdash \psi(c) \}\]
+
+<p>The restriction to intrinsic formulas is meant to capture the Leibnizian thought that the definition of a thing should state what that thing is <em>in itself</em>. In particular, $u \neq v$ is not part of the definition of $u$, even if it is an axiom of $T$.</p>
+
+<blockquote>
+  <p><strong>Example.</strong> Consider $\mathcal{L} = { P, Q, a, b }$ and a theory $T$ consisting of the following axioms:</p>
+
+  <ol>
+    <li>$P(a)$</li>
+    <li>$Q(a)$</li>
+    <li>$P(b)$</li>
+    <li>$\lnot Q(b)$</li>
+  </ol>
+
+  <p>Then, up to logical equivalence, the definitions of $a$ and $b$ are:</p>
+
+\[\begin{aligned}
+D_a(x) &amp;: P(x) \land Q(x)\\
+D_b(x) &amp;: P(x) \land \lnot Q(x)
+\end{aligned}\]
+</blockquote>
+
+<p>With both clarifications made, we can define Leibnizian truth as follows.</p>
+
+<blockquote>
+  <p><strong>Leibnizian Truth.</strong> Let $\phi$ be a sentence whose individual constants are $a_1, \dots, a_n$. $\phi$ is <em>true</em> if $\phi$ is a consequence of primary truths and $D_{a_1}(a_1), \dots, D_{a_n}(a_n)$.</p>
+</blockquote>
+
+<p>Leibnizian truth is thus more demanding than Tarskian truth. Leibnizian truth about several things must follow from their separate definitions, taken together.</p>
+
+<h2 id="identity-of-indiscernibles">Identity of Indiscernibles</h2>
+
+<p>Say that two individual constants are <strong>strongly indiscernible</strong> if their definitions are equivalent, and <strong>weakly indiscernible</strong> if their definitions are jointly consistent. Note that strong indiscernibility implies weak indiscernibility.</p>
+
+<blockquote>
+  <p><strong>Example.</strong> Given</p>
+
+  <ul>
+    <li>$D_a(x) : P(x) \land Q(x)$</li>
+    <li>$D_b(x) : P(x) \land R(x)$</li>
+    <li>$D_c(x) : P(x) \land Q(x)$</li>
+    <li>$D_d(x) : P(x) \land \lnot Q(x)$</li>
+  </ul>
+
+  <p>then $a, b$ are weakly indiscernible, $a, c$ are strongly indiscernible, and $a, d$ are discernible.</p>
+</blockquote>
+
+<p>If $u, v$ are weakly indiscernible, then their definitions do not decide whether $u = v$. In such a case, there are two ways to remove this indeterminacy.</p>
+
+<p>First, we could add $u = v$ as an axiom. However, in such a case there is <em>no point</em> in having two distinct symbols. We could simply replace all occurrences of $v$ in the theory with $u$, and erase $v$ from the language, to obtain a <em>reduced</em> theory. Hence from here on, we will <em>never</em> assert identity between two distinct individual constants, but instead commit ourselves to the same thing by reducing one of the symbols.<sup id="fnref:witt"><a href="#fn:witt" class="footnote" rel="footnote" role="doc-noteref">2</a></sup></p>
+
+<p>Second, we could add $u \neq v$ as an axiom. Although this approach is logically viable, there is a metaphysical tension. We expect $u$ to be different from $v$ in virtue of their definitions. However, $D_u$ and $D_v$ by themselves do not deduce $u \neq v$, since they are jointly consistent. The upshot is that although a theory with indiscernible symbols could be made complete by adding axioms by fiat, such a theory is not complete in a <em>natural</em> sense. What this means is explained in the next section.</p>
+
+<h2 id="completeness-of-truth">Completeness of Truth</h2>
+
+<p>Leibniz holds that if $\phi$ is true of individuals $a_1, \dots, a_n$, this truth should hold in virtue of the properties intrinsic to $a_1, \dots, a_n$, i.e., their definitions. Furthermore, all well-formed questions about individuals in the universe should possess a truth-value. The two tenets join in what I shall call <strong>Leibnizian Completeness (LC)</strong>:</p>
+
+<blockquote>
+  <p><strong>Leibnizian Completeness.</strong> For every quantifier-free sentence $\phi$ about individuals $a_1, \dots, a_n$, either $\phi$ or $\lnot \phi$ follows from primary truths and $D_{a_1}(a_1), \dots, D_{a_n}(a_n)$.</p>
+</blockquote>
+
+<p>That is, the definitions of individuals jointly should settle every question about them. Several remarks are in order:</p>
+
+<p><strong>LC implies PII.</strong> Let $u$ and $v$ be distinct constants. Since intrinsic formulas do not contain identity, $D_u(u)$ and $D_v(v)$ do not prove $u = v$. By LC, $u \neq v$ must then follow. But this is possible only if $D_u$ and $D_v$ are incompatible. Hence there is a monadic predicate that one satisfies and the other does not. This is a strong form of PII: distinct things differ <em>intrinsically</em>.</p>
+
+<p><strong>LC implies the monadicity of relations.</strong> If $R(u, v)$ is true, it must follow from what $u$ is and what $v$ is, each taken separately. Relational predicates must therefore be definable in monadic terms. Leibniz draws this very consequence in <em>Primary Truths</em>: “there is no purely extrinsic<sup id="fnref:extr"><a href="#fn:extr" class="footnote" rel="footnote" role="doc-noteref">3</a></sup> denomination.”</p>
+
+<p><strong>LC is stronger than PSR.</strong> PSR does not restrict the range of reasons that may be relevant. It would be satisfied, for instance, if $u$ and $v$ differed only in their relations to a third thing. LC restricts relevant reasons to logical demonstrations from intrinsic definitions. It follows that <em>every truth about individuals is analytic</em>. Leibniz realizes this fact and writes,</p>
+
+<blockquote>
+  <p>Therefore, the predicate or consequent is always in the subject or antecedent, and the nature of truth in general or the connection between the terms of a statement, consists in this very thing… [Truth] must be shown through the analysis of notions; a priori demonstration rests on this.<sup id="fnref:pre-Kant"><a href="#fn:pre-Kant" class="footnote" rel="footnote" role="doc-noteref">4</a></sup></p>
+</blockquote>
+
+<p>Indeed, Leibniz employs this observation for a remarkable move. He uses it to <em>derive</em> PSR. In <em>Primary Truths</em>, PSR and PII are not taken as axioms, but as corollaries of a single principle, namely LC.</p>
+
+<blockquote>
+  <p>Many things of great importance follow from these considerations… For the received axiom that <em>nothing is without reason, or there is no effect without a cause,</em> directly follows from these considerations… it also follows that, <em>in nature, there cannot be two individual things that differ in number alone.</em></p>
+</blockquote>
+
+<h2 id="universe-in-each-individual">Universe in each Individual</h2>
+
+<p>After drawing the conclusion that all truths are analytic, and therefore that the “perfect notion [i.e., its definition] of an individual substance contains all of its predicates, past, present, and future,” Leibniz further claims that every individual substance in fact contains in its perfect notion “the entire universe.”</p>
+
+<blockquote>
+  <p>Every individual substance contains in its perfect notion the entire universe and everything that exists in it, past, present, and future. For there is no thing on which one cannot impose some true denomination from another thing, at very least a denomination of comparison and relation…
+Indeed, all individual created substances are different expressions of the same universe and different expressions of the same universal cause, namely God. But the expressions vary in perfection, just as different representations or drawings of the same town from different points of view do.</p>
+</blockquote>
+
+<p>How should we understand this, almost Spinozian comment? Here is my interpretation.</p>
+
+<p>Suppose that the entire universe is constituted of individual substances $a, b, c$. Let $P, Q, R$ be the totality of monadic predicates that appear in the definitions of $a, b, c$. LC requires that each of $D_a, D_b, D_c$ should contain each of $P, Q, R$ or its negation. For if we assume otherwise and say that $R$ is missing from $D_a$, then whether $R(a)$ is true is not decided in the sense required by LC. Thus, the universe is exhaustively given as a truth table like the following.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>P</th>
+      <th>Q</th>
+      <th>R</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>a</strong></td>
+      <td>T</td>
+      <td>T</td>
+      <td>F</td>
+    </tr>
+    <tr>
+      <td><strong>b</strong></td>
+      <td>T</td>
+      <td>F</td>
+      <td>F</td>
+    </tr>
+    <tr>
+      <td><strong>c</strong></td>
+      <td>F</td>
+      <td>T</td>
+      <td>T</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The perfect notion of an individual substance $a$ is thus its row:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>P</th>
+      <th>Q</th>
+      <th>R</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>a</strong></td>
+      <td>T</td>
+      <td>T</td>
+      <td>F</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>However, it is crucial to understand that <strong><em>a row within a table</em> is substantially different from <em>a row taken in isolation.</em></strong> For in the latter case, it is impossible to understand what $P, Q, R$ mean. Indeed, since the names of predicates are arbitrary selections, nothing of substance would be lost if we simply erase them:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>?</th>
+      <th>?</th>
+      <th>?</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>a</strong></td>
+      <td>T</td>
+      <td>T</td>
+      <td>F</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>All that remains is that $a$ has two of the three properties. Yet this is equally true of $c$. Taken in isolation, the row does not tell us <em>which</em> properties $a$ has, and so fails to distinguish $a$ from $c$.</p>
+
+<p>However, once we have the rest of the table, even without the names, we can recover which property each column belongs to:</p>
+
+<ul>
+  <li>$R$ is the property that exactly one individual has.</li>
+  <li>$Q$ is the property that two individuals have, one of which has $R$.</li>
+  <li>$P$ is the property that two individuals have, neither of which has $R$.</li>
+</ul>
+
+<p>What makes $P$ <em>that</em> property, as opposed to some other, is thus its distribution over <em>all</em> individuals. It follows that to grasp the perfect notion of $a$ is to grasp the entire universe. For the notion says that $a$ has $P$ and $Q$ but lacks $R$, yet to spell out what $P$, $Q$, and $R$ are is to describe how they are distributed over all the individuals.</p>
+
+<p>We can now also make sense of Leibniz’s metaphor of the town. The rows are not independent fragments of the universe. Instead, each row presupposes the same table, and presents it from the “view” of one individual, just as different drawings present the same town from different points of view.</p>
+
+<h2 id="the-will-of-god">The Will of God</h2>
+
+<p>The preceding section has shown that what makes an individual <em>that</em> individual is which predicates are true of it and which are not. In terms of the table, it is the individual’s row read <em>within</em> the table. This has interesting metaphysical implications. For instance, part of what makes Peter Peter is that he sins, and part of what makes Judas Judas is that he is damned. Thus Leibniz writes:</p>
+
+<blockquote>
+  <p>Properly speaking, he did not decide that Peter sin or that Judas be damned, but only that Peter who would sin with certainty, though not with necessity, but freely, and Judas who would suffer damnation would attain existence rather than other possible things; that is, he decreed that the possible notion become actual.</p>
+</blockquote>
+
+<p>It is therefore a mistake to say that Peter sins because God decreed that he sin, akin to saying that $\mathbb{N}$ satisfies induction because mathematicians decreed that it do so. What mathematicians can decide is whether to posit such a structure, one of whose defining characteristics is induction. Likewise, what God decrees is that the notion of Peter be made actual.<sup id="fnref:nec"><a href="#fn:nec" class="footnote" rel="footnote" role="doc-noteref">5</a></sup></p>
+
+<p>Moreover, since that notion presupposes the entire table, God cannot actualize Peter in isolation. He chooses among whole tables, that is, among possible worlds. One could say that the will of God is <em>metalogical</em>: it does not settle what is true within a table, but which table is actual.</p>
+
+<hr />
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:log">
+      <p>That is, $\phi$ is a primary truth if $\vDash \phi$, where $\vDash$ may express a logic that deviates from the standard first-order logic. <a href="#fnref:log" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:witt">
+      <p>This is a realization of what Wittgenstein puts forth in Tractatus: “Identity of object I express by identity of sign… difference of objects I express by difference of signs (5.53).” Thus identity relations are not <em>said</em> but <em>shown</em>. <a href="#fnref:witt" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:extr">
+      <p><em>Denomination</em> is a scholastic term for the application of a predicate to a thing. A denomination is <em>extrinsic</em> if the predicate applies in virtue of the thing’s relation to something else (e.g., “is seen”), and <em>intrinsic</em> if it applies in virtue of a quality inherent in the thing (e.g., “is wise”). Leibniz holds that all extrinsic denominations are grounded in intrinsic ones. <a href="#fnref:extr" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:pre-Kant">
+      <p>By “a priori,” Leibniz here means provable through the analysis of notions, which is close to what Kant would call “analytic.” <a href="#fnref:pre-Kant" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:nec">
+      <p>The analogy has a limit. Induction holds of $\mathbb{N}$ necessarily, whereas Leibniz insists that Peter sins with certainty but not with necessity. How a truth can be analytic and yet contingent is a notorious difficulty for Leibniz, which I set aside here. <a href="#fnref:nec" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>
+
+</div>
+
+
+
+<script>
+  // Wait for MathJax to finish typesetting so equations are in the PDF.
+  function exportPDF() {
+    var ready = (window.MathJax && MathJax.startup && MathJax.startup.promise) || Promise.resolve();
+    ready.then(function () { window.print(); });
+  }
+
+  // Opened from the main page's PDF link: export once everything has loaded.
+  if (new URLSearchParams(location.search).has("print")) {
+    window.addEventListener("load", function () {
+      history.replaceState(null, "", location.pathname);
+      exportPDF();
+    });
+  }
+</script>
+</div>
+    </div>
+
+    <label for="sidebar-checkbox" class="sidebar-toggle"></label>
+
+    <script src="/public/js/script.js"></script>
+    <script src="/public/js/lang.js"></script>
+  </body>
+</html>

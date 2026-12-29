@@ -4,7 +4,7 @@
  <title>디멘의 블로그</title>
  <link href="https://dimenerno.github.io/atom.xml" rel="self"/>
  <link href="https://dimenerno.github.io/"/>
- <updated>2026-12-28T00:21:40-08:00</updated>
+ <updated>2026-12-28T23:28:26-08:00</updated>
  <id>https://dimenerno.github.io</id>
  <author>
    <name>Jeongdam Choi</name>
@@ -13,10 +13,264 @@
 
  
  <entry>
+   <title>Philosophy of Logic in Leibniz, “Primary Truths”</title>
+   <link href="https://dimenerno.github.io/2026/12/29/primary-truths-logic/en"/>
+   <updated>2026-12-29T00:00:00-08:00</updated>
+   <id>https://dimenerno.github.io/2026/12/29/primary-truths-logic/primary-truths-logic-en</id>
+   <content type="html">&lt;blockquote&gt;
+  &lt;p&gt;Citations are from &lt;em&gt;Leibniz: Philosophical Essays&lt;/em&gt; (trans. ed. Ariew &amp;amp; Garber).&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;em&gt;Primary Truths&lt;/em&gt; is a work by Leibniz, dated around 1686. Although lesser known than his other works such as &lt;em&gt;Monadology&lt;/em&gt; or &lt;em&gt;Discourse on Metaphysics&lt;/em&gt;, it presents his philosophy in arguably more systematic form, and contains passages that are, I suggest, remarkable precursors of important ideas in modern logic and physics. This essay discusses the logic part. The physics part will be covered in a subsequent essay.&lt;/p&gt;
+
+&lt;h2 id=&quot;truth&quot;&gt;Truth&lt;/h2&gt;
+
+&lt;p&gt;Leibniz opens his essay with a discussion of truth.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;[All] truths are reduced to primary truths with the help of definitions, that is, through the resolution of notions.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;Two clarifications are needed. 1) What is a primary truth? 2) What counts as a definition of a notion?&lt;/p&gt;
+
+&lt;p&gt;First, Leibniz writes that primary truths are what can be included under the name “identity.” Among the examples he gives are: “A is A,” “A is not not-A,” “if it is true that A is B, then it is false that A is not B or that A is not-B,” “nothing is greater than itself.” One plausible rendering, using a mix of second-order logic and abuse of notation, is:&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;$A = A$&lt;/li&gt;
+  &lt;li&gt;$A \neq \lnot A$&lt;/li&gt;
+  &lt;li&gt;$(A = B) \to \lnot(A \neq B)$&lt;/li&gt;
+  &lt;li&gt;$(A = B) \to \lnot(A = \lnot B)$&lt;/li&gt;
+  &lt;li&gt;$\not\exists X (X &amp;gt; X)$&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;This should strike modern readers as odd, since aside from (1), none of his examples is a proper identity relation. A charitable reading is needed here. Let us thus understand primary truths as &lt;strong&gt;logical truths&lt;/strong&gt;, with the possible inclusion of order, modality, tense, etc. as logic.&lt;sup id=&quot;fnref:log&quot;&gt;&lt;a href=&quot;#fn:log&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p&gt;Second, what counts as a definition? Leibniz does not give an explicit account, but I think the following interpretation would be most charitable to making sense of Leibniz’s metaphysics.&lt;/p&gt;
+
+&lt;p&gt;Recall that a &lt;em&gt;language&lt;/em&gt; $\mathcal{L}$ is a set of non-logical symbols, and an $\mathcal{L}$-&lt;em&gt;theory&lt;/em&gt; $T$ is a set of sentences that are well-formed in $\mathcal{L}$. Each sentence of $T$ is called an &lt;em&gt;axiom&lt;/em&gt;.&lt;/p&gt;
+
+&lt;p&gt;Call a formula $\psi(x)$ &lt;strong&gt;intrinsic&lt;/strong&gt; if it is a Boolean combination of monadic predicates applied to $x$. An intrinsic formula mentions no individual other than $x$, and contains neither relations, nor quantifiers, nor the identity sign. For each individual constant $c$ of $\mathcal{L}$, let the &lt;strong&gt;definition&lt;/strong&gt; of $c$ be the collection of all intrinsic formulas that $T$ proves of $c$:&lt;/p&gt;
+
+\[D_c(x) = \{ \psi(x) \text{ intrinsic} : T \vdash \psi(c) \}\]
+
+&lt;p&gt;The restriction to intrinsic formulas is meant to capture the Leibnizian thought that the definition of a thing should state what that thing is &lt;em&gt;in itself&lt;/em&gt;. In particular, $u \neq v$ is not part of the definition of $u$, even if it is an axiom of $T$.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;Example.&lt;/strong&gt; Consider $\mathcal{L} = { P, Q, a, b }$ and a theory $T$ consisting of the following axioms:&lt;/p&gt;
+
+  &lt;ol&gt;
+    &lt;li&gt;$P(a)$&lt;/li&gt;
+    &lt;li&gt;$Q(a)$&lt;/li&gt;
+    &lt;li&gt;$P(b)$&lt;/li&gt;
+    &lt;li&gt;$\lnot Q(b)$&lt;/li&gt;
+  &lt;/ol&gt;
+
+  &lt;p&gt;Then, up to logical equivalence, the definitions of $a$ and $b$ are:&lt;/p&gt;
+
+\[\begin{aligned}
+D_a(x) &amp;amp;: P(x) \land Q(x)\\
+D_b(x) &amp;amp;: P(x) \land \lnot Q(x)
+\end{aligned}\]
+&lt;/blockquote&gt;
+
+&lt;p&gt;With both clarifications made, we can define Leibnizian truth as follows.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;Leibnizian Truth.&lt;/strong&gt; Let $\phi$ be a sentence whose individual constants are $a_1, \dots, a_n$. $\phi$ is &lt;em&gt;true&lt;/em&gt; if $\phi$ is a consequence of primary truths and $D_{a_1}(a_1), \dots, D_{a_n}(a_n)$.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;Leibnizian truth is thus more demanding than Tarskian truth. Leibnizian truth about several things must follow from their separate definitions, taken together.&lt;/p&gt;
+
+&lt;h2 id=&quot;identity-of-indiscernibles&quot;&gt;Identity of Indiscernibles&lt;/h2&gt;
+
+&lt;p&gt;Say that two individual constants are &lt;strong&gt;strongly indiscernible&lt;/strong&gt; if their definitions are equivalent, and &lt;strong&gt;weakly indiscernible&lt;/strong&gt; if their definitions are jointly consistent. Note that strong indiscernibility implies weak indiscernibility.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;Example.&lt;/strong&gt; Given&lt;/p&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;$D_a(x) : P(x) \land Q(x)$&lt;/li&gt;
+    &lt;li&gt;$D_b(x) : P(x) \land R(x)$&lt;/li&gt;
+    &lt;li&gt;$D_c(x) : P(x) \land Q(x)$&lt;/li&gt;
+    &lt;li&gt;$D_d(x) : P(x) \land \lnot Q(x)$&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;p&gt;then $a, b$ are weakly indiscernible, $a, c$ are strongly indiscernible, and $a, d$ are discernible.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;If $u, v$ are weakly indiscernible, then their definitions do not decide whether $u = v$. In such a case, there are two ways to remove this indeterminacy.&lt;/p&gt;
+
+&lt;p&gt;First, we could add $u = v$ as an axiom. However, in such a case there is &lt;em&gt;no point&lt;/em&gt; in having two distinct symbols. We could simply replace all occurrences of $v$ in the theory with $u$, and erase $v$ from the language, to obtain a &lt;em&gt;reduced&lt;/em&gt; theory. Hence from here on, we will &lt;em&gt;never&lt;/em&gt; assert identity between two distinct individual constants, but instead commit ourselves to the same thing by reducing one of the symbols.&lt;sup id=&quot;fnref:witt&quot;&gt;&lt;a href=&quot;#fn:witt&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;2&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p&gt;Second, we could add $u \neq v$ as an axiom. Although this approach is logically viable, there is a metaphysical tension. We expect $u$ to be different from $v$ in virtue of their definitions. However, $D_u$ and $D_v$ by themselves do not deduce $u \neq v$, since they are jointly consistent. The upshot is that although a theory with indiscernible symbols could be made complete by adding axioms by fiat, such a theory is not complete in a &lt;em&gt;natural&lt;/em&gt; sense. What this means is explained in the next section.&lt;/p&gt;
+
+&lt;h2 id=&quot;completeness-of-truth&quot;&gt;Completeness of Truth&lt;/h2&gt;
+
+&lt;p&gt;Leibniz holds that if $\phi$ is true of individuals $a_1, \dots, a_n$, this truth should hold in virtue of the properties intrinsic to $a_1, \dots, a_n$, i.e., their definitions. Furthermore, all well-formed questions about individuals in the universe should possess a truth-value. The two tenets join in what I shall call &lt;strong&gt;Leibnizian Completeness (LC)&lt;/strong&gt;:&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;Leibnizian Completeness.&lt;/strong&gt; For every quantifier-free sentence $\phi$ about individuals $a_1, \dots, a_n$, either $\phi$ or $\lnot \phi$ follows from primary truths and $D_{a_1}(a_1), \dots, D_{a_n}(a_n)$.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;That is, the definitions of individuals jointly should settle every question about them. Several remarks are in order:&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;LC implies PII.&lt;/strong&gt; Let $u$ and $v$ be distinct constants. Since intrinsic formulas do not contain identity, $D_u(u)$ and $D_v(v)$ do not prove $u = v$. By LC, $u \neq v$ must then follow. But this is possible only if $D_u$ and $D_v$ are incompatible. Hence there is a monadic predicate that one satisfies and the other does not. This is a strong form of PII: distinct things differ &lt;em&gt;intrinsically&lt;/em&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;LC implies the monadicity of relations.&lt;/strong&gt; If $R(u, v)$ is true, it must follow from what $u$ is and what $v$ is, each taken separately. Relational predicates must therefore be definable in monadic terms. Leibniz draws this very consequence in &lt;em&gt;Primary Truths&lt;/em&gt;: “there is no purely extrinsic&lt;sup id=&quot;fnref:extr&quot;&gt;&lt;a href=&quot;#fn:extr&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;3&lt;/a&gt;&lt;/sup&gt; denomination.”&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;LC is stronger than PSR.&lt;/strong&gt; PSR does not restrict the range of reasons that may be relevant. It would be satisfied, for instance, if $u$ and $v$ differed only in their relations to a third thing. LC restricts relevant reasons to logical demonstrations from intrinsic definitions. It follows that &lt;em&gt;every truth about individuals is analytic&lt;/em&gt;. Leibniz realizes this fact and writes,&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;Therefore, the predicate or consequent is always in the subject or antecedent, and the nature of truth in general or the connection between the terms of a statement, consists in this very thing… [Truth] must be shown through the analysis of notions; a priori demonstration rests on this.&lt;sup id=&quot;fnref:pre-Kant&quot;&gt;&lt;a href=&quot;#fn:pre-Kant&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;4&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;Indeed, Leibniz employs this observation for a remarkable move. He uses it to &lt;em&gt;derive&lt;/em&gt; PSR. In &lt;em&gt;Primary Truths&lt;/em&gt;, PSR and PII are not taken as axioms, but as corollaries of a single principle, namely LC.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;Many things of great importance follow from these considerations… For the received axiom that &lt;em&gt;nothing is without reason, or there is no effect without a cause,&lt;/em&gt; directly follows from these considerations… it also follows that, &lt;em&gt;in nature, there cannot be two individual things that differ in number alone.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;h2 id=&quot;universe-in-each-individual&quot;&gt;Universe in each Individual&lt;/h2&gt;
+
+&lt;p&gt;After drawing the conclusion that all truths are analytic, and therefore that the “perfect notion [i.e., its definition] of an individual substance contains all of its predicates, past, present, and future,” Leibniz further claims that every individual substance in fact contains in its perfect notion “the entire universe.”&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;Every individual substance contains in its perfect notion the entire universe and everything that exists in it, past, present, and future. For there is no thing on which one cannot impose some true denomination from another thing, at very least a denomination of comparison and relation…
+Indeed, all individual created substances are different expressions of the same universe and different expressions of the same universal cause, namely God. But the expressions vary in perfection, just as different representations or drawings of the same town from different points of view do.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;How should we understand this, almost Spinozian comment? Here is my interpretation.&lt;/p&gt;
+
+&lt;p&gt;Suppose that the entire universe is constituted of individual substances $a, b, c$. Let $P, Q, R$ be the totality of monadic predicates that appear in the definitions of $a, b, c$. LC requires that each of $D_a, D_b, D_c$ should contain each of $P, Q, R$ or its negation. For if we assume otherwise and say that $R$ is missing from $D_a$, then whether $R(a)$ is true is not decided in the sense required by LC. Thus, the universe is exhaustively given as a truth table like the following.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt; &lt;/th&gt;
+      &lt;th&gt;P&lt;/th&gt;
+      &lt;th&gt;Q&lt;/th&gt;
+      &lt;th&gt;R&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;a&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;T&lt;/td&gt;
+      &lt;td&gt;T&lt;/td&gt;
+      &lt;td&gt;F&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;b&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;T&lt;/td&gt;
+      &lt;td&gt;F&lt;/td&gt;
+      &lt;td&gt;F&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;c&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;F&lt;/td&gt;
+      &lt;td&gt;T&lt;/td&gt;
+      &lt;td&gt;T&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;The perfect notion of an individual substance $a$ is thus its row:&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt; &lt;/th&gt;
+      &lt;th&gt;P&lt;/th&gt;
+      &lt;th&gt;Q&lt;/th&gt;
+      &lt;th&gt;R&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;a&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;T&lt;/td&gt;
+      &lt;td&gt;T&lt;/td&gt;
+      &lt;td&gt;F&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;However, it is crucial to understand that &lt;strong&gt;&lt;em&gt;a row within a table&lt;/em&gt; is substantially different from &lt;em&gt;a row taken in isolation.&lt;/em&gt;&lt;/strong&gt; For in the latter case, it is impossible to understand what $P, Q, R$ mean. Indeed, since the names of predicates are arbitrary selections, nothing of substance would be lost if we simply erase them:&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt; &lt;/th&gt;
+      &lt;th&gt;?&lt;/th&gt;
+      &lt;th&gt;?&lt;/th&gt;
+      &lt;th&gt;?&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;a&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;T&lt;/td&gt;
+      &lt;td&gt;T&lt;/td&gt;
+      &lt;td&gt;F&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;All that remains is that $a$ has two of the three properties. Yet this is equally true of $c$. Taken in isolation, the row does not tell us &lt;em&gt;which&lt;/em&gt; properties $a$ has, and so fails to distinguish $a$ from $c$.&lt;/p&gt;
+
+&lt;p&gt;However, once we have the rest of the table, even without the names, we can recover which property each column belongs to:&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;$R$ is the property that exactly one individual has.&lt;/li&gt;
+  &lt;li&gt;$Q$ is the property that two individuals have, one of which has $R$.&lt;/li&gt;
+  &lt;li&gt;$P$ is the property that two individuals have, neither of which has $R$.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;What makes $P$ &lt;em&gt;that&lt;/em&gt; property, as opposed to some other, is thus its distribution over &lt;em&gt;all&lt;/em&gt; individuals. It follows that to grasp the perfect notion of $a$ is to grasp the entire universe. For the notion says that $a$ has $P$ and $Q$ but lacks $R$, yet to spell out what $P$, $Q$, and $R$ are is to describe how they are distributed over all the individuals.&lt;/p&gt;
+
+&lt;p&gt;We can now also make sense of Leibniz’s metaphor of the town. The rows are not independent fragments of the universe. Instead, each row presupposes the same table, and presents it from the “view” of one individual, just as different drawings present the same town from different points of view.&lt;/p&gt;
+
+&lt;h2 id=&quot;the-will-of-god&quot;&gt;The Will of God&lt;/h2&gt;
+
+&lt;p&gt;The preceding section has shown that what makes an individual &lt;em&gt;that&lt;/em&gt; individual is which predicates are true of it and which are not. In terms of the table, it is the individual’s row read &lt;em&gt;within&lt;/em&gt; the table. This has interesting metaphysical implications. For instance, part of what makes Peter Peter is that he sins, and part of what makes Judas Judas is that he is damned. Thus Leibniz writes:&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;Properly speaking, he did not decide that Peter sin or that Judas be damned, but only that Peter who would sin with certainty, though not with necessity, but freely, and Judas who would suffer damnation would attain existence rather than other possible things; that is, he decreed that the possible notion become actual.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;It is therefore a mistake to say that Peter sins because God decreed that he sin, akin to saying that $\mathbb{N}$ satisfies induction because mathematicians decreed that it do so. What mathematicians can decide is whether to posit such a structure, one of whose defining characteristics is induction. Likewise, what God decrees is that the notion of Peter be made actual.&lt;sup id=&quot;fnref:nec&quot;&gt;&lt;a href=&quot;#fn:nec&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;5&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p&gt;Moreover, since that notion presupposes the entire table, God cannot actualize Peter in isolation. He chooses among whole tables, that is, among possible worlds. One could say that the will of God is &lt;em&gt;metalogical&lt;/em&gt;: it does not settle what is true within a table, but which table is actual.&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;div class=&quot;footnotes&quot; role=&quot;doc-endnotes&quot;&gt;
+  &lt;ol&gt;
+    &lt;li id=&quot;fn:log&quot;&gt;
+      &lt;p&gt;That is, $\phi$ is a primary truth if $\vDash \phi$, where $\vDash$ may express a logic that deviates from the standard first-order logic. &lt;a href=&quot;#fnref:log&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:witt&quot;&gt;
+      &lt;p&gt;This is a realization of what Wittgenstein puts forth in Tractatus: “Identity of object I express by identity of sign… difference of objects I express by difference of signs (5.53).” Thus identity relations are not &lt;em&gt;said&lt;/em&gt; but &lt;em&gt;shown&lt;/em&gt;. &lt;a href=&quot;#fnref:witt&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:extr&quot;&gt;
+      &lt;p&gt;&lt;em&gt;Denomination&lt;/em&gt; is a scholastic term for the application of a predicate to a thing. A denomination is &lt;em&gt;extrinsic&lt;/em&gt; if the predicate applies in virtue of the thing’s relation to something else (e.g., “is seen”), and &lt;em&gt;intrinsic&lt;/em&gt; if it applies in virtue of a quality inherent in the thing (e.g., “is wise”). Leibniz holds that all extrinsic denominations are grounded in intrinsic ones. &lt;a href=&quot;#fnref:extr&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:pre-Kant&quot;&gt;
+      &lt;p&gt;By “a priori,” Leibniz here means provable through the analysis of notions, which is close to what Kant would call “analytic.” &lt;a href=&quot;#fnref:pre-Kant&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:nec&quot;&gt;
+      &lt;p&gt;The analogy has a limit. Induction holds of $\mathbb{N}$ necessarily, whereas Leibniz insists that Peter sins with certainty but not with necessity. How a truth can be analytic and yet contingent is a notorious difficulty for Leibniz, which I set aside here. &lt;a href=&quot;#fnref:nec&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/div&gt;
+</content>
+ </entry>
+ 
+ <entry>
    <title>모노이드와 모나드</title>
-   <link href="https://dimenerno.github.io/2026/12/27/monoids-and-monads"/>
-   <updated>2026-12-27T00:00:00-08:00</updated>
-   <id>https://dimenerno.github.io/2026/12/27/monoids-and-monads</id>
+   <link href="https://dimenerno.github.io/2026/12/28/monoids-and-monads"/>
+   <updated>2026-12-28T00:00:00-08:00</updated>
+   <id>https://dimenerno.github.io/2026/12/28/monoids-and-monads</id>
    <content type="html">&lt;p&gt;모노이드&lt;sub&gt;monoid&lt;/sub&gt;란 결합법칙을 만족하는 이항연산과 항등원을 갖춘 집합이다. 쉽게 말해, 역원의 존재를 요구하지 않는 군이다.&lt;/p&gt;
 
 &lt;p&gt;범주론은 집합의 일종의 일반화를 제공한다. 그 바탕에는 다음 관찰이 있다.&lt;/p&gt;
@@ -122,9 +376,9 @@ a \cdot (b + c) &amp;amp;= \mu\bigl(a \otimes (b + c)\bigr)\\ &amp;amp;= \mu(a \
  
  <entry>
    <title>Monoids and Monads</title>
-   <link href="https://dimenerno.github.io/2026/12/27/monoids-and-monads/en"/>
-   <updated>2026-12-27T00:00:00-08:00</updated>
-   <id>https://dimenerno.github.io/2026/12/27/monoids-and-monads/monoids-and-monads-en</id>
+   <link href="https://dimenerno.github.io/2026/12/28/monoids-and-monads/en"/>
+   <updated>2026-12-28T00:00:00-08:00</updated>
+   <id>https://dimenerno.github.io/2026/12/28/monoids-and-monads/monoids-and-monads-en</id>
    <content type="html">&lt;p&gt;Recall that a monoid is a set with an associative binary operation and a unit element. Basically, it is a group that does not require inverses.&lt;/p&gt;
 
 &lt;p&gt;Category theory provides a sort of generalization of sets. It employs the following observation:&lt;/p&gt;
