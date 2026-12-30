@@ -10,15 +10,15 @@ lang: en
 ## States of Affairs and Facts
 
 - State of affairs = a combination of objects
-- Obtaining of a state of affairs = (atomic) fact   —collection of several states of affairs—>   (complex) fact
+- Obtaining of a state of affairs = (atomic) fact
+- Collection of several states of affairs = (complex) fact
 
-> **Example**
->
+> [!TIP]  Example
 > If p is a state of affairs, then p either obtains (T) or does not obtain (F). These two cases are the two **truth-possibilities** of p (4.3), and only in the case p = T is there an (atomic) **fact**, namely the obtaining of p.
 > 
 > If p and q are two distinct states of affairs, then (p, q) has four truth-possibilities: (T, T), (T, F), (F, T), (F, F). Since states of affairs are independent of one another (2.061), all four cases are realizable. For instance, if (T, T) is realized, there is a (complex) fact consisting of the obtaining of p and q; if (F, F) is realized, there is no fact concerning p or q.
 
-Q) Why is "a single state of affairs" = "a combination of *multiple* objects"?   
+Q) Why is a single state of affairs = a combination of *multiple* objects?   
 A) Because a meaningful statement states a relation between object*s*.
 
 For example, consider the following sentences.
@@ -69,20 +69,15 @@ But the names a, b, c in the table above are merely arbitrary signs. That is, wh
 
 Therefore, what makes an object *that* object is not some self-standing property of it but its *relational properties*—in short, its possibilities of combining with *other* objects (2.0122). We cannot think of any object apart from the possibility of its combining with other objects (2.0121). Hence there is no state of affairs consisting of a single object (cf. 3.221). Every state of affairs is essentially a combination of *multiple* objects.
 
-> **Note: The Yoneda Lemma**
->
+> [!NOTE] The Yoneda Lemma
 > Let $\mathcal{C}$ be a locally small category. For any $A \in \mathcal{C}$ and $F: \mathcal{C}^\mathrm{op} \to \mathbf{Set}$, the following holds naturally:
->
 > $$
 > [\mathcal{C}^\mathrm{op}, \mathbf{Set}](\hom(-, A), F) \cong F(A)
 > $$
->
 > In particular:
->
 > $$
 > A \cong B \iff \hom(-, A) \cong \hom(-, B)
 > $$
->
 > The meaning of the above is this: an object is characterized by its possibilities of combining with other objects.
 
 ### External and Internal Properties
@@ -113,7 +108,7 @@ External properties are contingent, but internal properties are essential to the
 - Hume's question: How can we know that every object obeys causality?
 - Kant's answer: Because we do not cognize anything that fails to obey causality *as* an object. In other words, obeying causality is a *constitutive* condition of objects. That is, causality is **transcendental**.
 
-> **Kantian Terminology**
+> [!NOTE] Kantian Terminology
 > 
 > - a priori: known independently of experience
 > - transcendent: beyond experience
@@ -121,8 +116,7 @@ External properties are contingent, but internal properties are essential to the
 > 
 > In 6.13 and 6.421, Wittgenstein calls logic and ethics (= aesthetics?), respectively, transcendental. He seems to have had the Kantian usage in mind, though his usage does not coincide with it completely.
 
-> **Transcendental Idealism**
->
+> [!IMPORTANT] Transcendental Idealism
 > Do the transcendental conditions of objects belong to "the world in itself" (realism) or to the subject (idealism)? Kant's answer is the latter. Space and time are forms of sensibility, and the categories are forms of the understanding (transcendental idealism). But precisely for that reason, objects determined in space and time according to the categories are empirically real (empirical realism, A369).
 
 Kant distinguishes the faculties of the mind into sensibility and understanding, and calls the study of the transcendental conditions of the former the transcendental aesthetic and that of the latter the transcendental logic.
@@ -148,8 +142,7 @@ Let us call the "possibility of combination" of an object its transcendental con
 
 Another point at which Wittgenstein departs from Kant is that he does not distinguish the aesthetic from the logic. We might put it this way: for Wittgenstein, the transcendental aesthetic belongs to the transcendental logic. If I can think of objects only in space and time, this is because of the logical structure of the world, not because of the subject's sensibility.
 
-> **Transcendental Logic v. General Logic**
->
+> [!NOTE] Transcendental Logic v. General Logic
 > Kant distinguishes transcendental logic from general logic. General logic is the form[^1] of thought abstracted from *all content* of thought. Transcendental logic, by contrast, abstracts from *empirical content* but retains the a priori relation to objects. For example, "p → q" is a product of general logic, whereas "p is the cause of q" is a product of transcendental logic. I interpret Wittgenstein as not distinguishing transcendental logic from general logic.
 
 [^1]: In the Kantian context, "form" does not mean syntax in the sense of modern logic but the minimal criteria that thought must satisfy in order to be thought at all (e.g., the law of excluded middle, the law of non-contradiction). In the Wittgensteinian context, "form" seems to carry both meanings at once: syntactic rules, and the minimal criteria that thought must satisfy. For the limits of thought are the limits of language, and the limits of language are drawn through syntax.
