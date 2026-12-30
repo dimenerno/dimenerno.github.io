@@ -141,6 +141,7 @@
   <link rel="stylesheet" href="/public/css/poole.css" />
   <link rel="stylesheet" href="/public/css/syntax.css" />
   <link rel="stylesheet" href="/public/css/lanyon.css" />
+  <link rel="stylesheet" href="/public/css/callout.css" />
   <link
     rel="stylesheet"
     href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400"
@@ -383,18 +384,16 @@
 
 <ul>
   <li>사태 = 대상들의 결합</li>
-  <li>사태의 존립 = (원자적) 사실   —여러 사태의 모임—&gt;   (복합적) 사실</li>
+  <li>사태의 존립 = (원자적) 사실</li>
+  <li>여러 사태의 모임 = (복합적) 사실</li>
 </ul>
 
-<blockquote>
-  <p><strong>예시</strong></p>
-
-  <p>p가 사태일 때, p는 존립하거나(T) 존립하지 않는다(F). 이 두 경우는 p의 두 <strong>진리가능성</strong>이며(4.3), 그중 p = T인 경우에만 p의 존립이라는 (원자적) <strong>사실</strong>이 있다.</p>
+<div class="callout callout-tip" data-callout="tip"><div class="callout-title"><span class="callout-icon" aria-hidden="true"></span><span class="callout-title-text">예시</span></div><div class="callout-content"><p>p가 사태일 때, p는 존립하거나(T) 존립하지 않는다(F). 이 두 경우는 p의 두 <strong>진리가능성</strong>이며(4.3), 그중 p = T인 경우에만 p의 존립이라는 (원자적) <strong>사실</strong>이 있다.</p>
 
   <p>p, q가 서로 다른 두 사태일 때, (p, q)의 진리가능성은 (T, T), (T, F), (F, T), (F, F)의 네 가지이다. 사태들은 서로 독립적이므로(2.061) 네 경우는 모두 실현 가능하다. 예컨대 (T, T)가 실현되면 p와 q의 존립으로 이루어진 (복합적) 사실이 있고, (F, F)가 실현되면 p, q에 관한 사실은 없다.</p>
-</blockquote>
+</div></div>
 
-<p>Q) 어째서 “하나의 사태” = “복수의 대상들의 결합” 일까? <br />
+<p>Q) 어째서 하나의 사태 = 복수의 대상들의 결합 일까? <br />
 A) 유의미한 진술은 대상<em>들</em> 사이의 관계를 진술하기 때문.</p>
 
 <p>예를 들어 다음 문장을 보자.</p>
@@ -526,19 +525,12 @@ A) 유의미한 진술은 대상<em>들</em> 사이의 관계를 진술하기 �
 
 <p>따라서 어떤 대상을 <em>그</em> 대상이도록 하는 것은, 그 대상의 자립적 속성이 아니라 <em>연관적 속성</em>, 요컨대 그 대상이 <em>다른</em> 대상들과 결합할 수 있는 가능성들이다(2.0122). 우리는 어떠한 대상도 그것과 다른 대상들과의 결합 가능성을 떠나서는 생각할 수 없다(2.0121). 따라서 하나의 대상만으로 이루어진 사태는 존재하지 않는다(3.221 참고). 모든 사태는 본질적으로 <em>복수</em>의 대상들의 결합이다.</p>
 
-<blockquote>
-  <p><strong>참고: 요네다 보조정리Yoneda lemma</strong></p>
-
-  <p>$\mathcal{C}$ 가 국소적으로 작은 범주라고 하자. 임의의 $A \in \mathcal{C}$ 와 $F: \mathcal{C}^\mathrm{op} \to \mathbf{Set}$ 에 대해 다음이 자연스럽게 성립한다:</p>
-
-\[[\mathcal{C}^\mathrm{op}, \mathbf{Set}](\hom(-, A), F) \cong F(A)\]
-
-  <p>특히, 다음이 성립한다:</p>
-
-\[A \cong B \iff \hom(-, A) \cong \hom(-, B)\]
-
-  <p>위 식의 의미는 다음과 같다: 대상은, 그것이 다른 대상과 결합할 수 있는 가능성으로 특정지어진다.</p>
-</blockquote>
+<div class="callout callout-note" data-callout="note"><div class="callout-title"><span class="callout-icon" aria-hidden="true"></span><span class="callout-title-text">요네다 보조정리Yoneda lemma</span></div><div class="callout-content"><p>$\mathcal{C}$ 가 국소적으로 작은 범주라고 하자. 임의의 $A \in \mathcal{C}$ 와 $F: \mathcal{C}^\mathrm{op} \to \mathbf{Set}$ 에 대해 다음이 자연스럽게 성립한다:
+\([\mathcal{C}^\mathrm{op}, \mathbf{Set}](\hom(-, A), F) \cong F(A)\)
+특히, 다음이 성립한다:
+\(A \cong B \iff \hom(-, A) \cong \hom(-, B)\)
+위 식의 의미는 다음과 같다: 대상은, 그것이 다른 대상과 결합할 수 있는 가능성으로 특정지어진다.</p>
+</div></div>
 
 <h3 id="외적-속성과-내적-속성">외적 속성과 내적 속성</h3>
 
@@ -597,8 +589,7 @@ A) 유의미한 진술은 대상<em>들</em> 사이의 관계를 진술하기 �
   <li>칸트의 대답: 인과를 따르지 않는 대상을 우리는 대상으로서 인식하지 않기 때문이다. 다시 말해, 인과를 따르는 것은 대상의 <em>구성적</em>constitutive 조건이다. 즉, 인과는 <strong>초월적</strong>이다.</li>
 </ul>
 
-<blockquote>
-  <p><strong>칸트 용어 정리</strong></p>
+<div class="callout callout-note" data-callout="note"><div class="callout-title"><span class="callout-icon" aria-hidden="true"></span><span class="callout-title-text">칸트 용어 정리</span></div><div class="callout-content">
 
   <ul>
     <li>a priori: 경험과 독립적으로 알려지는 것</li>
@@ -609,12 +600,10 @@ A) 유의미한 진술은 대상<em>들</em> 사이의 관계를 진술하기 �
   <p>백종현은 세 표현을 각각 선험적/초험적/초월적 으로 번역하고, 한국칸트학회는 아프리오리/초험적/선험적 으로 번역한다. 이 노트에서는 백종현 역을 사용한다.</p>
 
   <p>비트겐슈타인은 6.13과 6.421에서 각각 논리와 윤리(=미학?)을 초월적인 것으로 규정하는데, 칸트적 용법을 의식했으나 완전히 일치하지는 않는 것으로 보인다.</p>
-</blockquote>
+</div></div>
 
-<blockquote>
-  <p><strong>초월적 관념론transcendental idealism</strong>
-대상의 초월적 조건은 “세계 그 자체”에 속하는가(실재론) 주체에 속하는가(관념론)? 칸트의 답은 후자이다. 시간과 공간은 감성의 형식이고 범주는 지성의 형식이다(초월적 관념론). 그러나 바로 그렇기 때문에, 시공간 속에서 범주에 따라 규정된 대상은 경험적으로 실재한다(경험적 실재론, A369).</p>
-</blockquote>
+<div class="callout callout-important" data-callout="important"><div class="callout-title"><span class="callout-icon" aria-hidden="true"></span><span class="callout-title-text">초월적 관념론transcendental idealism</span></div><div class="callout-content"><p>대상의 초월적 조건은 “세계 그 자체”에 속하는가(실재론) 주체에 속하는가(관념론)? 칸트의 답은 후자이다. 시간과 공간은 감성의 형식이고 범주는 지성의 형식이다(초월적 관념론). 그러나 바로 그렇기 때문에, 시공간 속에서 범주에 따라 규정된 대상은 경험적으로 실재한다(경험적 실재론, A369).</p>
+</div></div>
 
 <p>칸트는 정신의 기능을 감성과 지성으로 구별하고, 전자의 초월적 조건을 초월적 감성학, 후자의 초월적 조건을 초월적 논리학이라고 부른다.</p>
 
@@ -643,10 +632,8 @@ A) 유의미한 진술은 대상<em>들</em> 사이의 관계를 진술하기 �
 
 <p>비트겐슈타인이 칸트로부터 떨어지는 다른 지점은 감성학과 논리학을 구별하지 않는다는 것이다. 이렇게 말해 볼 수 있다: 비트겐슈타인에게 초월적 감성학은 초월적 논리학에 속한다. 내가 대상을 시공간 속에서밖에 사고할 수 없다면, 그것은 세계의 논리적 구조 때문이지, 주체의 감성 때문이 아니다.</p>
 
-<blockquote>
-  <p><strong>초월적 논리학 v. 일반논리학</strong>
-칸트는 초월적 논리학과 일반논리학general logic을 구별한다. 일반논리학은 사고의 <em>모든 내용</em>을 추상한 사고의 형식<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>이다. 한편 초월적 논리학은 <em>경험적 내용</em>은 추상하지만 대상과의 선험적 관계는 유지한다. 가령 “p → q”는 일반논리학의 산물이지만 “p는 q의 원인이다”는 초월적 논리학의 산물이다. 나는 비트겐슈타인에게는 초월적 논리학과 일반논리학이 구별되지 않는다고 해석한다.</p>
-</blockquote>
+<div class="callout callout-note" data-callout="note"><div class="callout-title"><span class="callout-icon" aria-hidden="true"></span><span class="callout-title-text">초월적 논리학 v. 일반논리학</span></div><div class="callout-content"><p>칸트는 초월적 논리학과 일반논리학general logic을 구별한다. 일반논리학은 사고의 <em>모든 내용</em>을 추상한 사고의 형식<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>이다. 한편 초월적 논리학은 <em>경험적 내용</em>은 추상하지만 대상과의 선험적 관계는 유지한다. 가령 “p -&gt; q”는 일반논리학의 산물이지만 “p는 q의 원인이다”는 초월적 논리학의 산물이다. 나는 비트겐슈타인에게는 초월적 논리학과 일반논리학이 구별되지 않는다고 해석한다.</p>
+</div></div>
 
 <div class="footnotes" role="doc-endnotes">
   <ol>

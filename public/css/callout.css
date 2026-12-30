@@ -1,0 +1,109 @@
+/* Callouts
+ *
+ * `> [!note] 제목` 형태의 blockquote를 _plugins/callout.rb가 변환한 결과의 스타일.
+ * 종류별 색은 --callout-color 하나로 정해지고, 배경은 그 색을 옅게 섞어 만듦.
+ * 블로그의 따뜻한 톤에 맞춰 채도를 낮춘 색을 씀.
+ */
+
+.callout {
+  --callout-color: #6f8fa8;
+  margin: 1.5rem 0;
+  padding: 0.9rem 1.25rem;
+  color: var(--text);
+  border-left: 0.25rem solid var(--callout-color);
+  background-color: color-mix(in srgb, var(--callout-color) 7%, var(--bg));
+}
+
+.callout-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  font-weight: 700;
+  color: var(--callout-color);
+}
+
+.callout-icon::before {
+  content: var(--callout-icon, "\2139");
+  display: inline-block;
+  min-width: 1em;
+  text-align: center;
+}
+
+.callout-title-text a {
+  color: inherit;
+}
+
+.callout-content {
+  margin-top: 0.4rem;
+}
+.callout-content > :last-child {
+  margin-bottom: 0;
+}
+.callout-content:empty {
+  display: none;
+}
+
+/* 접을 수 있는 callout: [!type]- / [!type]+ */
+details.callout > summary {
+  cursor: pointer;
+  list-style: none;
+}
+details.callout > summary::-webkit-details-marker {
+  display: none;
+}
+details.callout > summary::after {
+  content: "\25B8";
+  margin-left: auto;
+  transition: transform 0.15s ease;
+}
+details.callout[open] > summary::after {
+  transform: rotate(90deg);
+}
+
+/* 종류별 색과 아이콘 */
+.callout-note      { --callout-color: #6f8fa8; --callout-icon: "\270E"; }
+.callout-info      { --callout-color: #5f9aa3; --callout-icon: "\2139"; }
+.callout-tip       { --callout-color: #6b9a7c; --callout-icon: "\2605"; }
+.callout-success   { --callout-color: #6b9a7c; --callout-icon: "\2713"; }
+.callout-important { --callout-color: #8a74a8; --callout-icon: "!"; }
+.callout-warning   { --callout-color: #c58a3e; --callout-icon: "\26A0"; }
+.callout-danger    { --callout-color: #b8604f; --callout-icon: "\2715"; }
+.callout-question  { --callout-color: #b39a3c; --callout-icon: "?"; }
+.callout-example   { --callout-color: #9a7398; --callout-icon: "\2630"; }
+.callout-abstract  { --callout-color: #5f9aa3; --callout-icon: "\2261"; }
+.callout-todo      { --callout-color: #6f8fa8; --callout-icon: "\2610"; }
+.callout-quote     { --callout-color: var(--text-soft); --callout-icon: "\201C"; }
+
+/* 수학용: 아이콘 없이 교과서처럼 */
+.callout-definition { --callout-color: #a06942; }
+.callout-theorem    { --callout-color: #7d6a9b; }
+.callout-remark     { --callout-color: var(--text-soft); }
+.callout-definition .callout-icon,
+.callout-theorem .callout-icon,
+.callout-remark .callout-icon,
+.callout-proof .callout-icon {
+  display: none;
+}
+
+/* 증명: 배경 없이, 끝에 ∎ */
+.callout-proof {
+  --callout-color: var(--quote-bar);
+  background-color: transparent;
+}
+.callout-proof .callout-title {
+  color: var(--text);
+  font-style: italic;
+  font-weight: 600;
+}
+.callout-proof .callout-content::after {
+  content: "\220E";
+  display: block;
+  text-align: right;
+  color: var(--text-soft);
+}
+
+@media print {
+  .callout {
+    break-inside: avoid;
+  }
+}
