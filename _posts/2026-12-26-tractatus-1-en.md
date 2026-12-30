@@ -140,7 +140,7 @@ Wittgenstein can be understood as carrying out a project similar to Kant's trans
 
 Let us call the "possibility of combination" of an object its transcendental condition. Then, unlike Kant, Wittgenstein understands the transcendental condition of an object as belonging to the object—indeed, as what determines the object in the first place. This is possible because, as said above, for Wittgenstein there is no difference between realism and idealism.
 
-Another point at which Wittgenstein departs from Kant is that he does not distinguish the aesthetic from the logic. We might put it this way: for Wittgenstein, the transcendental aesthetic belongs to the transcendental logic. If I can think of objects only in space and time, this is because of the logical structure of the world, not because of the subject's sensibility.
+Another point at which Wittgenstein departs from Kant is that he does not distinguish the aesthetic from the logic. We might put it this way: for Wittgenstein, the transcendental aesthetic belongs to the transcendental logic. If I can think of objects only in space and time, this is because of the logical form of the world, not because of the subject's sensibility.
 
 > [!NOTE] Transcendental Logic v. General Logic
 > Kant distinguishes transcendental logic from general logic. General logic is the form[^1] of thought abstracted from *all content* of thought. Transcendental logic, by contrast, abstracts from *empirical content* but retains the a priori relation to objects. For example, "p → q" is a product of general logic, whereas "p is the cause of q" is a product of transcendental logic. I interpret Wittgenstein as not distinguishing transcendental logic from general logic.
