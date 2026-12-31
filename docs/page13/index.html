@@ -444,6 +444,98 @@
   
     <div class="post fade-in-section" data-lang="ko" style="display: none">
       <h1 class="post-title">
+        <a href="/2025/04/04/van-kampen"> 자이페르트-판 캄펀 정리에 대한 노트 </a>
+      </h1>
+    <span class="post-date">
+      04 Apr 2025
+      <a class="pdf-export" href="/2025/04/04/van-kampen?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/수학/'">
+        수학
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/위상수학/'">
+        위상수학
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/범주론/'">
+        범주론
+      </div>
+      
+    </div>
+     <p>위상공간 $X$의 열린 덮개 $U, V$를 생각하자. 위상공간들의 범주 $\mathbf{Top}$에서 다음 푸시아웃<sub>pushout</sub> 도식의 극한은 $X$이다.</p>
+
+<p><img src="/public/seifert-1.png" style="margin: 1.5em auto 2em auto; width: 250px" /></p>
+
+<p>자이페르트-판 캄펀 정리는, $U, V$가 경로 연결<sub>path connected</sub>이고 $x_0 \in U \cap V$일 때, 위 극한이 함자 $\pi_1(-, x_0): \mathbf{Top} \to \mathbf{Grp}$에 대해 보존된다는 내용이다.</p>
+
+<p><img src="/public/seifert-2.png" style="margin: 2em auto; width: 300px" /></p>
+
+<p>그런데 푸시아웃의 극한은 왼쪽 도식의 쌍대 극한<sub>colimit</sub>이다. 만약 $I$에 대응되는 대상이 초기 대상<sub>initial object</sub>이라면, 사상 $I \to J, J \to K$는 유일하게 결정되므로 사실상 왼쪽 도식의 쌍대 극한은 오른쪽 도식의 쌍대 극한과 같으며, 이는 <a href="https://dimenerno.github.io/2025/04/02/box-v-product/">범주론적 합</a>에 해당한다.</p>
+
+<div style="display: grid; margin: 0 auto; width: 400px; grid-template-columns: 1fr 1fr; gap: 3em; align-items: center;">
+  <img src="/public/pushout-diag.png" style="width: 200px; margin: 1em 0 2em 0;" />
+  <img src="/public/product-diag.png" style="width: 200px; margin: 1em 0 2em 0;" />
+</div>
+
+<p>$\mathbf{Grp}$의 초기 대상은 자명군<sub>trivial group</sub>이며, 범주론적 합은 자유곱이다. 이에 따라 $U \cap V$가 단순 연결 공간일 때, $\pi_1(X)$는 $\pi_1(U)$와 $\pi_1(V)$의 자유곱이라는 결론을 얻는다.</p>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="en" style="display: none">
+      <h1 class="post-title">
+        <a href="/2025/04/04/van-kampen/en"> Notes on the Seifert-van Kampen Theorem </a>
+      </h1>
+    <span class="post-date">
+      04 Apr 2025
+      <a class="pdf-export" href="/2025/04/04/van-kampen/en?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/mathematics/'">
+        Mathematics
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/topology/'">
+        Topology
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/category-theory/'">
+        Category Theory
+      </div>
+      
+    </div>
+     <blockquote>
+  <p>This post was originally written in Korean, and has been machine translated into English. It may contain minor errors or unnatural expressions. Proofreading will be done in the near future.</p>
+</blockquote>
+
+<p>Consider an open cover $U, V$ of a topological space $X$. In the category of topological spaces $\mathbf{Top}$, the limit of the following pushout diagram is $X$.</p>
+
+<p><img src="/public/seifert-1.png" style="margin: 1.5em auto 2em auto; width: 250px" /></p>
+
+<p>The Seifert-van Kampen theorem states that when $U, V$ are path connected and $x_0 \in U \cap V$, the above limit is preserved under the functor $\pi_1(-, x_0): \mathbf{Top} \to \mathbf{Grp}$.</p>
+
+<p><img src="/public/seifert-2.png" style="margin: 2em auto; width: 300px" /></p>
+
+<p>However, the limit of a pushout is the colimit of the left diagram. If the object corresponding to $I$ is an initial object, then the morphisms $I \to J, J \to K$ are uniquely determined, so the colimit of the left diagram is essentially the same as the colimit of the right diagram, which corresponds to the <a href="https://dimenerno.github.io/2025/04/02/box-v-product/">categorical sum</a>.</p>
+
+<div style="display: grid; margin: 0 auto; width: 400px; grid-template-columns: 1fr 1fr; gap: 3em; align-items: center;">
+  <img src="/public/pushout-diag.png" style="width: 200px; margin: 1em 0 2em 0;" />
+  <img src="/public/product-diag.png" style="width: 200px; margin: 1em 0 2em 0;" />
+</div>
+
+<p>The initial object in $\mathbf{Grp}$ is the trivial group, and the categorical sum is the free product. Accordingly, when $U \cap V$ is a simply connected space, we obtain the conclusion that $\pi_1(X)$ is the free product of $\pi_1(U)$ and $\pi_1(V)$.</p>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="ko" style="display: none">
+      <h1 class="post-title">
         <a href="/2025/04/02/box-v-product"> 범주론적 관점에서의 곱 위상·상자 위상과 직곱·직합의 차이 </a>
       </h1>
     <span class="post-date">
@@ -1928,553 +2020,6 @@
 </div>
 
 <p>And (41) has the same content as (10). Therefore, a contradiction arises where (9) and (10) imply each other. The author of the paper relates that this problem was so intractable that he once leaned towards the position that quantifying in modal and belief contexts is impossible, but that a way to tackle this occurred to him. This will be introduced in the next article.</p>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="ko" style="display: none">
-      <h1 class="post-title">
-        <a href="/2025/03/12/what-is-a-theory-of-truth"> 참에 대한 이론이란 무엇인가? </a>
-      </h1>
-    <span class="post-date">
-      12 Mar 2025
-      <a class="pdf-export" href="/2025/03/12/what-is-a-theory-of-truth?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/철학/'">
-        철학
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/언어철학/'">
-        언어철학
-      </div>
-      
-    </div>
-     <blockquote>
-  <p>이 글은 <a href="/public/What is a Theory of Truth.pdf">Scott Soames, <em>What is a Theory of Truth?</em> (1984)</a>을 정리한 것이다.</p>
-</blockquote>
-
-<h3 id="초록">초록</h3>
-
-<p>필드는 양상 반박을 통해 타르스키의 참 정의가 참의 의미를 해명하지 못한다고 주장했다. 이에 필드는 인과 이론으로부터 참을 정의하려는 기획을 세웠다. 그러나 본 논문에서는 필드의 기획 또한 양상 반박에 직면하기 때문에 실패한다고 주장한다. 대신 논문의 저자는 타르스키의 참 정의가 각 언어별로 참이 무엇인지를 해명할 수 있도록 하는 언어의 재정의를 제안한다.</p>
-
-<h2 id="1-타르스키의-이론은-무엇을-시도하는가">1. 타르스키의 이론은 무엇을 시도하는가?</h2>
-
-<h3 id="참-이론의-세-가지-목적">참 이론의 세 가지 목적</h3>
-
-<p>타르스키의 참 이론의 철학적 의의는, 의심의 여지가 없는 그 수학적 의의와는 다르게, 꾸준한 논쟁의 대상이다. 논쟁이 지속되는 이유 중 하나는 참에 대한 이론<sub>theory of truth</sub>의 목적이 무엇인지에 관해 학자마다 의견이 다르기 때문이다. 주요 의견은 다음과 같다.</p>
-
-<ol>
-  <li>‘참’이 무슨 의미인지를 설명한다.</li>
-  <li>‘참’을 다른 술어 및 논리 관계로 환원한다.</li>
-  <li>‘참’을 선험적인 개념으로 인정한 후 이로부터 철학적 입장을 발전시킨다.</li>
-</ol>
-
-<p>1을 시도하는 이론은 ‘처치의 정리는 참이다’, ‘요한복음 1장 14절은 참이다’와 같이 참 술어가 문장이 아닌 명제에 적용되는 경우를 고려해야 한다. 타르스키의 참 이론은 오로지 형식적 문장에만 적용되므로, 1에 해당하지 않는다.</p>
-
-<p>또한 그의 이론은 3에도 해당하지 않는다. 타르스키는 자신의 참 이론이 인식론과는 완전히 무관하다는 입장을 다음과 같이 밝혔다.</p>
-
-<blockquote>
-  <p>참에 대한 의미론적 정의는 “눈은 희다”라는 문장이 어떤 조건에서 승인되는지에 관해서는 아무 제약도 가하지 않는다. 그것은 오직, “눈은 희다”라는 문장을 승인하거나 거부할 때, 마찬가지로 “‘눈은 희다’는 참이다”를 승인하거나 거부해야 한다는 제약만을 가한다. 따라서 우리는 참에 대한 의미론적 정의를, 기존의 인식론적 태도에 어떠한 수정 없이 받아들일 수 있다. 우리는 소박한 실재론자로 남을 수도 있고, 비판적 실재론자, 관념론자, 경험론자, 형이상학자로도 남아 있을 수 있다.</p>
-</blockquote>
-
-<h3 id="의미론적-상승">의미론적 상승</h3>
-
-<p>그럼에도 타르스키의 참 술어는, 콰인이 <strong>의미론적 상승<sub>semantic ascent</sub></strong>이라고 부른 기작을 통해 철학적 입장의 명제화에 도움을 줄 수 있다. 예를 들어 다음 형태의 추론들을 일반화하고 싶다고 하자.</p>
-
-<ul>
-  <li>눈의 희다 $\to$ (하늘은 푸르다 $\to$ 눈은 희다)</li>
-  <li>지구는 돈다 $\to$ (태양은 차갑다 $\to$ 지구는 돈다)</li>
-  <li>…</li>
-</ul>
-
-<p>자연스러운 일반화는 다음과 같다.</p>
-
-<ul>
-  <li>임의의 문장 $p, q$에 대해 ($p$가 참이다 $\to$ ($q$가 참이다 $\to$ $p$가 참이다))</li>
-</ul>
-
-<p>이 형식화에서 참 술어는 나열한 각 사례를 일반화하는 데 불가피하다. 이에 대해 혹자는 다음과 같이 참 술어에 대한 의존을 없앨 수 있다고 반문할 수 있다.</p>
-
-<ul>
-  <li>임의의 문장 $p, q$에 대해 $p \to (q \to p)$</li>
-</ul>
-
-<p>그러나 위 문장은 형태론적으로 올바르지 않다. 철학적 문제가 산재해 있는 2차 논리에 의존할 것이 아니라면, $p, q$는 명제가 아니라 문장이어야 하기 때문이다. 여기서 말하는 문장이란 수리논리적인 의미에서의 문장, 즉 자유변수가 없는 명제가 아니라, 철학적인 의미에서의 문장, 즉 기호들의 나열이다. 굳이 수리논리학의 언어를 쓰자면 $p, q$는 문장의 괴델 수이다. 요컨대 1이 아니라 2라는 것이다.</p>
-
-<ol>
-  <li>$p =$ 눈은 희다, $q = $ 하늘은 푸르다</li>
-  <li>$p =$ “눈은 희다”, $q = $ “하늘은 푸르다”</li>
-</ol>
-
-<p>그런데 $\to$는 논리 연산자이므로, 양항에 문장이 아닌 명제가 와야 한다<small>(수리논리학의 언어로는, 괴델 수가 아닌 문장이 와야 한다)</small>. 따라서 $p$를, <em>$p$는 참이다</em> 라는 명제로 만들어 줘야 한다. 형식적으로 쓰자면 다음과 같다.</p>
-
-<ul>
-  <li>$\forall p, q \in \mathbb{N} \;\; T(\ulcorner p \;\dot{\to}\; (q \;\dot{\to}\; p) \urcorner)$</li>
-</ul>
-
-<p>이같은 의미론적 상승 덕분에 몇몇 철학적 입장을 명제화할 수 있다. 예를 들어 실재론은 다음과 같이 정리할 수 있다.</p>
-
-<blockquote>
-  <p>어떤 문장 $s$가 존재하여 $s$는 참이지만, 인간의 인식으로는 $s$에 대한 충분한 근거를 찾는 것이 불가능하다.</p>
-</blockquote>
-
-<p>이처럼 참 술어가 철학적 입장의 명제화에 자주 등장하기 때문에 일부 철학자는 ‘참’이 철학적으로 심오한 개념이라고 믿었지만, 이미 타르스키와 콰인이 지적했듯이 이것은 순전히 표현의 편의를 위한 사용에 지나지 않으며, 참에 대한 정의 자체는 여타 철학적 입장과 무관하다.</p>
-
-<h3 id="물리주의와-환원">물리주의와 환원</h3>
-
-<p>타르스키의 참 이론은 2에 해당하며, 여기에는 그의 철학적 배경이 작용했다. 타르스키는 검소한 물리주의자<sub>moderate physicalist</sub>였다. ‘검소한’의 의미는 그가 환원의 종착지를 물리학뿐 아니라 논리학과 집합론까지 포함하는 것으로 이해했다는 것이다. 그는 자신의 물리주의와 호환 가능한 참의 정의를 원했으며, 때문에 참을 선험적 개념으로 인정하고 그 특징에 관한 공리를 나열하는 방식을 거부했다. 대신 그는 어떤 집합을 귀납적으로 정의한 다음에, ① 해당 집합을 진리집합으로 가지는 술어가 T-스키마를 모두 함의한다는 사실과, ② 해당 귀납적 정의를 만족하는 집합이 유일함을 보임으로써 참을 집합론으로 환원했다.</p>
-
-<p>현대에 이르러 타르스키의 참 이론은 철학적 비판의 대상이 되었다. 본 논문의 저자는 이것이 부당한 비판이라고 주장한다. 비판의 주된 골자는 그의 이론이 참에 대한 이론이 응당 갖춰야 할 조건을 갖추지 못했다는 것인데, 이 조건들이 사실은 부당하거나 비정합적이기 때문이다.</p>
-
-<h2 id="2-필드hartry-field의-비판">2. 필드<sub>Hartry Field</sub>의 비판</h2>
-
-<h3 id="타르스키식-정의의-두-단계">타르스키식 정의의 두 단계</h3>
-
-<p>필드는 타르스키의 참 정의를 두 단계로 구분한다. 첫째는 <strong>원시적 지칭<sub>primitive denotation</sub></strong>이다. 이 단계에서는 언어 $L$에서 이름 $n$이 대상 $o$를 <em>지칭</em>한다는 것과, 술어 $P$가 대상 $o$에 대해 <em>성립</em>한다는 것이 무엇인지 정의한다. 이 정의는 다음과 같이 이루어져 있다.</p>
-
-<ul>
-  <li>이름 $n$은 $L$에서 대상 $o$를 지칭한다 $\iff$ 다음 중 하나가 성립:
-    <ul>
-      <li>$n = \text{‘apple’}, o = $ 사과</li>
-      <li>$n = \text{‘banana’}, o = $ 바나나</li>
-      <li>$n = \text{‘coconut’}, o = $ 코코넛</li>
-      <li>…</li>
-    </ul>
-  </li>
-  <li>술어 $P$는 $L$에서 대상 $o$에 대해 성립한다 $\iff$ 다음 중 하나가 성립:
-    <ul>
-      <li>$P = \text{‘Round’}, o = $ 사과, 코코넛, …</li>
-      <li>$P = \text{‘Long’}, o = $ 바나나, …</li>
-      <li>…</li>
-    </ul>
-  </li>
-</ul>
-
-<p>두 번째 단계는 <strong>참에 대한 재귀적 정의</strong>이다. 이 정의는 다음과 같다.</p>
-
-<ul>
-  <li>문장 $S$는 $L$에서 참이다 $\iff$ $S \in K$</li>
-</ul>
-
-<p>여기서 $K$는 다음을 만족하는 유일한 집합이다.</p>
-
-<ol>
-  <li>어떤 대상 $o$가 존재하여 $n$이 $o$를 지칭하고 $P$가 $o$에 대해 성립할 때, $\ulcorner Pn \urcorner \in K$</li>
-  <li>$A \in K$이거나 $B \in K$일 때, $\ulcorner A \lor B \urcorner \in K$</li>
-  <li>$A \notin K$일 때, $\ulcorner \lnot K \urcorner \in K$</li>
-</ol>
-
-<h4 id="양상-반박과-필드의-기획">양상 반박과 필드의 기획</h4>
-
-<p>필드는 <strong>원시적 지칭은 ‘$n$이 $o$를 지칭한다’의 의미를 해명하지 못한다</strong>고 주장한다. 필드에 따르면 지칭 관계는 언어 사용자들의 심리에 의존적이다. 따라서 ‘apple’이 사과가 아닌 바나나를 지칭하는 경우가 가능했다. 그러나 타르스키의 원시적 지칭에서는 $n$이 $o$를 지칭하는 <em>필요충분조건 안에</em> ‘apple’이 사과와 결부되어 있으므로 ‘apple’이 사과를 지칭하는 것은 필연적이다. 요컨대 지칭의 정의가 하드코딩되어 있다는 점이 문제이다.</p>
-
-<p>따라서 필드는 지칭에 대한 물리주의적 환원을 제시함으로써 타르스키의 한계를 극복하고자 한다. 필드의 기획은 크립키의 이론을 토대로 지칭에 대한 물리-인과적 이론을 제시함으로써, <em>임의의 화자의 언어</em> $L$에 대해 올바른 참의 정의를 도출하는 이론을 제시하는 것이다.</p>
-
-<h4 id="필드의-기획의-문제">필드의 기획의 문제</h4>
-
-<p>그러나 필드의 기획에는 문제가 있다. 첫 번째 문제는 인과적 효력을 지니지 않는 것으로 보이는 추상적 대상의 지칭이 제기하는 문제이다.</p>
-
-<p>그러나 그보다 심각한 두 번째 문제는, 필드의 반박대로라면 원시적 지칭이 지칭에 대한 의미를 해명하지 않을 뿐 아니라, <strong>참에 대한 재귀적 정의 또한 참에 대한 의미를 해명하지 않는다</strong>는 점이다. 왜냐하면 참에 대한 재귀적 정의에는 논리 연산자와 관련된 규칙이 하드코딩되어 있기 때문이다. 따라서 양상 반박이 동일하게 유효하다. 일례로 $\lor$이 논리합을 의미하는 것은 분명 우연적이지만, 재귀적 정의에 따르면 “$T(\ulcorner A \lor B \urcorner) \Leftrightarrow T(\ulcorner A \urcorner)$ 또는 $T(\ulcorner B \urcorner)$”는 필연적이다.</p>
-
-<p>따라서 필드는 1과 2뿐 아니라 3, 4, 5, …에 대한 물리주의적 환원 또한 제시해야 한다.</p>
-
-<ol>
-  <li>이름 $n$이 대상 $o$를 지칭한다.</li>
-  <li>술어 $P$가 대상 $o$에 대해 성립한다.</li>
-  <li>문장 $A$가 문장 $B$의 부정이다.</li>
-  <li>문장 $A$가 문장 $B, C$의 논리합이다.</li>
-  <li>문장 $A$가 문장 $B$에서 변수 $u$의 존재를 양화한다. (…)</li>
-</ol>
-
-<p>그러나 어떻게 3, 4, 5, …를 참에 대한 순환적 의존 없이 환원할 수 있는가는 불분명하다. 논문의 저자는 지금까지 이루어진 이 작업에 대한 시도가 성공적이지 못했다고 주장한다. 그 예시로 콰인이 진릿값 연산자를 언어 공동체의 집단적 승인 또는 거부로 환원하려고 했던 시도를 거론하는데, 이것이 문제적인 이유는 <a href="/public/Quine on Alternative Logics.pdf">Alan Berger, <em>Quine on ‘Alternative Logics’ and Verdict Tables</em> (1980)</a>을 참고하라고 한다. (난 아직 안 읽어봤는데 아마 양상 문제일듯)</p>
-
-<blockquote>
-  <p><strong>덤.</strong> Burgess는 <em>Truth</em>에서 필드의 기획이 크립키의 이론에 의존하는 것 또한 문제적이라고 지적한다. 크립키의 이론은 지시에 대한 이론이 아니기 때문이다. 크립키의 이론은 이름 $n$을 사용하여 대상 $o$를 지시하는 최초의 행위가 어떻게 이어짐으로써 이름의 의미론을 형성하는지에 대한 이론으로, 그의 이론에서 지시는 선험적 개념이다. 크립키 본인도 자신의 이론이 지시에 대한 환원주의라는 세간의 의견에 강하게 반발했다.</p>
-</blockquote>
-
-<h2 id="3-의미와-참의-관계">3. 의미와 참의 관계</h2>
-
-<p>대부분의 언어철학자는 의미와 참이 상호 시사적인 관계에 있음을 인정한다. 일례로 다음을 인정한다.</p>
-
-<ul>
-  <li>문장 $S$가 언어 $L$에서 $p$를 의미한다면, $S$가 $L$에서 참일 필요충분조건은 $p$이다.</li>
-</ul>
-
-<p>따라서 일부 철학자들은 타르스키의 참 이론이 의미에 대한 이론으로 확장될 수 있으리라 기대했다. 그러나 양상 반박은 타르스키의 참 이론이 의미에 대한 이론으로 연결될 수 없음 또한 보여준다. 예컨데 페아노 산술에 대해 정의한 타르스키의 참 술어는 1을 시사하지만 2를 시사하지는 않기 때문이다. 오히려 타르스키의 정의는 3을 시사한다.</p>
-
-<ol>
-  <li>$T(\ulcorner 1 \;\dot{+}\; 1 = 2 \urcorner) \Leftrightarrow 1 + 1 = 2$</li>
-  <li>$\dot{+}$의 의미가 곱셈이었다면, $T(\ulcorner 1 \;\dot{+}\; 1 = 2 \urcorner) \Leftrightarrow 1 \times 1 = 2$</li>
-  <li>$\dot{+}$의 의미가 곱셈이었다면, $T(\ulcorner 1 \;\dot{+}\; 1 = 2 \urcorner) \Leftrightarrow 1 + 1 = 2$</li>
-</ol>
-
-<p>물론 타르스키는 참에 대한 정의가 실질적으로 적합<sub>materially adequate</sub>할 것을 요구하기 때문에, $\dot{+}$의 의미가 실제로 곱셈이었다면 $T(\ulcorner 1 \;\dot{+}\; 1 = 2 \urcorner) \Leftrightarrow 1 + 1 = 2$를 시사하는 $T$는 올바른 참의 정의가 아니라고 주장할 것이다. 즉, 타르스키는 다음을 주장한다. ($\square p$는 $p$가 필연적이라는 의미이다)</p>
-
-<p>   a.  $\square($ $T$가 참 술어이다 $\to$ ( 문장 $S$의 의미가 $\phi$이다 $\to$ $\;T(S) \Leftrightarrow \phi$이다 ) $)$</p>
-
-<p>그러나 참에 대한 이론으로부터 의미에 대한 이론을 유도하려는 접근은 다음의 명제에 의존한다.</p>
-
-<p>   b.  $T$가 참 술어이다 $\to$ $\square($ 문장 $S$의 의미가 $\phi$이다 $\to$ $\;T(S) \Leftrightarrow \phi$이다 $)$</p>
-
-<p>a와 b는 다른 명제이다. 타르스키의 이론은 a를 보장하지만 b는 보장하지 않는다.</p>
-
-<h2 id="4-새롭게-정의하는-참에-대한-이론">4. 새롭게 정의하는 ‘참에 대한 이론’</h2>
-
-<h3 id="언어의-본질적-성질로서의-의미">언어의 본질적 성질로서의 의미</h3>
-
-<p>지금까지 살펴 본 타르스키의 참에 대한 비판은, 언어 $L$에서 이름이 지칭하는 대상들이 우연적이어야 함을, 즉 의미론이 $L$의 화자에 의존적임을 전제했다. 그러나 논문의 저자는 이같은 방식으로 언어를 바라보는 대신, 이름이 무엇을 지칭하는가에 대한 정보 또한 언어의 일부로 볼 것을 제안한다.</p>
-
-<p>일례로 1차 논리에서 언어 $L$은 삼중쌍 $\langle S_L, D_L, F_L \rangle$로 간주할 수 있다<small>(여기서 말하는 언어는 모델론의 언어와 사뭇 다르다. 여기서의 언어는 형태론뿐 아니라 의미론도 가지고 있다)</small>. 각각의 의미는 다음과 같다.</p>
-
-<ul>
-  <li>$S_L$: 적형식<sub>well-formed formula</sub>의 집합</li>
-  <li>$D_L$: 지칭 가능한 대상들의 집합</li>
-  <li>$F_L$: 각각의 이름을 대상에 대응시키는 해석<sub>interpretation</sub> 함수</li>
-</ul>
-
-<p>이와 같이 언어를 정의할 경우, 타르스키의 참 정의는 <em>임의의</em> 언어 $L$에 대해 실질적으로 적합한 참 술어 $T_L$을 내놓는다. 또한 $F_L$은 튜플의 집합에 불과하므로, 타르스키의 물리주의적 노선에서 벗어나지 않는다. 요컨대 <strong>논문의 저자는 언어의 의미론을 그 언어의 본질적 성질<sub>essential property</sub>로 간주함으로써 타르스키의 참 정의를 일반적인 참의 정의로 승격시킬 수 있다고 주장한다.</strong> 따라서 언어 $L$에서 이름 $n$이 그것이 지칭하는 대상 $o$가 아닌 다른 대상을 지시했을 경우는 없다. 언어 사용자 집단은 언어에 의미론을 부여하는 주체가 아니라, 어떤 언어를 사용할지 선택하는 주체이다. 그리고 집단이 사용하는 언어를 판단하는 문제는 의미론의 문제가 아닌 화용론의 문제이다.</p>
-
-<h3 id="유형type과-토큰token">유형<sub>type</sub>과 토큰<sub>token</sub></h3>
-
-<p>필드의 물리주의적 배경은 그가 문장보다 발화<sub>utterance</sub>에 주목하게끔 만들었다. 필드는 타르스키가 문장에 대한 참의 정의만 제시했을 뿐, 발화에 대한 참의 정의는 제시하지 못했다고 주장한다. 만약 타르스키가 이 반박을 들었다면, 그는 이 작업이 다음과 같이 두 단계로 구분되어야 한다고 말했을 것이다.</p>
-
-<ol>
-  <li>언어 $L$에서 발화 $u$가 문장 $s$의 발화가 되는 것은 어떤 원리를 통해서인가?</li>
-  <li>언어 $L$에서 문장 $s$가 참이라는 것은 무슨 의미인가?</li>
-</ol>
-
-<p>따라서 타르스키의 정의는 <strong>유형 정의</strong>이다. 반면 필드는 다음 질문에 답하고자 한다.</p>
-
-<ul>
-  <li>언어 $L$에서 토큰 $t$가 참이 되는 것은 무슨 의미인가?</li>
-</ul>
-
-<p>여기서 토큰은 종이에 적힌 흑연 자국일 수도 있고, 칠판의 백묵 자국일 수도 있고, 음성일 수도 있다. 즉 필드가 모색하는 것은 <strong>토큰 정의</strong>이다. 그러나 참에 대한 토큰 정의가 가능하지는 의문스럽다. 필드 본인은 다음과 같이 타르스키의 정의를 변형함으로써 토큰 정의에 도달하고자 시도했다.</p>
-
-<ul>
-  <li>$\ulcorner \lnot e \urcorner$의 토큰이 참이다 $\Leftrightarrow$ 해당 토큰이 포함하는 $e$의 토큰이 참이 아니다.</li>
-</ul>
-
-<p>그러나 앞서 말했듯이 위 정의는 $\lnot$의 의미를 부정으로 하드코딩하므로, 똑같이 양상 반론에 직면한다는 문제가 있다. 따라서 위의 정의는 다음과 같이 수정되어야 한다.</p>
-
-<ul>
-  <li>명제 $B$의 부정인 명제 $A$의 토큰이 참이다 $\Leftrightarrow$ 어떤 $B$의 토큰이 거짓이다</li>
-</ul>
-
-<p>하지만 설령 ‘…의 부정이다’가 물리주의적으로 환원될 수 있다고 하더라도, 주어진 맥락에서 유관한 $B$의 토큰을 어떻게 특정할 수 있는지가 불분명하다. 예를 들어 다음 예문을 보자.</p>
-
-<blockquote>
-  <p>기후 위기와 관련된 트럼프의 그 주장은 틀렸다.</p>
-</blockquote>
-
-<p>트럼프가 기후 위기와 관련하여 한 수많은 발언 토큰들 중 무엇이 위 문장에서 부정의 대상이 되어야 하는지는 불분명하다. 심지어 $B$의 토큰은 아예 존재하지 않을 수도 있다. 예를 들어 다음 예문을 보자.</p>
-
-<blockquote>
-  <p>트럼프가 윤리학 강의를 진행한다면 대부분의 내용이 틀릴 것이다.</p>
-</blockquote>
-
-<p>필자가 아는 한에서 트럼프는 윤리학 강의를 진행한 적이 없으므로, 위 문장에서 부정의 대상이 되는 토큰은 존재하지 않는다. 그러나 위 문장이 참이라고 주장하는 것은 충분히 합당해 보인다. 이것은 참에 대한 토큰 정의이 봉착하는 난관을 드러낸다. 이로부터 논문의 저자는 참에 대한 타르스키의 유형 정의를 일단 받아들이고, 언어, 표현, 화자, 그리고 발화 사이의 화용론적 관계가 물리주의로 환원될 수 있는지는 별개의 문제로 봐야 한다고 주장한다.</p>
-
-<h3 id="화용론의-문제">화용론의 문제</h3>
-
-<p>비록 논문의 저자는 언어와 화자의 관계를 화용론에 영역에 귀속시켰지만, 그렇다고 해서 이 문제가 중요하지 않은 것은 아니라고 강조한다. 언어와 화자의 관계에 대해서도 여러 철학적 고찰점이 있기 때문이다. 일례로 콰인은 “화자 $A$가 언어 $L$을 사용한다”라는 진술이 물리주의적으로 환원될 수 없다고 주장한다<small>(가바가이 논증)</small>. 논문의 저자에 따르면 콰인의 입장은, 타르스키의 참 정의를 받아들이되 언어와 화자의 관계를 물리주의적으로 환원하는 것을 거부하는 입장으로 볼 수 있다.</p>
-
-<h3 id="참-선제론의-문제">참 선제론의 문제</h3>
-
-<p>마지막으로 논문의 저자는 참의 개념으로부터 의미에 대한 이론을 유도하려는 시도, 특히 참 개념의 습득이 의미론적 능력<sub>semantic competence</sub>의 전제 조건이라는 이론 일반은 모두 성공할 수 없다고 주장한다. 자세히 설명하지는 않지만, 아마 다음과 같은 문제이지 않을까 싶다. 참의 개념으로부터 의미에 대한 이론을 유도하려는 시도는 1로부터 2를 주장하고자 한다.</p>
-
-<ol>
-  <li>문장 $S$의 의미가 $p$이다 $\implies$ $S$가 참이다 $\leftrightarrow p$</li>
-  <li>$S$가 참이다 $\leftrightarrow p$ $\implies$ 문장 $S$의 의미가 $p$이다.</li>
-</ol>
-
-<p>하지만 $\leftrightarrow$를 고전 논리의 동치 관계로 이해하든, 양상 논리의 필연적 동치 관계로 이해하든 간에 2는 성립하지 않는다. 예를 들어 다음은 필연적으로 성립한다.</p>
-
-<ul>
-  <li>$1 + 1 = 2 \leftrightarrow $ 페르마의 마지막 정리</li>
-</ul>
-
-<p>그러나 $1 + 1 = 2$의 의미가 페르마의 마지막 정리인 것은 아니다.</p>
-
-<h2 id="5-결론">5. 결론</h2>
-
-<p>결론적으로 논문의 저자는 참에 대한 이론이 의미에 대한 이론과 직결되어 있어야 한다는 요구는 부당하다고 주장함으로써 타르스키의 참 정의와, 그것이 함의하는 참에 대한 축소주의<sub>deflationism</sub>를 옹호한다. 이것이 참에 대한 이론이 불필요함을 의미하지는 않는다. 크립키의 참 이론은 타르스키의 참 이론을 실질적으로 발전시켰다. 그러나 그 발전은 이미 우리에게 익숙한 참의 성질들을 T-스키마로써 정확히 해명하고, 올바르게 설계된 형태론으로 거짓말쟁이 역설과 같은 모순을 회피하는 데 있다. 참에 대한 이론으로부터 이 이상을 기대하는 것은 바람직하지 않다.</p>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="en" style="display: none">
-      <h1 class="post-title">
-        <a href="/2025/03/12/what-is-a-theory-of-truth/en"> What is a Theory of Truth? </a>
-      </h1>
-    <span class="post-date">
-      12 Mar 2025
-      <a class="pdf-export" href="/2025/03/12/what-is-a-theory-of-truth/en?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/philosophy/'">
-        Philosophy
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/philosophy-of-language/'">
-        Philosophy of Language
-      </div>
-      
-    </div>
-     <blockquote>
-  <p>This post was originally written in Korean, and has been machine translated into English. It may contain minor errors or unnatural expressions. Proofreading will be done in the near future.</p>
-</blockquote>
-
-<blockquote>
-  <p>This article is a summary of <a href="/public/What is a Theory of Truth.pdf">Scott Soames, <em>What is a Theory of Truth?</em> (1984)</a>.</p>
-</blockquote>
-
-<h3 id="abstract">Abstract</h3>
-
-<p>Field argued through modal objections that Tarski’s definition of truth fails to elucidate the meaning of truth. In response, Field proposed a project to define truth from causal theory. However, this paper argues that Field’s project also fails because it faces the same modal objections. Instead, the author proposes a redefinition of language that enables Tarski’s definition of truth to elucidate what truth is for each language.</p>
-
-<h2 id="1-what-does-tarskis-theory-attempt">1. What Does Tarski’s Theory Attempt?</h2>
-
-<h3 id="three-purposes-of-theories-of-truth">Three Purposes of Theories of Truth</h3>
-
-<p>The philosophical significance of Tarski’s theory of truth, unlike its indubitable mathematical significance, has been the subject of ongoing debate. One reason for the continuing controversy is that scholars disagree about what the purpose of a theory of truth should be. The main positions are as follows:</p>
-
-<ol>
-  <li>To explain what ‘truth’ means.</li>
-  <li>To reduce ‘truth’ to other predicates and logical relations.</li>
-  <li>To accept ‘truth’ as a primitive concept and develop philosophical positions from it.</li>
-</ol>
-
-<p>A theory attempting 1 must consider cases where the truth predicate applies to propositions rather than sentences, such as ‘Church’s theorem is true’ or ‘John 1:14 is true’. Since Tarski’s theory of truth applies only to formal sentences, it does not correspond to 1.</p>
-
-<p>Moreover, his theory does not correspond to 3 either. Tarski expressed his position that his theory of truth is completely unrelated to epistemology as follows:</p>
-
-<blockquote>
-  <p>The semantic definition of truth does not impose any constraints on the conditions under which the sentence “snow is white” is accepted. It only imposes the constraint that when accepting or rejecting the sentence “snow is white”, one must likewise accept or reject “‘snow is white’ is true”. Therefore, we can accept the semantic definition of truth without any modification to existing epistemological attitudes. We can remain naive realists, or remain critical realists, idealists, empiricists, or metaphysicians.</p>
-</blockquote>
-
-<h3 id="semantic-ascent">Semantic Ascent</h3>
-
-<p>Nevertheless, Tarski’s truth predicate can assist in the articulation of philosophical positions through what Quine called <strong>semantic ascent</strong>. For example, suppose we wish to generalise inferences of the following form:</p>
-
-<ul>
-  <li>Snow is white $\to$ (The sky is blue $\to$ Snow is white)</li>
-  <li>The Earth rotates $\to$ (The sun is cold $\to$ The Earth rotates)</li>
-  <li>…</li>
-</ul>
-
-<p>The natural generalisation is as follows:</p>
-
-<ul>
-  <li>For any sentences $p, q$: ($p$ is true $\to$ ($q$ is true $\to$ $p$ is true))</li>
-</ul>
-
-<p>In this formalisation, the truth predicate is indispensable for generalising each enumerated case. One might object that the dependence on the truth predicate can be eliminated as follows:</p>
-
-<ul>
-  <li>For any sentences $p, q$: $p \to (q \to p)$</li>
-</ul>
-
-<p>However, the above sentence is not syntactically correct. Unless we rely on second-order logic, which is fraught with philosophical problems, $p, q$ must be sentences rather than propositions. The sentences here are sentences in the mathematical logical sense, i.e., not propositions without free variables, but sentences in the philosophical sense, i.e., strings of symbols. To use the language of mathematical logic precisely, $p, q$ are Gödel numbers of sentences. In short, it is 2 rather than 1.</p>
-
-<ol>
-  <li>$p =$ Snow is white, $q = $ The sky is blue</li>
-  <li>$p =$ “Snow is white”, $q = $ “The sky is blue”</li>
-</ol>
-
-<p>However, since $\to$ is a logical operator, propositions rather than sentences must appear on both sides<small>(in the language of mathematical logic, sentences rather than Gödel numbers must appear)</small>. Therefore, $p$ must be made into the proposition <em>$p$ is true</em>. Formally, this is written as follows:</p>
-
-<ul>
-  <li>$\forall p, q \in \mathbb{N} \;\; T(\ulcorner p \;\dot{\to}\; (q \;\dot{\to}\; p) \urcorner)$</li>
-</ul>
-
-<p>Thanks to such semantic ascent, several philosophical positions can be articulated. For example, realism can be formulated as follows:</p>
-
-<blockquote>
-  <p>There exists some sentence $s$ such that $s$ is true, but it is impossible for human cognition to find sufficient grounds for $s$.</p>
-</blockquote>
-
-<p>Because the truth predicate frequently appears in the articulation of philosophical positions, some philosophers believed that ‘truth’ is a philosophically profound concept. However, as Tarski and Quine already pointed out, this is merely for expressive convenience, and the definition of truth itself is unrelated to other philosophical positions.</p>
-
-<h3 id="physicalism-and-reduction">Physicalism and Reduction</h3>
-
-<p>Tarski’s theory of truth corresponds to 2, and his philosophical background played a role here. Tarski was a moderate physicalist. The meaning of ‘moderate’ is that he understood the terminus of reduction to include not only physics but also logic and set theory. He wanted a definition of truth compatible with his physicalism, and therefore rejected the approach of accepting truth as a primitive concept and listing axioms about its characteristics. Instead, he reduced truth to set theory by inductively defining a certain set, then showing both ① that a predicate having that set as its truth set entails all T-schemas, and ② that the set satisfying that inductive definition is unique.</p>
-
-<p>In modern times, Tarski’s theory of truth has become the subject of philosophical criticism. The author of this paper argues that this is unjust criticism. The main thrust of the criticism is that his theory lacks the conditions that a theory of truth should properly possess, but these conditions are in fact unjust or incoherent.</p>
-
-<h2 id="2-fields-criticism">2. Field’s Criticism</h2>
-
-<h3 id="two-stages-of-tarskian-definition">Two Stages of Tarskian Definition</h3>
-
-<p>Field distinguishes Tarski’s definition of truth into two stages. The first is <strong>primitive denotation</strong>. In this stage, one defines what it means for a name $n$ to <em>denote</em> an object $o$ in language $L$, and for a predicate $P$ to <em>hold</em> of an object $o$. This definition consists of the following:</p>
-
-<ul>
-  <li>Name $n$ denotes object $o$ in $L$ $\iff$ one of the following holds:
-    <ul>
-      <li>$n = \text{‘apple’}, o = $ apple</li>
-      <li>$n = \text{‘banana’}, o = $ banana</li>
-      <li>$n = \text{‘coconut’}, o = $ coconut</li>
-      <li>…</li>
-    </ul>
-  </li>
-  <li>Predicate $P$ holds of object $o$ in $L$ $\iff$ one of the following holds:
-    <ul>
-      <li>$P = \text{‘Round’}, o = $ apple, coconut, …</li>
-      <li>$P = \text{‘Long’}, o = $ banana, …</li>
-      <li>…</li>
-    </ul>
-  </li>
-</ul>
-
-<p>The second stage is the <strong>recursive definition of truth</strong>. This definition is as follows:</p>
-
-<ul>
-  <li>Sentence $S$ is true in $L$ $\iff$ $S \in K$</li>
-</ul>
-
-<p>where $K$ is the unique set satisfying the following:</p>
-
-<ol>
-  <li>When there exists an object $o$ such that $n$ denotes $o$ and $P$ holds of $o$, then $\ulcorner Pn \urcorner \in K$</li>
-  <li>When $A \in K$ or $B \in K$, then $\ulcorner A \lor B \urcorner \in K$</li>
-  <li>When $A \notin K$, then $\ulcorner \lnot A \urcorner \in K$</li>
-</ol>
-
-<h4 id="modal-objections-and-fields-project">Modal Objections and Field’s Project</h4>
-
-<p>Field argues that <strong>primitive denotation fails to elucidate the meaning of ‘$n$ denotes $o$’</strong>. According to Field, the denotation relation depends on the psychology of language users. Therefore, it was possible for ‘apple’ to denote banana rather than apple. However, in Tarski’s primitive denotation, since ‘apple’ is coupled with apple <em>within the necessary and sufficient condition</em> for $n$ to denote $o$, it is necessary that ‘apple’ denotes apple. In short, the problem is that the definition of denotation is hardcoded.</p>
-
-<p>Therefore, Field seeks to overcome Tarski’s limitations by presenting a physicalist reduction of denotation. Field’s project is to present a physico-causal theory of denotation based on Kripke’s theory, thereby providing a theory that derives the correct definition of truth for <em>any speaker’s language</em> $L$.</p>
-
-<h4 id="problems-with-fields-project">Problems with Field’s Project</h4>
-
-<p>However, Field’s project has problems. The first problem is the issue raised by the denotation of abstract objects that appear to lack causal efficacy.</p>
-
-<p>However, a more serious second problem is that, following Field’s objection, not only does primitive denotation fail to elucidate the meaning of denotation, but <strong>the recursive definition of truth also fails to elucidate the meaning of truth</strong>. This is because rules related to logical operators are hardcoded in the recursive definition of truth. Therefore, the modal objection is equally valid. For instance, while it is clearly contingent that $\lor$ means disjunction, according to the recursive definition, “$T(\ulcorner A \lor B \urcorner) \Leftrightarrow T(\ulcorner A \urcorner)$ or $T(\ulcorner B \urcorner)$” is necessary.</p>
-
-<p>Therefore, Field must also present physicalist reductions of 3, 4, 5, … as well as 1 and 2.</p>
-
-<ol>
-  <li>Name $n$ denotes object $o$.</li>
-  <li>Predicate $P$ holds of object $o$.</li>
-  <li>Sentence $A$ is the negation of sentence $B$.</li>
-  <li>Sentence $A$ is the disjunction of sentences $B, C$.</li>
-  <li>Sentence $A$ existentially quantifies variable $u$ in sentence $B$. (…)</li>
-</ol>
-
-<p>However, it is unclear how 3, 4, 5, … can be reduced without circular dependence on truth. The author argues that attempts at this work so far have not been successful. As an example, he mentions Quine’s attempt to reduce truth-functional operators to collective acceptance or rejection by the linguistic community, which is problematic for reasons given in <a href="/public/Quine on Alternative Logics.pdf">Alan Berger, <em>Quine on ‘Alternative Logics’ and Verdict Tables</em> (1980)</a>. (I haven’t read this yet, but it’s probably a modal problem.)</p>
-
-<blockquote>
-  <p><strong>Addition.</strong> Burgess points out in <em>Truth</em> that Field’s project’s dependence on Kripke’s theory is also problematic. This is because Kripke’s theory is not a theory of reference. Kripke’s theory is about how the initial act of using name $n$ to refer to object $o$ continues to form the semantics of names; in his theory, reference is a primitive concept. Kripke himself strongly objected to the popular opinion that his theory is reductionist about reference.</p>
-</blockquote>
-
-<h2 id="3-the-relationship-between-meaning-and-truth">3. The Relationship Between Meaning and Truth</h2>
-
-<p>Most philosophers of language acknowledge that meaning and truth are in a mutually suggestive relationship. For instance, they acknowledge the following:</p>
-
-<ul>
-  <li>If sentence $S$ means $p$ in language $L$, then the necessary and sufficient condition for $S$ to be true in $L$ is $p$.</li>
-</ul>
-
-<p>Therefore, some philosophers expected that Tarski’s theory of truth could be extended to a theory of meaning. However, the modal objection also shows that Tarski’s theory of truth cannot be connected to a theory of meaning. For example, Tarski’s truth predicate defined for Peano arithmetic suggests 1 but not 2. Rather, Tarski’s definition suggests 3.</p>
-
-<ol>
-  <li>$T(\ulcorner 1 \;\dot{+}\; 1 = 2 \urcorner) \Leftrightarrow 1 + 1 = 2$</li>
-  <li>If the meaning of $\dot{+}$ were multiplication, then $T(\ulcorner 1 \;\dot{+}\; 1 = 2 \urcorner) \Leftrightarrow 1 \times 1 = 2$</li>
-  <li>If the meaning of $\dot{+}$ were multiplication, then $T(\ulcorner 1 \;\dot{+}\; 1 = 2 \urcorner) \Leftrightarrow 1 + 1 = 2$</li>
-</ol>
-
-<p>Of course, since Tarski requires that the definition of truth be materially adequate, he would argue that if the meaning of $\dot{+}$ were actually multiplication, then $T$ suggesting $T(\ulcorner 1 \;\dot{+}\; 1 = 2 \urcorner) \Leftrightarrow 1 + 1 = 2$ would not be a correct definition of truth. That is, Tarski claims the following: ($\square p$ means that $p$ is necessary.)</p>
-
-<p>   a.  $\square($ $T$ is a truth predicate $\to$ ( sentence $S$ means $\phi$ $\to$ $\;T(S) \Leftrightarrow \phi$ ) $)$</p>
-
-<p>However, the approach of deriving a theory of meaning from a theory of truth depends on the following proposition:</p>
-
-<p>   b.  $T$ is a truth predicate $\to$ $\square($ sentence $S$ means $\phi$ $\to$ $\;T(S) \Leftrightarrow \phi$ $)$</p>
-
-<p>a and b are different propositions. Tarski’s theory guarantees a but not b.</p>
-
-<h2 id="4-newly-defining-theory-of-truth">4. Newly Defining ‘Theory of Truth’</h2>
-
-<h3 id="meaning-as-an-essential-property-of-language">Meaning as an Essential Property of Language</h3>
-
-<p>The criticism of Tarski’s definition of truth examined so far presupposes that the objects denoted by names in language $L$ must be contingent, i.e., that semantics is dependent on the speakers of $L$. However, instead of viewing language in this way, the author proposes to view information about what names denote as also part of the language.</p>
-
-<p>For instance, in first-order logic, language $L$ can be regarded as a triple $\langle S_L, D_L, F_L \rangle$<small>(the language spoken of here is quite different from the language of model theory. The language here has not only syntax but also semantics)</small>. The meaning of each is as follows:</p>
-
-<ul>
-  <li>$S_L$: The set of well-formed formulae</li>
-  <li>$D_L$: The set of denotable objects</li>
-  <li>$F_L$: An interpretation function that maps each name to an object</li>
-</ul>
-
-<p>When language is defined in this way, Tarski’s definition of truth produces a materially adequate truth predicate $T_L$ for <em>any</em> language $L$. Moreover, since $F_L$ is merely a set of tuples, it does not depart from Tarski’s physicalist line. In short, <strong>the author argues that by regarding the semantics of a language as an essential property of that language, Tarski’s definition of truth can be elevated to a general definition of truth.</strong> Therefore, there is no case where name $n$ in language $L$ denoted an object other than the object $o$ it denotes. The community of language users is not the agent that gives semantics to language, but the agent that chooses which language to use. And the problem of determining the language used by a community is a matter of pragmatics, not semantics.</p>
-
-<h3 id="type-and-token">Type and Token</h3>
-
-<p>Field’s physicalist background led him to focus on utterances rather than sentences. Field argues that Tarski only provided a definition of truth for sentences, but failed to provide a definition of truth for utterances. If Tarski had heard this objection, he would have said that this work should be divided into two stages as follows:</p>
-
-<ol>
-  <li>Through what principle does utterance $u$ in language $L$ become an utterance of sentence $s$?</li>
-  <li>What does it mean for sentence $s$ to be true in language $L$?</li>
-</ol>
-
-<p>Therefore, Tarski’s definition is a <strong>type definition</strong>. In contrast, Field seeks to answer the following question:</p>
-
-<ul>
-  <li>What does it mean for token $t$ to be true in language $L$?</li>
-</ul>
-
-<p>Here, a token might be graphite marks on paper, chalk marks on a blackboard, or speech sounds. That is, what Field seeks is a <strong>token definition</strong>. However, it is questionable whether a token definition of truth is possible. Field himself attempted to reach a token definition by modifying Tarski’s definition as follows:</p>
-
-<ul>
-  <li>A token of $\ulcorner \lnot e \urcorner$ is true $\Leftrightarrow$ the token of $e$ contained in that token is not true.</li>
-</ul>
-
-<p>However, as mentioned earlier, the above definition hardcodes the meaning of $\lnot$ as negation, so it faces the same modal objection. Therefore, the above definition should be modified as follows:</p>
-
-<ul>
-  <li>A token of proposition $A$ that is the negation of proposition $B$ is true $\Leftrightarrow$ some token of $B$ is false</li>
-</ul>
-
-<p>But even if ‘…is the negation of’ can be reduced physicalistically, it is unclear how to specify the relevant token of $B$ in a given context. For example, consider the following sentence:</p>
-
-<blockquote>
-  <p>Trump’s claim about climate crisis is wrong.</p>
-</blockquote>
-
-<p>It is unclear which of the numerous utterance tokens Trump has made regarding climate crisis should be the object of negation in the above sentence. The token of $B$ might not even exist. For example, consider the following sentence:</p>
-
-<blockquote>
-  <p>If Trump were to give a lecture on ethics, most of the content would be wrong.</p>
-</blockquote>
-
-<p>To my knowledge, Trump has never given a lecture on ethics, so the token that is the object of negation in the above sentence does not exist. However, it seems perfectly reasonable to claim that the above sentence is true. This reveals the difficulties faced by a token definition of truth. From this, the author argues that we should accept Tarski’s type definition of truth for now, and regard whether the pragmatic relationship between language, expression, speaker, and utterance can be reduced to physicalism as a separate issue.</p>
-
-<h3 id="the-problem-of-pragmatics">The Problem of Pragmatics</h3>
-
-<p>Although the author has attributed the relationship between language and speaker to the realm of pragmatics, this does not mean that this problem is unimportant. This is because there are various philosophical considerations regarding the relationship between language and speaker. For instance, Quine argues that the statement “speaker $A$ uses language $L$” cannot be reduced physicalistically<small>(the gavagai argument)</small>. According to the author, Quine’s position can be seen as accepting Tarski’s definition of truth while rejecting the physicalist reduction of the relationship between language and speaker.</p>
-
-<h3 id="the-problem-of-truth-conditional-semantics">The Problem of Truth-Conditional Semantics</h3>
-
-<p>Finally, the author argues that attempts to derive a theory of meaning from the concept of truth, particularly theories that the acquisition of the concept of truth is a prerequisite for semantic competence, cannot all succeed. Although not explained in detail, it is probably the following problem. Attempts to derive a theory of meaning from the concept of</p>
-
-<p>하지만 $\leftrightarrow$를 고전 논리의 동치 관계로 이해하든, 양상 논리의 필연적 동치 관계로 이해하든 간에 2는 성립하지 않는다. 예를 들어 다음은 필연적으로 성립한다.</p>
-
-<ul>
-  <li>$1 + 1 = 2 \leftrightarrow $ 페르마의 마지막 정리</li>
-</ul>
-
-<p>그러나 $1 + 1 = 2$의 의미가 페르마의 마지막 정리인 것은 아니다.</p>
-
-<h2 id="5-결론">5. 결론</h2>
-
-<p>결론적으로 논문의 저자는 참에 대한 이론이 의미에 대한 이론과 직결되어 있어야 한다는 요구는 부당하다고 주장함으로써 타르스키의 참 정의와, 그것이 함의하는 참에 대한 축소주의<sub>deflationism</sub>를 옹호한다. 이것이 참에 대한 이론이 불필요함을 의미하지는 않는다. 크립키의 참 이론은 타르스키의 참 이론을 실질적으로 발전시켰다. 그러나 그 발전은 이미 우리에게 익숙한 참의 성질들을 T-스키마로써 정확히 해명하고, 올바르게 설계된 형태론으로 거짓말쟁이 역설과 같은 모순을 회피하는 데 있다. 참에 대한 이론으로부터 이 이상을 기대하는 것은 바람직하지 않다.</p>
 
   </div>
   <div style="margin-bottom: 6em"></div>

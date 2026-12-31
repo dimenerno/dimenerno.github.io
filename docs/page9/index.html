@@ -444,6 +444,297 @@
   
     <div class="post fade-in-section" data-lang="en" style="display: none">
       <h1 class="post-title">
+        <a href="/2025/07/10/stone-cech/en"> Stone-Čech Compactification </a>
+      </h1>
+    <span class="post-date">
+      10 Jul 2025
+      <a class="pdf-export" href="/2025/07/10/stone-cech/en?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/mathematics/'">
+        Mathematics
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/topology/'">
+        Topology
+      </div>
+      
+    </div>
+     <blockquote>
+  <p><strong>Definition.</strong> Let $\iota : X \to Y$ be an embedding. That is, $\iota$ is injective and a homeomorphism between $X$ and $\iota [X]$. $Y$ is said to be a <strong>compactification</strong> of $X$ if it is a compact space such that $\overline{\iota [X]} = Y$.</p>
+</blockquote>
+
+<p><strong>Remarks</strong></p>
+
+<ul>
+  <li>
+    <p>Generally, compactification of $X$ is not unique, as $\overline{X}$ may vary depending on the background topology.</p>
+  </li>
+  <li>
+    <p>If $X$ and $Y$ are Hausdorff, then $Y$ is a compact Hausdorff space, hence normal, hence Tychonoff (completely regular). Since it is known that subspaces of Tychonoff spaces are Tychonoff, $X$ is also Tychonoff. Thus, <strong>spaces that can be compactified as Hausdorff spaces are Tychonoff.</strong></p>
+  </li>
+  <li>
+    <p>The converse also holds. That is, <strong>Tychonoff spaces can be compactified as Hausdorff spaces.</strong> This is one of the implications of the Stone-Čech compactification discussed in this post.</p>
+  </li>
+</ul>
+
+<p>For a locally compact Hausdorff space $X$, there exists a one-point compactification space $X^\ast$. (From this fact and the above remark, it follows that locally compact Hausdorff spaces are Tychonoff.) In particular, $X^\ast$ is the “smallest” compactification of $X$.</p>
+
+<p>The Stone-Čech compactification is, in some sense, the opposite concept. The Stone-Čech compactification space $\beta X$ of $X$ is the “largest” compactification of $X$. The precise definition of “largest” is given by the following universal property.</p>
+
+<blockquote>
+  <p><strong>Theorem 1.</strong> If $X$ is Tychonoff, then there exists a unique compact Hausdorff space $\beta X$ and an embedding $\iota: X \to \beta X$ such that the following holds: for any compact Hausdorff space $K$ and any continuous map $f: X \to K$, there exists a unique continuous map $f^\ast: \beta X \to K$ such that $f = f^\ast \circ \iota$.</p>
+
+  <p><img src="/public/stone-cech-1.png" style="width: 100%; max-width: 150px; mix-blend-mode: multiply; margin: 0.5em auto 1.5em auto;" /></p>
+
+  <p>Furthermore, $\beta X = \overline{\iota[X]}$ and hence is a compactification of $X$. This is referred to as the <strong>Stone-Čech compactification</strong>.</p>
+</blockquote>
+
+<p>Here, even without the condition that $X$ is Tychonoff, quite strong conclusions can still be maintained.</p>
+
+<blockquote>
+  <p><strong>Theorem 2.</strong> If $X$ is a general topological space, then there exists a unique compact Hausdorff space $\beta X$ and a continuous function $e : X \to \beta X$ such that the following holds: for any compact Hausdorff space $K$ and any continuous map $f: X \to K$, there exists a unique continuous map $f^\ast: \beta X \to K$ such that $f = f^\ast \circ e$.</p>
+
+  <p><img src="/public/stone-cech-2.png" style="width: 100%; max-width: 150px; mix-blend-mode: multiply; margin: 0.5em auto 1em auto;" /></p>
+
+  <p>Furthermore, $\beta X = \overline{\iota[X]}$.</p>
+</blockquote>
+
+<p>The difference is that $e$ is just a continuous function rather than an embedding. In fact, when $X$ is a general topological space, $e$ may not even be injective, let alone an homoemorphism. In this case, $\beta X$ is not a compactification of $X$ in the strict sense, but for convenience, this post will generally refer to $\beta X$ as the Stone-Čech compactification of $X$.</p>
+
+<p>Unlike one-point compactifications, which are only possible for locally compact spaces, the Stone-Čech compactification is possible for <em>all</em> topological spaces. Consequently, the Stone-Čech compactification can be regarded as a <strong>functor</strong> that maps the category of general topological spaces $\mathbf{Top}$ to the category of compact Hausdorff spaces $\mathbf{CHaus}$. Indeed, the following holds.</p>
+
+<blockquote>
+  <p><strong>Theorem 3.</strong> The forgetful functor $U: \mathbf{CHaus} \to \mathbf{Top}$ has a left adjoint $\beta: \mathbf{Top} \to \mathbf{CHaus}$.</p>
+</blockquote>
+
+<p>Due to the equivalence discussed in a <a href="http://dimenerno.github.io/2025/02/13/three-definitions-of-adjoint/">previous post</a>, this may well be taken as the <em>definition</em> of Stone-Čech compactification.</p>
+
+<p>The proof of Theorem 3 consists of three main steps. First, we define $\beta X$ for a topological space $X$. Second, we show that $\beta X$ satisfies the universal property. Third, we show that the relationship between $X$ and $\beta X$ is functorial, meaning that $\beta$ is a functor. Although Theorems 1, 2, and 3 are distinguished above, the proof below will demonstrate all three theorems together.</p>
+
+<h4 id="proof">Proof.</h4>
+
+<p><strong>1. Defining $\beta X$</strong></p>
+
+<p>Let us define the set $C$ as follows.</p>
+
+\[C = \{ f \mid f : X \to [0, 1] \text{ is continuous } \}\]
+
+<p>We shall give the product topology to $[0, 1]^C$ to form a topological space. $[0, 1]^C$ can be thought of as the space of maps from $C$ to $[0, 1]$. Note that the product of Hausdorff spaces is always Hausdorff, and the product of compact spaces is always compact (Tychonoff’s theorem), so $[0, 1]^C$ is a compact Hausdorff space. Now, let us define $e: X \to [0, 1]^C$ as follows.</p>
+
+\[e: x \mapsto \lambda_x \quad \text{where} \quad \lambda_x : f \mapsto f(x)\]
+
+<p>By the properties of the product topology (indeed, its <a href="https://dimenerno.github.io/2025/04/02/box-v-product">definition</a>), $e$ is a continuous function. In particular, if $X$ is a Tychonoff space, then by the Urysohn lemma and its corollary (the theorems in <a href="https://dimenerno.github.io/2025/07/09/urysohn">this post</a>), $e$ is an embedding.</p>
+
+<p><strong>Let us define $\beta X$ as the closure of $e[X]$ in $[0, 1]^C$.</strong> Since $\beta X$ is a closed subset of a compact space, it is compact, and since it is a subspace of a Hausdorff space, it is Hausdorff. Therefore, $\beta X$ is compact Hausdorff. In particular, due to the remark in the previous paragraph, if $X$ is Tychonoff, then $\beta X$ is a compactification of $X$.</p>
+
+<h4 id="2-beta-x-satisfies-the-universal-property">2. $\beta X$ satisfies the universal property</h4>
+
+<p>Now let us show that $\beta X$ satisfies the universal property. First, we consider the case when $K = [0, 1]$.</p>
+
+<p>Let us assume we are given a continuous map $f: X \to [0, 1]$. We define $f^\ast : \beta X \to [0, 1]$ as follows.</p>
+
+\[f^\ast : \lambda \mapsto \lambda (f)\]
+
+<p>That is, for the projection map $\pi_f: [0, 1]^C \to [0, 1]$ that maps $(x_g)_{g \in C}$ to $x_f$, we have $f^\ast = \pi_f \rvert_{\beta X}$. Since $\pi_f$ is continuous, $f^\ast$ is continuous. Furthermore, for any $x \in X$,</p>
+
+\[(f^\ast \circ e)(x) = f^\ast (\lambda_x) = \lambda_x(f) = f(x)\]
+
+<p>Thus, $f^\ast$ is the map required by the universal property.</p>
+
+<p>For general $K$ compact Hausdorff and $f: X \to K$ continuous, we observe that $K$ is Tychonoff, and hence can be embedded into $[0, 1]^J$ for some index set $J$. It then follows that without loss of generality we may only consider cases where $K = [0, 1]^J$ and $f: X \to [0, 1]^J$. In such cases, we let $f^\ast$ be:</p>
+
+\[f^\ast : \lambda \mapsto (\lambda (\pi_\alpha f))_{\alpha \in J}\]
+
+<p>It follows from the $K = [0, 1]$ case that $f^\ast$ is continuous, and satisfies the universal property. Therefore, $\beta X$ is the Stone-Čech compactification of $X$.</p>
+
+<h4 id="3-beta-is-a-functor">3. $\beta$ is a functor</h4>
+
+<p>Finally, we need to show that $\beta$ is a functor. That is, we need to show that for any topological spaces $X, Y$ and continuous map $\psi : X \to Y$, one can define $\beta \psi$ such that the following commutative diagram holds.</p>
+
+<p><img src="/public/stone-cech-3.png" style="width: 100%; max-width: 150px; mix-blend-mode: multiply; margin: 0.5em auto 1em auto;" /></p>
+
+<p>Let us define $\beta \psi$ as follows. For any $\lambda \in \beta X$,</p>
+
+\[\beta \psi : \lambda \mapsto (g \mapsto \lambda(g \circ \psi) )_{g \in C_Y}\]
+
+<p>where $C_Y$ is the collection of continuous functions $g : Y \to [0, 1]$. (Exercise: Verify that the above definition is well-defined by checking the domains and codomains of each function.) The commutativity of the diagram reduces to the following equation.</p>
+
+\[\beta \psi(\lambda_x) = \lambda_{\psi(x)}\]
+
+<p>Expanding the left-hand side according to the definition, we see that the equation indeed holds.</p>
+
+\[\begin{align*}
+\beta \psi(\lambda_x) &amp;= (g \mapsto \lambda_x(g\circ \psi))_{g \in C_Y} \\
+&amp;= (g \mapsto (g \circ \psi)(x))_{g \in C_Y} \\
+&amp;= (g \mapsto g(\psi(x)))_{g \in C_Y} \\
+&amp;= \lambda_{\psi(x)}
+\end{align*}\]
+
+<p>Thus, $\beta : \mathbf{Top} \to \mathbf{CHaus}$ is a functor, and in particular, it is the left adjoint to $U: \mathbf{CHaus} \to \mathbf{Top}$. It follows that for any $X$, the pair $(e, \beta X)$ that satisfies the universal condition is the initial object in the comma category $(A \Rightarrow U)$, which implies uniqueness up to isomorphism. (For further details, refer to <a href="http://dimenerno.github.io/2025/02/13/three-definitions-of-adjoint">this post</a>) ■</p>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="ko" style="display: none">
+      <h1 class="post-title">
+        <a href="/2025/07/09/urysohn"> 우리손 보조정리와 우리손 거리화 정리 </a>
+      </h1>
+    <span class="post-date">
+      09 Jul 2025
+      <a class="pdf-export" href="/2025/07/09/urysohn?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/수학/'">
+        수학
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/위상수학/'">
+        위상수학
+      </div>
+      
+    </div>
+     <h2 id="우리손-보조정리">우리손 보조정리</h2>
+
+<blockquote>
+  <p><strong>우리손 보조정리<sub>Urysohn Lemma</sub>.</strong> $X$가 정규<sub>normal</sub> 공간이라고 하자. $A, B$가 서로소인 $X$의 닫힌집합일 때, 어떤 연속함수 $f: X \to [0, 1]$이 존재하여 $f[A] = \lbrace  0 \rbrace$, $f[B] = \lbrace 1 \rbrace$이다.</p>
+
+  <p><img src="/public/urysohn-1.png" style="width: 100%; max-width: 320px; mix-blend-mode: multiply; margin: 2em auto 1em auto;" /></p>
+</blockquote>
+
+<p>정규성을 비롯한 분리 공리는 <em>해당 공간에서</em> 점과 닫힌집합을 분리한다. 우리손 보조정리의 의의는, 정규성 분리 공리의 경우 두 닫힌집합은 <em>좋은 공간에서도</em> 분리 가능하다는 것이다. 구체적으로, 정규공간을 적절한 연속함수로 사상시켰을 때 두 닫힌집합은 $[0, 1]$에서 분리 가능하다. 그리고 $[0, 1]$의 여러 좋은 성질은 — 콤팩트 하우스도르프 거리 공간일 뿐 아니라 우리에게 굉장히 익숙한 공간이라 논증하기도 쉽다 — 우리손 보조정리의 굉장한 잠재력을 암시한다.</p>
+
+<h4 id="증명">증명</h4>
+
+<p>$Q = [0, 1] \cap \mathbb{Q}$라고 하자 (사실 $[0, 1]$의 가산 조밀 집합이기만 하면 된다). $Q$가 가산이므로 $Q$의 원소를 열거<sub>enumerate</sub>하는 방법이 존재한다. 일례로 분모-분자의 사전식 열거 $\prec$를 고려하자.</p>
+
+\[0 \prec 1 \prec 1/2 \prec 1/3 \prec 2/3 \prec 1/4 \prec 1/5 \prec 2/5 \prec \cdots\]
+
+<p>이제 다음과 같이 $\lbrace  U_q \rbrace _{q \in Q}$를 정의하자. 먼저 $U_1 = X \setminus B$이다 ($B$가 닫힌집합이므로 $U_1$은 열린집합이다). 정규성에 의해 $A \subset U_0$이면서 $\overline{U_0} \subset U_1$인 $U_0$가 존재한다. 나머지 $U_q$는 열거 순서에 따라 다음과 같이 정의한다. $p \prec q$인 임의의 $p$에 대해,</p>
+
+<ul>
+  <li>$p &lt; q \implies \overline{U_p} \subset U_q$</li>
+  <li>$q &lt; p \implies \overline{U_q} \subset U_p$</li>
+</ul>
+
+<p>정규성에 의해 위 조건을 만족하며 $\lbrace  U_q \rbrace _{q \in Q}$를 완전히 정의할 수 있다.</p>
+
+<p><img src="/public/urysohn-2.png" style="width: 100%; max-width: 400px; mix-blend-mode: multiply; margin: 2em auto 1em auto;" /></p>
+
+<p>이제 다음과 같이 함수 $f: X \to [0, 1]$을 정의하자.</p>
+
+\[f(x) = \begin{cases}
+\sup_{&lt;}\{q \in Q : x \notin U_q \} &amp; x \notin U_0 \\
+0 &amp; x \in U_0
+\end{cases}\]
+
+<p>$\sup_&lt;$라는 표기는 $\prec$가 아닌 $&lt;$에 대해 상한을 취함을 의미한다. 정의로부터 $f[A] = 0, f[B] = 1$가 따라 나온다.</p>
+
+<p>이제 $f$가 연속임을 보이면 정리가 증명된다. $\lbrace  B_\epsilon(q) \cap [0, 1] : q \in Q, \epsilon \in \mathbb{Q}_{&gt;0} \rbrace $가 $[0, 1]$의 위상 기저이므로, 임의의 $q \in Q$와 특정 상한보다 작은 양의 유리수 $\epsilon$에 대해 $S_{q, \epsilon} = f^{-1}(B_\epsilon(q) \cap [0, 1])$가 열린집합임을 보이면 충분하다.</p>
+
+<ul>
+  <li>$0 &lt; q &lt; 1$인 경우, $S_{q, \epsilon} = (X \setminus \overline{U_{q-\epsilon}}) \cap U_{q + \epsilon}$이므로 열린집합이다.</li>
+  <li>$q = 0$인 경우, $S_{0, \epsilon} = U_\epsilon$이므로 열린집합이다.</li>
+  <li>$q = 1$인 경우, $S_{1, \epsilon} = X \setminus \overline{U_{1 - \epsilon}}$이므로 열린집합이다.</li>
+</ul>
+
+<p>따라서 $f$는 연속이다. ■</p>
+
+<h4 id="고찰">고찰</h4>
+
+<ul>
+  <li>
+    <p>우리손 보조정리의 역은 자명히 성립한다. 즉, 임의의 닫힌집합 $A, B \subset X$에 대해 어떤 연속인 $f: X \to [0, 1]$가 $A, B$를 분리한다면, $U = f^{-1}[0, 1/2)$, $V = f^{-1}(1/2, 1]$는 $A, B$를 분리하는 서로소 열린집합이므로 $X$는 정규이다. 간단히 말해, <strong>정규공간에서는 우리손 분리가능성과 분리 공리가 동치이다.</strong></p>
+  </li>
+  <li>
+    <p>정칙<sub>regular</sub> 공간에서는 이가 성립하지 않는다. 즉, 정칙 공간 $X$에서 임의의 닫힌집합 $F$와 점 $a$가 주어졌을 때, $f(a) = 0$, $f[F] = \lbrace 1 \rbrace$을 만족하는 연속인 $f: X \to [0, 1]$이 언제나 존재하는 것은 아니다. 우리손 분리가능한 정칙 공간을 <strong>티호노프<sub>Tychonoff</sub> 공간</strong> 또는 <strong>완전 정칙<sub>completely regular</sub> 공간</strong>이라고 하며, 정칙보다 엄격히 강한 조건이다.</p>
+  </li>
+  <li>
+    <p>우리손 보조정리의 증명이 정칙 공간에 대해 유효하지 않은 이유는 $p &lt; q \implies \overline{U_p} \subset U_q$를 만족하는 $\lbrace U_q \rbrace $를 구성할 때 정규 공리가 필요하기 때문이다.</p>
+  </li>
+</ul>
+
+<h2 id="우리손-거리화-정리">우리손 거리화 정리</h2>
+
+<p>우리손 보조정리의 응용으로서, 우리손 거리화 정리를 증명하자.</p>
+
+<blockquote>
+  <p><strong>우리손 거리화 정리<sub>Urysohn metrisation theorem</sub>.</strong> 2차 가산인 정규 공간은 거리화 가능하다.</p>
+</blockquote>
+
+<p>그런데 2차 가산인 정칙 공간은 정규 공간임이 알려져 있으므로 위 정리의 진술은 “2차 가산인 정칙 공간은 거리화 가능하다”와 같이 자연스럽게 강화할 수 있다.</p>
+
+<p>따라서 공간들 간의 시사 관계는 다음과 같다. <strong>화살표의 길이가 길수록 요구되는 조건이 강해진다.</strong> $T_2 \to T_4$는 $T_3 \to T_4$보다 엄격히 어려운 시사 관계이며, 이것은 전자에서 요구되는 콤팩트성이 후자에서 요구되는 린델뢰프보다 엄격히 강한 조건인 데에서 드러난다. 마찬가지로 $T_3 \to \mathrm{Met}$는 $T_3 \to T_4$보다 엄격히 어려운 시사 관계이며, 전자에서 요구되는 2차 가산성은 후자에서 요구되는 린델뢰프보다 엄격히 강한 조건이다. 그러나 $T_2 \to T_4$와 $T_3 \to \mathrm{Met}$는 어느 한쪽이 엄격히 어려운 시사 관계가 아니다 (두 화살표의 길이는 엇비슷하다). 이것은 콤팩트성과 2차 가산성이 일반적으로 서로를 시사하지 않는다는 점에서 드러난다.</p>
+
+<p><img src="/public/urysohn-3.png" style="width: 100%; max-width: 240px; mix-blend-mode: multiply; margin: 2em auto 1em auto;" /></p>
+
+<h4 id="증명-1">증명</h4>
+
+<p>$X$가 2차 가산인 정규 공간이라고 하자. 다음의 보조정리를 증명한다.</p>
+
+<blockquote>
+  <p><strong>보조정리.</strong> $X$를 $[0, 1]$에 사상시키는 연속함수의 가산족 $\mathcal{F}$가 존재하여, 임의의 $x_0 \in X$와 그 근방 $U$에 대해, $f(x_0) &gt; 0$이고 $f[X \setminus U] = \lbrace  0 \rbrace $인 $f \in \mathcal{F}$가 존재한다.</p>
+</blockquote>
+
+<p>$x_0$와 $U$가 주어졌을 때 그러한 $f$가 존재함은 우리손 보조정리로부터 알 수 있다. 우리가 해야할 일은 이를 가산 함수족으로 줄이는 것이다. $\mathcal{B} = \lbrace  B_n \rbrace $이 $X$의 가산인 위상기저라고 하자. $B_m \subset B_n$일 때, 우리손 보조정리로부터 $f_{nm}: X \to [0, 1]$을 다음을 만족하는 연속함수로 정의하자.</p>
+
+<ul>
+  <li>$f_{nm}[\overline{B_m}] = 1$</li>
+  <li>$f_{nm}[X \setminus B_n] = 0$</li>
+</ul>
+
+<p>$\mathcal{F} = \lbrace  f_{nm} \rbrace $으로 정의하자. 임의의 $x_0$와 그 근방 $U$가 주어졌을 때, 위상기저의 정의에 의해 $x_0 \in B_n \subset U$인 $B_n$이 존재한다. 또한 정규성에 의해 $x \in \overline{V} \subset B_n$인 열린집합 $V$가 존재한다. 다시 위상기저의 정의에 의해 $x \in B_m \subset V$인 $B_m$이 존재한다. 이때 $f_{nm} \in \mathcal{F}$가 보조정리의 조건을 만족하는 함수이다. □</p>
+
+<p>이제 본 정리를 증명하자. 아이디어는 $X$를 $[0, 1]^\omega$에 임베딩하는 것이다. $[0, 1]^\omega$에 곱 위상이 주어지면 거리 공간임이 알려져 있으므로 $X$는 거리 공간의 부분공간과 동형인 공간으로서 거리화 가능함이 보여진다.</p>
+
+<p>$\mathcal{F} = \lbrace  f_n \mid n \in \omega \rbrace $가 보조정리로서 주어지는 가산 함수족이라고 하자. 다음과 같이 $F: X \to [0, 1]^\omega$를 정의한다.</p>
+
+\[F: x \mapsto (f_1(x), f_2(x), f_3(x), \dots)\]
+
+<p>$F$가 임베딩을 보이자. 즉, $F$가 연속이고, 단사이며, 정의역과 치역의 동형사상임을 보여야 한다.</p>
+
+<p>각 $f_n$은 연속이므로 곱 위상의 성질(<a href="https://dimenerno.github.io/2025/04/02/box-v-product">정의이기도 하다</a>)에 의해 $F$는 연속이다. $F$가 단사임은 $X$가 하우스도르프라는 사실에서 따라 나온다. 따라서 다음을 보이면 충분하다.</p>
+
+<blockquote>
+  <p>$U \subset X$가 열린집합일 때, $F[U]$는 $\mathrm{im} F$에서 열린집합이다.</p>
+</blockquote>
+
+<p>임의의 $y_0 \in F[U]$에 대해 $y_0 \in V \subset F[U]$이며 $\mathrm{im} F$에서 열린 $V$가 존재함을 보이자. $F[U]$의 정의에 의해 어떤 $x_0 \in X$가 존재하여 $F(x_0) = y_0$이다. $x_0$와 $U$에 대해 보조정리를 만족하는 함수가 $f_n \in \mathcal{F}$라고 하자. $f_n(x_0) = 1$이므로 $(y_0)_n = 1$이다. 따라서 $W = \pi_n^{-1}(0, 1] \subset [0, 1]^\omega$와 같이 정의하면 $W$는 $y_0$를 원소로 가지는 $[0, 1]^\omega$에서 열린집합이다.</p>
+
+<p>$W \cap \mathrm{im} F \subset F[U]$임을 보이자. 임의의 $w \in W$는 $F(x_1) = w$와 같이 쓸 수 있다. 추가로 $w \in \mathrm{im} F$라면 $f_n(x_1) = 1$이다. 그런데 $f_n$은 $U$ 외부에서는 $0$이므로, $x_1 \in U$이다. 따라서 $w \in F[U]$이다. 따라서 $W \cap \mathrm{im} F$는 $F[U]$에 포함되며 $y_0$를 원소로 가지는 $\mathrm{im} F$의 열린집합이다. 따라서 $F[U]$는 $\mathrm{im} F$에서 열린집합이다. ■</p>
+
+<h4 id="고찰-1">고찰</h4>
+
+<ul>
+  <li>
+    <p>우리손 거리화 정리는 <strong>나가타-스미로느프 거리화 정리<sub>Nagata-Smirnov metrisation theorem</sub></strong>로 강화할 수 있다. 진술은 다음과 같다.</p>
+
+    <blockquote>
+      <p>$X$가 거리화 가능할 필요충분조건은 $X$가 정칙이며 가산-국소적으로 유한한<sub>countably locally finite</sub> 위상기저를 가지는 공간인 것이다.</p>
+    </blockquote>
+
+    <p>위상공간 $X$의 부분집합들로 이루어진 집합족 $\mathcal{A}$가 <strong>국소적으로 유한</strong>하다는 것은, 임의의 $x \in X$에 대해 어떤 근방 $U$가 존재하여 $U$가 $\mathcal{A}$의 오직 유한한 개수의 집합과만 교집합을 가진다는 것이다. 위상기저 $\mathcal{B}$가 <strong>가산-국소적으로 유한</strong>하다는 것은, 각각의 $\mathcal{B}_n$이 국소적으로 유한이도록 $\mathcal{B} = \bigcup_{n \in \omega}\mathcal{B}_n$와 같이 적을 수 있다는 것이다.</p>
+  </li>
+  <li>
+    <p>우리손 거리화 정리의 증명을 살짝 변형하면 다음 사실을 발견할 수 있다.</p>
+
+    <blockquote>
+      <p><strong>정리.</strong> $T_1$ 공간인 $X$에 대해, $\lbrace f_{\alpha} \rbrace _{\alpha \in J} $가 다음 조건을 만족하는 연속함수 $f_\alpha : X \to [0, 1]$의 모임이라고 하자: 임의의 $x_0 \in X$와 근방 $U$에 대해, 어떤 $\alpha \in J$가 존재하여 $f_\alpha(x_0) = 1$이고 $f_\alpha[X \setminus U] = \lbrace  0 \rbrace $이다. 이때, $F(x) = (f_\alpha(x))_{\alpha \in J}$는 $X$를 $[0, 1]^J$로 임베딩하는 사상이다.</p>
+    </blockquote>
+
+    <p>$T_1$ 조건을 생략하면 $F$는 단사가 아닐 수 있음을 확인하라. 위 정리는 스톤-체흐 콤팩트화<sub>Stone-Čech compactification</sub>를 증명하는 데 사용된다.</p>
+  </li>
+</ul>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="en" style="display: none">
+      <h1 class="post-title">
         <a href="/2025/07/09/urysohn/en"> The Urysohn Lemma and Urysohn Metrisation Theorem </a>
       </h1>
     <span class="post-date">
@@ -1992,188 +2283,6 @@ so hört man zum Beispiel das Scheppern eines nicht genug befestigten Wandspiege
 <blockquote>
   <p>Psychoanalytically, <strong>Perversion</strong> is a manifestation of subconscious positivity while <strong>hysteria</strong> is a manifestation of subconscious negativity. <strong>Positivity</strong> encompasses concepts such as freedom, laissez-faire, liveliness, and activity, while <strong>negativity</strong> encompasses concepts such as repression, constraint, prohibition, and passivity. In this lecture, Žižek appears to subsume “soft fascism” — the pathological fusion of ideology and capitalism, — artificial intelligence, and the rise of Shamelessness under the category of perversion, namely the uncontrolled manifestation of positivity.</p>
 </blockquote>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="ko" style="display: none">
-      <h1 class="post-title">
-        <a href="/2025/06/02/notes-on-continuity"> 왜 연속함수의 위상적 정의는 “반대”인가? </a>
-      </h1>
-    <span class="post-date">
-      02 Jun 2025
-      <a class="pdf-export" href="/2025/06/02/notes-on-continuity?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/논리학/'">
-        논리학
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/위상수학/'">
-        위상수학
-      </div>
-      
-    </div>
-     <blockquote>
-  <p><strong>정의.</strong> 두 위상공간 $X, Y$에 대해 사상 $f: X \to Y$가 <strong>연속</strong>이라는 것은, $V \subseteq Y$가 열린 집합이라면 $f^{-1}[V] \subseteq X$ 또한 열린 집합이라는 것이다.</p>
-</blockquote>
-
-<p>위상수학을 처음 수강하는 학생들은 위 정의에서 혼란을 겪는다. 직관적으로는 “$U \subseteq X$가 열린 집합이라면 $f[U] \subseteq V$ 또한 열린 집합인 사상”이라는 정의가 자연스러운데, 실제 정의는 이와 반대이기 때문이다. 이러한 직관의 “근거”는 대충 다음과 같을 것이다.</p>
-
-<h3 id="1-엡실론-델타-논법">1. 엡실론-델타 논법</h3>
-
-<p>엡실론-델타 논법에 따르면 $f: X \to Y$가 연속이라는 것은 다음과 같다.</p>
-
-\[\forall \epsilon &gt; 0 \; \exists \delta &gt; 0 : |x - y| &lt; \delta \rightarrow |f(x) - f(y)| &lt; \epsilon\]
-
-<p>위 논리식을 보면 조건부에 $x, y \in X$가 있고 결론부에 $f(x), f(y) \in Y$가 있다. 따라서 연속함수의 위상적 정의 또한 조건부에 $U \subseteq X$가 있고 결론부에 $f[U] \subseteq Y$가 있는 것이 자연스러워 보인다.</p>
-
-<h3 id="2-열린-집합에-대한-직관">2. 열린 집합에 대한 직관</h3>
-
-<p>처음 위상수학을 배울 때, 열린 집합을 “서로 가까운 점들의 모임”으로 생각하곤 한다. 즉, $U$가 열린 집합이라는 것은 $x, y \in U$라면 $x, y$가 “가깝다”는 것이다. 그렇다면 연속함수는 “가까운 점들을 가까운 점들로 사상시키는 함수”이므로, 열린 집합을 열린 집합으로 사상시키는 함수로 정의하는 것이 자연스러워 보인다.</p>
-
-<div style="margin: 2.5em 0;">
-</div>
-
-<p><strong>그러나 위 두 “근거”는 매우 잘못되었다.</strong></p>
-
-<div style="margin: 2.5em 0;">
-</div>
-
-<h3 id="3-엡실론-델타-논법-근거가-잘못된-이유">3. “엡실론-델타 논법” 근거가 잘못된 이유</h3>
-
-<p>$\rightarrow$만을 기준으로 왼쪽이 조건부, 오른쪽이 결론부로 판단하는 것은 오해를 낳기 딱 좋다. 왜냐하면 여기서는 양화사 또한 고려해야 하기 때문이다. 엡실론-델타 논법의 양화사 부분을 언어적으로 읽으면 “임의의 양수 $\epsilon$에 대해, 어떤 양수 $\delta$가 존재한다” 이다. 다른 말로 하자면, U$\epsilon$이 양수<em>라면</em>, 어떤 양수 $\delta$가 존재한다” 이다.</p>
-
-<p>그리고 $\epsilon$과 유관한 공간은 $X$가 아닌 $Y$이다. <u>즉, $\epsilon$에 대한 서술, 그리고 그에 부수되는 $Y$에 대한 서술이 해당 논리식에서 가장 일차적인 조건부인 것이다.</u> 따라서 위상적 정의에서 $V \subseteq Y$가 조건부에 있는 것은 이상한 일이 아니다.</p>
-
-<h3 id="4-열린-집합에-대한-직관-근거가-잘못된-이유">4. “열린 집합에 대한 직관” 근거가 잘못된 이유</h3>
-
-<p>편의를 위해 $x$와 $y$가 “가깝다”는 것을 $x \sim y$로 표기하자. “열린 집합에 대한 직관” 근거는 다음의 잘못된 직관에 기반한다.</p>
-
-<blockquote>
-  <p><strong>열린 집합에 대한 잘못된 직관.</strong> $x \in U$에 대해, $y \in U$라면 $x \sim y$이다.</p>
-</blockquote>
-
-<p>이는 다음과 같이 수정해야 한다.</p>
-
-<blockquote>
-  <p><strong>열린 집합에 대한 올바른 직관.</strong> $x \in U$에 대해, $x \sim y$라면 $y \in U$이다.</p>
-</blockquote>
-
-<p>조금만 생각해 보면 이는 당연하다. 일례로 실수 전체의 집합 $\mathbb{R}$은 열린 집합이다. 그렇다면 임의의 두 실수는 언제나 “가까운” 것인가? 그건 말도 안 된다. 반대 경우를 보면, $\lbrace  0 \rbrace $은 열린 집합이 아니지만 $x, y \in \lbrace  0 \rbrace $일 때 $x = y$이므로 $x$와 $y$는 최대한으로 “가깝다”. 따라서 “잘못된 직관”에 따르면 $\lbrace  0 \rbrace $은 열린 집합이다.</p>
-
-<p>반면 “올바른 직관”으로 보면 $\mathbb{R}$은 열린 집합이고 $\lbrace  0 \rbrace $은 열린 집합이 아닌 것이 분명하게 드러난다. $x \in \mathbb{R}$일 때, $x$와 “가까운” 실수 $y$는 자명하게 $\mathbb{R}$에 포함된다. 한편 $\lbrace  0 \rbrace $은 $0$의 “바로 곁”에 있는 실수들을 포함하고 있지 않으므로 열린 집합이 아니다.</p>
-
-<p>또한 “올바른 직관”으로 보면 연속함수의 위상적 정의가 “뒤집혀야” 하는 이유 또한 분명하다. 먼저 연속함수는 다음과 같이 직관적으로 이해할 수 있다.</p>
-
-<blockquote>
-  <p><strong>연속함수에 대한 올바른 직관.</strong> $x \sim y$라면 $f(x) \sim f(y)$이다.</p>
-</blockquote>
-
-<p>이제 위의 “직관”과 연속함수의 위상적 정의가 동치임을 보이자.</p>
-
-<h4 id="직관적-정의--위상적-정의">직관적 정의 =&gt; 위상적 정의</h4>
-
-<p>$f$가 “직관적으로 연속”일 때, 열린 집합 $V$에 대해 $U = f^{-1}[V]$가 열린 집합임을 보이자. $x \in U$, $x \sim y$라고 하자. $f$가 연속이므로 $f(x) \sim f(y)$이다. 그리고 $V$가 열린 집합이며 $f(x) \in V$이므로 $f(y) \in V$이다. 따라서 $y \in U$이다. □</p>
-
-<h4 id="위상적-정의--직관적-정의">위상적 정의 =&gt; 직관적 정의</h4>
-
-<p>$f$가 “위상적으로 연속”일 때, $x \sim y$라면 $f(x) \sim f(y)$임을 보이자. $V$가 $f(x)$와 “가까운” 점들만을 포함하는 집합이라고 하자. $V$는 열린 집합이다. 왜냐하면 $z \in V$이고 $z \sim w$일 때, $V$의 정의에 의해 $f(x) \sim z$이므로 ~추이성에 의해~ $f(x) \sim w$, 즉 $w \in V$이기 때문이다. 그리고 $U = f^{-1}[V]$가 $x$를 포함하는 열린 집합이므로 $y \in U$이다. 따라서 $f(y) \in V$, 즉 $f(x) \sim f(y)$이다. ■</p>
-
-<p>물론 위의 논의는 엄밀하게 정의되지 않은 관계 $\sim$을 사용하기 때문에 조금 석연찮기는 하다. 그러나 필자는 $\sim$을 사용하여 열린 집합과 연속성을 이해하는 것이 위상수학을 처음 공부하는 데 있어 유용한 길잡이가 되어준다고 생각한다. 덧붙이자면, 비표준 해석학을 사용하면 $x \sim y$를 $|x - y| = \epsilon$으로 엄밀하게 정의할 수 있다. 이에 관해서는 나중에 기회가 되면 이야기해 보겠다.</p>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="en" style="display: none">
-      <h1 class="post-title">
-        <a href="/2025/06/02/notes-on-continuity/en"> Why is Continuity in Topology defined 'Backwards'? </a>
-      </h1>
-    <span class="post-date">
-      02 Jun 2025
-      <a class="pdf-export" href="/2025/06/02/notes-on-continuity/en?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/logic/'">
-        Logic
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/topology/'">
-        Topology
-      </div>
-      
-    </div>
-     <blockquote>
-  <p><strong>Definition.</strong> A mapping $f: X \to Y$ is said to be <strong>continuous</strong> if for any open set $V \subseteq Y$, the preimage $f^{-1}[V] \subseteq X$ is also an open set.</p>
-</blockquote>
-
-<p>Students learning topology for the first time often experience confusion with this definition. Intuitively, it seems more natural to define continuity as “if $U \subseteq X$ is open, then $f[U] \subseteq V$ is also open,” but the actual definition is the inverse. The reasoning behind this intuition might roughly be as follows.</p>
-
-<h3 id="1-epsilon-delta-definition">1. Epsilon-Delta Definition</h3>
-
-<p>According to the epsilon-delta definition, a function $f: X \to Y$ is continuous if the following holds:</p>
-
-\[\forall \epsilon &gt; 0 \; \exists \delta &gt; 0 : |x - y| &lt; \delta \rightarrow |f(x) - f(y)| &lt; \epsilon\]
-
-<p>Here the antecedent contains $x, y \in X$, and the consequent contains $f(x), f(y) \in Y$. Therefore, it seems natural for the topological definition of continuity to also have $U \subseteq X$ in the antecedent and $f[U] \subseteq Y$ in the consequent.</p>
-
-<h3 id="2-intuition-about-open-sets">2. Intuition about Open Sets</h3>
-
-<p>When first learning topology, one often thinks of an open set as a “collection of points that are close to each other.” That is, if $U$ is an open set, then $x, y \in U$ implies that $x$ and $y$ are “close.” Thus, if continuous function are those that map “close points” to “close points,” it seems natural to require that they map open sets to open sets.</p>
-
-<div style="margin: 2.5em 0;">
-</div>
-
-<p><strong>However, both of these reasonings are fundamentally flawed.</strong></p>
-
-<div style="margin: 2.5em 0;">
-</div>
-
-<h3 id="3-why-the-reasoning-behind-epsilon-delta-definition-is-incorrect">3. Why the Reasoning behind “Epsilon-Delta Definition” is Incorrect</h3>
-
-<p>Judging the antecedent and consequent based solely on $\rightarrow$ can easily lead to misunderstandings. One must also consider the quantifiers. The quantifiers of the epsilon-delta definition can be read linguistically as “for any positive $\epsilon$, there exists some positive $\delta$ such that…” In other words, “if $\epsilon$ is a positive number, then there exists some positive $\delta$ such that…”</p>
-
-<p><em>Here we see that the “true” antecedent regards $\epsilon$\, not $\delta$.</em> And indeed, the space related to $\epsilon$ is not $X$, but $Y$. Therefore, it is only natural that $V \subseteq Y$ appears in the antecedent of the topological definition.</p>
-
-<h3 id="4-why-the-reasoning-behind-intuition-about-open-sets-is-incorrect">4. Why the Reasoning behind “Intuition about Open Sets” is Incorrect</h3>
-
-<p>For convenience, let us denote that $x$ and $y$ are “close” as $x \sim y$. The said reasoning is based on the following <strong>incorrect</strong> intuition.</p>
-
-<blockquote>
-  <p><strong>Incorrect Intuition about Open Sets.</strong> If $x \in U$ and $y \in U$, then $x \sim y$.</p>
-</blockquote>
-
-<p><strong>This should be corrected as follows:</strong></p>
-
-<blockquote>
-  <p><strong>Correct Intuition about Open Sets.</strong> If $x \in U$ and $x \sim y$, then $y \in U$.</p>
-</blockquote>
-
-<p>A little thought reveals that this is quite trivial. For example, the set of all real numbers $\mathbb{R}$ is an open set. But surely, that does not mean that two arbitrary real numbers are always “close”. Conversely, the set $\lbrace  0 \rbrace $ is not an open set, but when $x, y \in \lbrace  0 \rbrace $, we have $x = y$, so $x$ and $y$ are as “close” as possible. Thus, according to the “incorrect intuition,” $\lbrace 0 \rbrace $ should be an open set.</p>
-
-<p>On the other hand, with the “correct intuition,” it is evident that $\mathbb{R}$ is an open set while $\lbrace  0 \rbrace $ is not. When $x \in \mathbb{R}$, the real number $y$ that is “close” to $x$ is trivially included in $\mathbb{R}$. Meanwhile, $\lbrace  0 \rbrace $ does not include the real numbers that are “not equal to, but in the neighbourhood of” $0$, so it is not an open set.</p>
-
-<p>Furthermore, with the “correct intuition,” the reason why the topological definition of continuous functions should be “backwards” also becomes clear. Let us first note that the following intuition about continuity are indeed correct.</p>
-
-<blockquote>
-  <p><strong>Correct Intuition about Continuous Functions.</strong> If $x \sim y$, then $f(x) \sim f(y)$.</p>
-</blockquote>
-
-<p>Now let us show that this intuitive deifinition of continuity is equivalent to the topological definition of continuity.</p>
-
-<h4 id="intuitive-definition--topological-definition">Intuitive Definition =&gt; Topological Definition</h4>
-
-<p>Let $f$ be “intuitively continuous”. We need to show that for an open set $V$, the preimage $U = f^{-1}[V]$ is an open set. Let $x \in U$ and assume $x \sim y$. Since $f$ is continuous, we have $f(x) \sim f(y)$. Moreover, since $V$ is an open set and $f(x) \in V$, it follows that $f(y) \in V$. Therefore, $y \in U$. □</p>
-
-<h4 id="topological-definition--intuitive-definition">Topological Definition =&gt; Intuitive Definition</h4>
-
-<p>Let $f$ be “topologically continuous”. We need to show that if $x \sim y$, then $f(x) \sim f(y)$. Let $V$ be a set that contains only points “close” to $f(x)$. Since $V$ is an open set, if $z \in V$ and $z \sim w$, then by the definition of $V$, we have $f(x) \sim z$, <em>which implies by transitivity of $\sim$</em> that $f(x) \sim w$, hence $w \in V$. Furthermore, since $U = f^{-1}[V]$ is an open set containing $x$, it follows that $y \in U$. Therefore, $f(y) \in V$, which means $f(x) \sim f(y)$. ■</p>
-
-<p>Of course, the above discussion uses the somewhat dubious relation $\sim$, which is not rigorously defined. This may have caused some to feel uneasy in invoking the “transitivity of $\sim$”. However, I think using $\sim$ to understand open sets and continuity serves as a helpful intuition for those studying topology for the first time. Additionally, using non-standard analysis, one can rigorously define $x \sim y$ as $|x - y| = \epsilon$ — but that is a story for another time.</p>
 
   </div>
   <div style="margin-bottom: 6em"></div>

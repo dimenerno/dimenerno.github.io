@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+  <link href="http://gmpg.org/xfn/11" rel="profile" />
+  <script>
+    (function () {
+      var lang = "en";
+      try { lang = localStorage.getItem("lang") || "en"; } catch (e) {}
+      document.documentElement.setAttribute("data-lang", lang === "ko" ? "ko" : "en");
+    })();
+  </script>
+  
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1"
+  />
+
+  
+  
+  <title data-title-ko="Tractatus, Proposition 3 · 디멘의 블로그" data-title-en="Tractatus, Proposition 3 · Jeongdam&#39;s Blog">Tractatus, Proposition 3 · Jeongdam&#39;s Blog</title>
+
+  <style>
+    .answer {
+      display: none;
+      margin-top: 10px;
+      color: var(--text);
+    }
+  </style>
+
+<style>
+  .lang-toggle-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    margin-right: 0.5em;
+  }
+
+  .lang-label {
+    font-size: 0.9em;
+    line-height: 1;
+  }
+
+  .switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+  }
+
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--border-strong);
+    transition: 0.4s;
+    border-radius: 24px;
+  }
+
+  .slider::before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+  }
+
+  .switch input:checked + .slider {
+    background-color: var(--text);
+  }
+
+  .switch input:checked + .slider::before {
+    transform: translateX(20px);
+  }
+
+  .lang-ko, .lang-en {
+  transition: opacity 0.3s ease;
+}
+</style>
+
+  <script>
+    function toggleAnswer(id) {
+      const answer = document.getElementById("answer" + id);
+      if (answer.style.display === "none" || answer.style.display === "") {
+        answer.style.display = "block";
+      } else {
+        answer.style.display = "none";
+      }
+    }
+  </script>
+
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [
+          ["$", "$"],
+          ["\\(", "\\)"],
+        ],
+        macros: {
+          // MathJax 4 draws \models as the tiny U+22A7; render it as the full-size ⊨ like LaTeX does
+          models: "\\vDash",
+        },
+      },
+      output: {
+        font: "mathjax-tex", // classic TeX font from MathJax 3 (the v4 default draws a small \vDash)
+        displayOverflow: "linebreak", // break long display equations to fit the column
+        linebreaks: { inline: true, width: "100%" }, // let inline math wrap with the text
+      },
+      svg: {
+        fontCache: "global",
+        // English (CMU Serif) pages use 1.0; Korean (Eulyoo1945) keeps 0.9
+        scale: document.documentElement.getAttribute("data-lang") === "en" ? 1.0 : 0.9,
+      },
+    };
+  </script>
+  <script
+    type="text/javascript"
+    id="MathJax-script"
+    async
+    src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-svg-nofont.js"
+  ></script>
+
+  
+  <link rel="canonical" href="/2026/12/30/tractatus-2/en" />
+  
+
+  <link rel="stylesheet" href="/public/css/poole.css" />
+  <link rel="stylesheet" href="/public/css/syntax.css" />
+  <link rel="stylesheet" href="/public/css/lanyon.css" />
+  <link rel="stylesheet" href="/public/css/callout.css" />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400"
+  />
+
+
+  <link
+    rel="apple-touch-icon-precomposed"
+    sizes="144x144"
+    href="/public/apple-touch-icon.png"
+  />
+  <link rel="shortcut icon" href="/public/favicon.ico" />
+  <link
+    rel="alternate"
+    type="application/rss+xml"
+    title="RSS"
+    href=""
+  />
+
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-PVGYLWF7GR"
+  ></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+
+    gtag("config", "G-PVGYLWF7GR");
+  </script>
+</head>
+
+
+  <style>
+    /* 검색 입력창 */
+    #search-input {
+      padding: 6px 12px;
+      font-family: inherit; /* use the site font (form fields don't inherit it by default) */
+      font-size: 15px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      outline: none;
+      transition: all 0.2s ease-in-out;
+      width: 90%;
+      max-width: 240px;
+      background-color: var(--bg-raised);
+    }
+
+    #search-input::placeholder {
+      color: var(--slate);
+    }
+
+    /* 입력창 포커스 시 */
+    #search-input:focus {
+      border-color: var(--border-strong);
+      background-color: var(--bg-raised);
+    }
+
+    @media (max-width: 600px) {
+      .lang-label {
+        display: none;
+      }
+    }
+  </style>
+
+  <body>
+    <!-- Target for toggling the sidebar `.sidebar-checkbox` is for regular styles, `#sidebar-checkbox` for behavior. -->
+<input type="checkbox" class="sidebar-checkbox" id="sidebar-checkbox" />
+
+<!-- Toggleable sidebar -->
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-item">
+    <p class="lang-ko"></p>
+    <p class="lang-en" style="display: none;"></p>
+  </div>
+
+  <nav class="sidebar-nav">
+    <a
+    class="sidebar-nav-item lang-ko"
+    href="/"
+    >메인</a>
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/"
+    >Main</a
+  >
+       
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/about/"
+      >저에 대하여</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/about/"
+    >About Me</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/archive-date/"
+      >날짜별로 보기</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/archive-date/"
+    >List by dates</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/archive-tag/"
+      >주제별로 보기</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/archive-tag/"
+    >List by topics</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/random/"
+      >랜덤 포스트</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/random/"
+    >Go to a random post</a
+  >
+        
+    <a
+      class="sidebar-nav-item lang-ko"
+      href="/on-ai-use/"
+      >AI 사용에 관하여</a
+    >
+    <a
+    class="sidebar-nav-item lang-en"
+    href="/on-ai-use/"
+    >On AI Use</a
+  >
+          
+  </nav>
+
+  <div class="sidebar-item">
+    <p>&copy; 2026. All rights reserved.</p>
+    <p style="color: var(--sidebar-bg)">
+      &copy; 2026. 디멘 reserved by 곰댕.
+    </p>
+  </div>
+</div>
+
+
+    <!-- Wrap is the content to shift when toggling the sidebar. We wrap the
+         content to avoid any CSS collisions with our real content. -->
+    <div class="wrap">
+      <div class="masthead" style="width: 100%">
+        <div
+          class="container"
+          style="
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0px;
+            margin-left: 4em;
+            margin-right: 0;
+            max-width: none;
+            overflow-y: hidden;
+          "
+        >
+          <h3
+            class="masthead-title"
+            style="
+              display: flex;
+              flex-direction: row;
+              gap: 0.3em;
+              align-items: end;
+              line-height: 1;
+            "
+          >
+            <a
+              href="/"
+              style="white-space: nowrap"
+              class="lang-ko"
+              title="Home"
+              >디멘의 블로그</a>
+            <a
+              href="/"
+              style="white-space: nowrap"
+              class="lang-en"
+              title="Home"
+            >Jeongdam's Blog</a>
+            <small><div class="lang-ko"></div>
+              <div class="lang-en"></div></small>
+
+          </h3>
+          <form
+            id="search-form"
+            action="/search.html"
+            method="get"
+            style="display: flex; justify-content: end; padding-right: 1em"
+          >
+            <input
+              type="text"
+              name="q"
+              id="search-input"
+              placeholder="검색"
+            />
+          </form>
+
+          <div class="lang-toggle-wrapper">
+            <span class="lang-label">EN</span>
+            <label class="switch">
+              <input type="checkbox" id="lang-toggle"/>
+              <span class="slider round"></span>
+            </label>
+            <span class="lang-label">한</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container content"><div class="post">
+  <h1 class="post-title">Tractatus, Proposition 3</h1>
+  <span class="post-date">
+    30 Dec 2026
+    <button type="button" class="pdf-export" onclick="exportPDF()" title="Save as PDF">PDF</button>
+  </span>
+  
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/philosophy/'" >Philosophy</div>
+      
+      <div class="tag" onclick="location.href='/tags/logic/'" >Logic</div>
+      
+    </div>
+  
+  <h2 id="picture-theory">Picture Theory</h2>
+
+<p>Q) What makes a <strong>score</strong> a score <em>as such</em> — rather than mere ink marks inscribed on paper? <br />
+A) The fact that it represents some <strong>music</strong> (4.011)</p>
+
+<p>Q) Then how is it possible for a score to represent music? <br />
+A) Because the score and the music share a certain form — <strong>musical form</strong> (4.014)</p>
+
+\[\begin{CD}
+\text{Score} @&gt;{\text{musical form}}&gt;&gt; \text{Music}
+\end{CD}\]
+
+<p>For instance, music is a temporal sequence of pitches. As a function, it is $\mathfrak{m}: [0, 1] \to \mathbb{R}$. That is, music has a two-dimensional form. A score represents music by sharing this two-dimensional form: the horizontal direction of the score expresses the temporal progression of the music, and the vertical direction expresses the pitch of the note played at that moment.</p>
+
+<p>As another example, what makes a <strong>picture</strong> a picture <em>as such</em>, rather than mere stains on a canvas? The fact that it represents some <strong>scene</strong>. Then how is it possible for a picture to represent a scene? Because the picture and the scene share a certain form — <strong>pictorial form</strong>. Perspective and foreshortening are instances of pictorial form.</p>
+
+<p>Let us apply these examples to the Tractatus.</p>
+
+<p>Q) What makes a <strong>proposition</strong> a proposition <em>as such</em> — rather than a mere string of signs? <br />
+A) The fact that it represents some <strong>situation</strong><sup id="fnref:situation"><a href="#fn:situation" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></p>
+
+<p>Q) Then how is it possible for a proposition to represent a situation? <br />
+A) Because the proposition and the situation share a certain form — <strong>logical form</strong></p>
+
+\[\begin{CD}
+\text{Proposition} @&gt;{\text{logical form}}&gt;&gt; \text{Situation}
+\end{CD}, \qquad
+\begin{CD}
+\text{Elementary proposition} @&gt;{\text{logical form}}&gt;&gt; \text{State of affairs}
+\end{CD}\]
+
+<p>For example, consider the following two sentences.</p>
+
+<ol>
+  <li>The child is sleeping.</li>
+  <li>A green thought is sleeping.</li>
+</ol>
+
+<p>1 is a proposition that represents a situation, whereas 2 is a nonsensical (unsinnig) string of signs that represents no situation at all. In that sense, 2 merely looks like a proposition; it is not one.</p>
+
+<p>Why, then, does 2 fail to represent a situation? Because the signs composing 2 have been combined in a way that violates logical form.<sup id="fnref:reading"><a href="#fn:reading" class="footnote" rel="footnote" role="doc-noteref">2</a></sup> Let us revisit the example from the previous note. Suppose the world consists of three objects a, b, c, and that their possibilities of combination are as follows.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>a</th>
+      <th>b</th>
+      <th>c</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>a</strong></td>
+      <td>╳</td>
+      <td> </td>
+      <td>╳</td>
+    </tr>
+    <tr>
+      <td><strong>b</strong></td>
+      <td> </td>
+      <td>╳</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><strong>c</strong></td>
+      <td> </td>
+      <td> </td>
+      <td>╳</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The table above shows how objects can combine, that is, the <strong>logical form</strong> of the world.<sup id="fnref:form"><a href="#fn:form" class="footnote" rel="footnote" role="doc-noteref">3</a></sup> For signs to express a proposition, they must share logical form with the world. If we analyze the sentence “The child is sleeping” down to the level of objects — say, as ab ∨ bc — it comes out as a truth-function of elementary propositions depicting states of affairs that the logical form of the world permits. But if we analyze “A green thought is sleeping” — say, as aa ∧ bb, or abc, or ed — combinations that are not permitted appear.<sup id="fnref:sachverhalt"><a href="#fn:sachverhalt" class="footnote" rel="footnote" role="doc-noteref">4</a></sup></p>
+
+<p>Wittgenstein’s idea that a proposition is a kind of picture sharing logical form with a situation is called the <strong>picture theory</strong> (3.11).</p>
+
+<h2 id="saying-and-showing">Saying and Showing</h2>
+
+<blockquote>
+  <p><strong>3.</strong> The logical picture of the facts is the thought.</p>
+</blockquote>
+
+<p>By 3.11 and 3, we can say that Wittgenstein identifies thoughts with propositions. This has the following implication: a thought that does not follow logical form is <em>not a thought</em>. It is a pseudo-thought (Scheingedanke) in the guise of a thought — just as a movement of pieces that does not follow the rules of chess is not a game of chess.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Rules of chess</th>
+      <th>Logical form</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Movement of pieces</td>
+      <td>String of signs</td>
+    </tr>
+    <tr>
+      <td>Game of chess</td>
+      <td>Proposition (= thought)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>How do we come to know the rules of chess? First, note that the rules of chess are not part of the content of a game of chess. For a game of chess is nothing more and nothing less than a sequence of movements of pieces. <strong>The rules of chess are not a chess piece.</strong></p>
+
+<p>But if we observe games of chess from a third-person point of view, we can <em>see</em>, for example, the rule that the bishop moves diagonally. Even someone unfamiliar with the rules of chess would come to <em>see</em> the rules completely, if given which games of chess are possible — even though no game ever explicitly <em>says</em> the rules.</p>
+
+<p>Applying this discussion to the Tractatus: because propositions follow logical form, they cannot speak about logical form. For content about logical form to be contained in a proposition would be like the rules of chess being contained among the chess pieces, which is impossible (if the rules of chess were one of the pieces, we would need a higher-order rule governing how the piece “rules of chess” moves). Yet what Wittgenstein seems to mean is that we can <em>see</em> the logical form of the world from which propositions are possible (4.12, 4.121, 4.1212).</p>
+
+<h3 id="paradox-of-the-tractatus">Paradox of the Tractatus</h3>
+
+<p>What is strange, however, is that Wittgenstein <em>speaks</em> about logical form in the Tractatus (2.18, 2.2, 3.315, 3.327, etc.). Isn’t this self-defeating? The answer is that it <strong>is</strong>. Wittgenstein himself is aware of this, and so he says:</p>
+
+<blockquote>
+  <p><strong>6.54</strong>   My propositions serve as elucidations in the following way: anyone who understands me eventually recognizes them as nonsensical, when he has climbed out through them — on them — over them. (He must, so to speak, throw away the ladder after he has climbed up it.) He must overcome these propositions; then he sees the world rightly.</p>
+</blockquote>
+
+<p>That is, the propositions of the Tractatus are not propositions, since they attempt to speak <em>about</em> propositions. And since propositions and thoughts coincide, the Tractatus contains no thought (Gedanke) whatsoever.</p>
+
+<p>But isn’t this, too, a contradiction? If the Tractatus has no content, then its content cannot be “The Tractatus contains no thought”! For “The Tractatus contains no thought” is itself a thought. Let us call this the problem of the <strong>liar paradox of the Tractatus</strong>.</p>
+
+<p>The liar paradox of the Tractatus is a very difficult problem, and the two interpretations of the Tractatus can be seen as diverging in how they answer it. For now, let us set it aside and return to Wittgenstein’s theory of propositions. Before kicking away the ladder, we must first climb it.</p>
+
+<h2 id="a-priori-truths">A Priori Truths</h2>
+
+<p>A truth independent of experience is called <strong>a priori</strong>. Traditionally, the a priori was conflated with necessity (true in every case) and analyticity (true without content), but since Kripke’s <em>Naming and Necessity</em> (1972), the majority view has been that the a priori and necessity must be distinguished. Since the Tractatus predates <em>Naming and Necessity</em>, it is not entirely free of conflating the a priori with necessity and analyticity.</p>
+
+<p>Wittgenstein says that an a priori truth is one whose truth is determined by logical form alone (3.04). In the case of a picture, however, to know whether it is true we must compare it with reality (2.223). Hence there is no picture that is true a priori (2.225).</p>
+
+<p>For example, consider the following two sentences.</p>
+
+<ol>
+  <li>It is raining.</li>
+  <li>It is either raining or not raining.</li>
+</ol>
+
+<p>1 represents a situation, but we can know whether it is true only by looking out the window. 2 is true without looking out the window, but it tells us nothing about the weather. That is, a proposition with content is not a priori, and an a priori proposition has no content.</p>
+
+<div class="callout callout-note" data-callout="note"><div class="callout-title"><span class="callout-icon" aria-hidden="true"></span><span class="callout-title-text">Synthetic a priori judgments</span></div><div class="callout-content"><p>For Kant, “Every event has a cause” is a judgment that is both a priori and contentful, i.e., a synthetic a priori judgment. According to the discussion above, there is no place for such judgments in Wittgenstein. He understands the law of causality not as a picture of the world but as a form of the world (6.32).</p>
+</div></div>
+
+<div class="callout callout-tip" data-callout="tip"><div class="callout-title"><span class="callout-icon" aria-hidden="true"></span><span class="callout-title-text">God and Logic</span></div><div class="callout-content"><p>Can God create a world that violates the laws of logic? Wittgenstein’s answer is no. But this does not mean that God’s power is limited; it means that the expression “an illogical world” itself represents no situation (3.031). Moving a bishop in a straight line is not playing chess unusually; it is not playing chess at all.</p>
+</div></div>
+
+<h2 id="propositional-sign">Propositional Sign</h2>
+
+<p>When a thought (= proposition) is expressed so as to be perceptible by the senses, the perceptible part — the sounds or ink marks — is called the <strong>propositional sign</strong>. A proposition is a propositional sign in its projective relation to the world (3.12).</p>
+
+\[\text{Propositional sign} \xrightarrow{\text{projection}} \text{Proposition}\]
+
+<p>Note that the propositional sign is not a collection of signs (3.142) but a <strong>fact</strong> (3.14). In the earlier example, ab and ba were distinct states of affairs. Yet “ab” and “ba” consist of the same signs. So the difference between them lies not in which signs are present but in how the signs are arranged. In short, it is the fact that “a” stands to the left of “b” that represents ab (3.1432).</p>
+
+<h2 id="names-and-propositions">Names and Propositions</h2>
+
+<p>In a completely analyzed proposition, a simple sign corresponding to an object is called a <strong>name</strong> (3.2). “Leo XIV” is grammatically a name, but since it refers to a complex, it is not a name in Wittgenstein’s sense.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Sign</th>
+      <th>World</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Name</td>
+      <td>Object</td>
+    </tr>
+    <tr>
+      <td>Elementary proposition</td>
+      <td>State of affairs</td>
+    </tr>
+    <tr>
+      <td>Proposition</td>
+      <td>Situation</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Frege held that both names and propositions have sense (Sinn) and reference (Bedeutung). According to Wittgenstein, by contrast, names have only reference and propositions have only sense (3.3). Names are like points; propositions are like arrows (3.144). A point merely indicates something, but an arrow has a direction. The direction of a proposition is that it can be true or false.</p>
+
+<h3 id="context-principle">Context Principle</h3>
+
+<blockquote>
+  <p><strong>3.3</strong> Only propositions have sense. Only in the context of a proposition does a name have reference.</p>
+</blockquote>
+
+<p>This inherits <strong>Frege’s context principle</strong>. In the previous note, we saw that an object cannot be thought of apart from its possibilities of combination with other objects. The context principle is the linguistic counterpart of this.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>World</th>
+      <th>Language</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Objects appear in states of affairs</td>
+      <td>Names refer within propositions</td>
+    </tr>
+    <tr>
+      <td>Form of an object = possibilities of combination</td>
+      <td>Form of a name = possibilities of combination</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Here, however, a circle arises. The reference of a name is elucidated through propositions containing that name. But those propositions can be understood only if the reference of the name is already known (3.263). How, then, do we enter language? One answer is that we do not first learn the reference of names and then understand propositions; rather, we grasp both <em>at once</em> as we learn how to use propositions.<sup id="fnref:circle"><a href="#fn:circle" class="footnote" rel="footnote" role="doc-noteref">5</a></sup></p>
+
+<h2 id="sign-and-symbol">Sign and Symbol</h2>
+
+<blockquote>
+  <p><strong>3.32</strong> The sign is what is sensibly perceptible in a symbol.</p>
+</blockquote>
+
+<p>The same sign can be different symbols (3.321). Consider the following three sentences.</p>
+
+<ol>
+  <li>The morning star <em>is</em> bright.</li>
+  <li>The morning star <em>is</em> the evening star.</li>
+  <li>There <em>is</em> a morning star.</li>
+</ol>
+
+<p>The single sign “is” is used as a copula in 1, as a sign of identity in 2, and as an expression of existence in 3 (3.323). That is, there is one sign and three symbols here. Wittgenstein says that the whole of philosophy is full of confusions of this kind (3.324).</p>
+
+<p>How, then, can we recognize the symbol in the sign? Wittgenstein’s answer is that we must look at how the sign is <em>used</em> (3.326).</p>
+
+<p>Let us return to the chess analogy. What makes a piece of wood a bishop? Not its shape, but the rules by which it moves. Even if you lose the bishop and replace it with a bottle cap, it is a bishop so long as it moves diagonally. Conversely, a sign that is not used according to any rule means nothing.</p>
+
+<h3 id="russells-paradox">Russell’s Paradox</h3>
+
+<p>Does the set of all sets that are not members of themselves contain itself? To block this paradox, Russell proposed the <strong>theory of types</strong>: a theory that assigns types to objects and functions and forbids a function from taking as its argument anything of the same or a higher type than itself.</p>
+
+<p>Wittgenstein says that such a theory is unnecessary. Suppose the function $F(fx)$ could be its own argument, and write $F(F(fx))$ (3.333).<sup id="fnref:notation"><a href="#fn:notation" class="footnote" rel="footnote" role="doc-noteref">6</a></sup></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Expression</th>
+      <th>Type</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>$f$</td>
+      <td>$e \to t$</td>
+    </tr>
+    <tr>
+      <td>Inner $F$</td>
+      <td>$(e \to t) \to t$</td>
+    </tr>
+    <tr>
+      <td>Outer $F$</td>
+      <td>$((e \to t) \to t) \to t$</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The two $F$s have different forms and are therefore different symbols. All they have in common is the letter “F”; they are a kind of homonym. Hence a function cannot be applied to <em>itself</em>. The paradox is not forbidden; it is not even possible in the first place.</p>
+
+<p>Here the distinction between what is said and what is shown reappears. In laying down his rules, Russell had to <em>speak</em> about the meanings of signs (3.331). But “$F$ cannot be its own argument” is a statement about logical form and so cannot be said. It <em>shows itself</em> in a correct notation.</p>
+
+<h2 id="propositions-in-logical-space">Propositions in Logical Space</h2>
+
+<p>A proposition determines a place in logical space (3.4). In the earlier example there were five states of affairs: ab, ba, bc, ca, cb. Since each state of affairs independently obtains or does not obtain, there are $2^5 = 32$ possible worlds. A proposition then divides these 32 worlds into those in which it is true and those in which it is false.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Proposition</th>
+      <th>Number of worlds in which it is true</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ab</td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <td>ab ∧ bc</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>ab ∨ bc</td>
+      <td>24</td>
+    </tr>
+    <tr>
+      <td>ab ∨ ¬ab</td>
+      <td>32</td>
+    </tr>
+    <tr>
+      <td>ab ∧ ¬ab</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The more possibilities a proposition excludes, the more it says. Tautology and contradiction are the limiting cases: the former says nothing, and the latter says the most. For this reason, the two are not nonsensical (unsinnig) but senseless (sinnlos).</p>
+
+<hr />
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:situation">
+      <p>A state of affairs (Sachverhalt) is an atomic combination of objects, which an elementary proposition depicts. When referring to what propositions in general — including complex propositions — represent, I use “situation” (Sachlage). <a href="#fnref:situation" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:reading">
+      <p>This is the view of the traditional reading. The resolute reading opposes this view on the basis of 5.4733. <a href="#fnref:reading" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:form">
+      <p>Form is the possibility of structure (2.033). Structure is the way objects are actually combined (2.032). <a href="#fnref:form" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:sachverhalt">
+      <p>Since a state of affairs is by definition a (possible) combination of objects, there are no states of affairs corresponding to aa, abc, ed, and so on in the first place. <a href="#fnref:sachverhalt" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:circle">
+      <p>In <em>Empiricism and the Philosophy of Mind</em>, Sellars develops a position emphasizing the holism of language through his critique of the “Myth of the Given.” <a href="#fnref:circle" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:notation">
+      <p>$F(fx)$ is a function that takes the function $f$ as its argument. In modern notation it is closer to $F(\lambda x. fx)$, or simply $F(f)$. Here $x$ does not stand for any particular value but marks the argument place of $f$. <a href="#fnref:notation" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>
+
+</div>
+
+
+
+<script>
+  // Wait for MathJax to finish typesetting so equations are in the PDF.
+  function exportPDF() {
+    var ready = (window.MathJax && MathJax.startup && MathJax.startup.promise) || Promise.resolve();
+    ready.then(function () { window.print(); });
+  }
+
+  // Opened from the main page's PDF link: export once everything has loaded.
+  if (new URLSearchParams(location.search).has("print")) {
+    window.addEventListener("load", function () {
+      history.replaceState(null, "", location.pathname);
+      exportPDF();
+    });
+  }
+</script>
+</div>
+    </div>
+
+    <label for="sidebar-checkbox" class="sidebar-toggle"></label>
+
+    <script src="/public/js/script.js"></script>
+    <script src="/public/js/lang.js"></script>
+  </body>
+</html>

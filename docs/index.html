@@ -497,6 +497,704 @@
   
     <div class="post fade-in-section" data-lang="ko" style="display: none">
       <h1 class="post-title">
+        <a href="/2026/12/30/tractatus-2"> 논리철학논고 대명제 3 </a>
+      </h1>
+    <span class="post-date">
+      30 Dec 2026
+      <a class="pdf-export" href="/2026/12/30/tractatus-2?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/철학/'">
+        철학
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/논리학/'">
+        논리학
+      </div>
+      
+    </div>
+     <h2 id="그림-이론">그림 이론</h2>
+
+<p>Q) 무엇이 <strong>악보</strong>를 — 그저 종이 위에 기입된 잉크 자국이 아니라 — <em>악보로서</em> 만드는가? <br />
+A) 그것이 어떤 <strong>음악</strong>을 나타내고 있다는 사실 (4.011)</p>
+
+<p>Q) 그렇다면 악보가 음악을 나타내는 것은 어떻게 가능한가? <br />
+A) 악보와 음악이 특정 형식 — <strong>음악적 형식</strong> — 을 공유하기 때문 (4.014)</p>
+
+\[\begin{CD}
+\text{악보} @&gt;{\text{음악적 형식}}&gt;&gt; \text{음악}
+\end{CD}\]
+
+<p>가령 음악은 음들의 시간열이다. 함수로 나타내면 $\mathfrak{m}: [0, 1] \to \mathbb{R}$ 이다. 즉, 음악은 2차원 형식을 지닌다. 악보는 이 2차원 형식을 공유함으로써 음악을 나타낸다. 즉, 악보에서 가로 방향은 음악의 시간적 진행을, 세로 방향은 해당 시점에 재생되는 음의 높낮이를 표현한다.</p>
+
+<p>다른 예시로, 무엇이 <strong>그림</strong>을 그저 캔버스 위의 얼룩 자국이 아닌 <em>그림으로서</em> 만드는가? 그것이 어떤 <strong>장면</strong>을 나타내고 있다는 사실이다. 그렇다면 그림이 장면을 나타내는 것은 어떻게 가능한가? 그림과 장면이 특정 형식 — <strong>그림적 형식</strong> — 을 공유하기 때문이다. 투시와 원근법은 그림적 형식의 사례이다.</p>
+
+<p>이 예시를 논고에 적용해 보자.</p>
+
+<p>Q) 무엇이 <strong>명제</strong>를 — 그저 기호의 나열이 아니라 — <em>명제로서</em> 만드는가? <br />
+A) 그것이 어떤 <strong>상황</strong>을 나타내고 있다는 사실<sup id="fnref:situation"><a href="#fn:situation" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></p>
+
+<p>Q) 그렇다면 명제가 상황을 나타내는 것은 어떻게 가능한가? <br />
+A) 명제와 상황이 특정 형식 — <strong>논리적 형식</strong> — 을 공유하기 때문</p>
+
+\[\begin{CD}
+\text{명제} @&gt;{\text{논리적 형식}}&gt;&gt; \text{상황}
+\end{CD}, \qquad
+\begin{CD}
+\text{요소명제} @&gt;{\text{논리적 형식}}&gt;&gt; \text{사태}
+\end{CD}\]
+
+<p>가령 다음 두 문장을 보자.</p>
+
+<ol>
+  <li>아이가 잠을 잔다.</li>
+  <li>초록색 생각이 잠을 잔다.</li>
+</ol>
+
+<p>1은 상황을 나타내는 명제이지만, 2는 아무 상황도 나타내지 못하는 무의미한(unsinnig) 기호열이다. 그런 의미에서 2는 명제처럼 보일 뿐 명제가 아니다.</p>
+
+<p>그렇다면 왜 2는 상황을 나타내지 못할까? 그것은 2를 이루는 기호들이 논리적 형식에 어긋나게 결합했기 때문이다.<sup id="fnref:reading"><a href="#fn:reading" class="footnote" rel="footnote" role="doc-noteref">2</a></sup> 이전 노트에서 다뤘던 예시를 다시 보자. 세계가 3개의 대상 a, b, c로 구성되어 있으며, 각 대상의 결합 가능성이 다음과 같다고 하자.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>a</th>
+      <th>b</th>
+      <th>c</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>a</strong></td>
+      <td>╳</td>
+      <td> </td>
+      <td>╳</td>
+    </tr>
+    <tr>
+      <td><strong>b</strong></td>
+      <td> </td>
+      <td>╳</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><strong>c</strong></td>
+      <td> </td>
+      <td> </td>
+      <td>╳</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>위의 표는 대상들이 어떻게 결합할 수 있는지, 즉 세계의 <strong>논리적 형식</strong>을 나타낸다.<sup id="fnref:form"><a href="#fn:form" class="footnote" rel="footnote" role="doc-noteref">3</a></sup> 기호들이 명제를 나타내기 위해서는 세계와 논리적 형식을 공유해야 한다. “아이가 잠을 잔다”라는 문장을 대상 수준으로 분석한다면 — 가령 ab ∨ bc와 같이 — 세계의 논리적 형식이 허용하는 사태를 묘사하는 요소명제들의 진리함수로 분석된다. 그러나 “초록색 생각이 잠을 잔다”를 분석하면 — 가령 aa ∧ bb, 또는 abc, 또는 ed와 같이 — 허용되지 않는 결합이 나타난다.<sup id="fnref:sachverhalt"><a href="#fn:sachverhalt" class="footnote" rel="footnote" role="doc-noteref">4</a></sup></p>
+
+<p>명제는 상황과 논리적 형식을 공유하는 일종의 그림이라는 비트겐슈타인의 생각을 <strong>그림 이론</strong>이라고 부른다(3.11).</p>
+
+<h2 id="말해지는-것과-보여지는-것">말해지는 것과 보여지는 것</h2>
+
+<blockquote>
+  <p><strong>3.</strong> 사실들의 논리적 그림이 사고이다.</p>
+</blockquote>
+
+<p>3.11과 3에 따라, 비트겐슈타인은 사고와 명제를 동일시한다고 말할 수 있다. 이는 다음의 함의를 가진다: 논리적 형식을 따르지 않는 사고는 <em>사고가 아니다</em>. 그것은 사고의 위장을 한, 가짜사고(Scheingedanke)이다. 이는 체스의 규칙을 따르지 않는 기물의 움직임은 체스 게임에 해당하지 않는 것과 같다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>체스의 규칙</th>
+      <th>논리적 형식</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>기물의 움직임</td>
+      <td>기호들의 나열</td>
+    </tr>
+    <tr>
+      <td>체스 게임</td>
+      <td>명제(=사고)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>체스의 규칙은 어떻게 알려지는가? 우선, 체스의 규칙은 체스 게임에 속하는 내용이 아니라는 점에 주목하자. 체스 게임은 일련의 기물들의 움직임 그 이상도 이하도 아니기 때문이다. <strong>체스의 규칙은 체스의 기물이 아니다.</strong></p>
+
+<p>그러나 체스 게임을 제3자 시점에서 관찰한다면, 가령 비숍이 대각선으로 움직인다는 규칙을 <em>볼</em> 수 있다. 체스의 규칙을 잘 모르는 사람이더라도 어떠한 체스 게임들이 가능한지가 주어진다면 체스의 규칙을 온전히 <em>보게</em> 될 것이다. 비록 그 어떤 게임도 체스의 규칙을 명시적으로 <em>말해주지</em> 않지만 말이다.</p>
+
+<p>이상의 논의를 논고에 적용하면, 명제는 논리적 형식을 따르기 때문에 논리적 형식에 관해 말할 수 없다. 논리적 형식에 관한 내용이 명제에 포함되기란, 체스의 규칙이 체스의 기물에 포함되는 것과 마찬가지인데, 이는 불가능하다(만약 체스의 규칙이 기물 중 하나라면 우리는 “체스의 규칙”이라는 기물이 어떻게 움직이는지에 대한 더 상위의 규칙이 필요할 것이다). 그러나 어떠한 명제들이 가능한지로부터 세계의 논리적 형식을 <em>볼</em> 수 있다는 것이 비트겐슈타인이 뜻하는 바로 보인다(4.12, 4.121, 4.1212).</p>
+
+<h3 id="논고의-역설">논고의 역설</h3>
+
+<p>그러나 이상한 점은, 비트겐슈타인이 논고에서 논리적 형식에 관해 <em>말하고</em> 있다는 사실이다(2.18, 2.2, 3.315, 3.327 등). 이것은 자가당착이 아닌가? 대답은 자가당착이 <strong>맞다</strong>는 것이다. 비트겐슈타인 본인이 이 사실을 알고 있으며, 그렇기에 다음과 같이 말한다.</p>
+
+<blockquote>
+  <p><strong>6.54</strong>   나의 명제들은 다음과 같은 점에서 해명이다: 나를 이해하는 사람은, 만일 그가 나의 명제들을 통해—나의 명제들을 딛고서—나의 명제들을 넘어 올라간다면, 그는 결국 나의 명제들을 무의미한 것으로 인식한다. (그는 말하자면 사다리를 딛고 올라간 후에는 그 사다리를 던져 버려야 한다.) 그는 이 명제들을 극복해야 한다. 그러면 그는 세계를 올바로 본다.</p>
+</blockquote>
+
+<p>즉, 논고의 명제들은 명제<em>에 관해</em> 말하려고 시도하기에 명제<em>가</em> 아니다. 그리고 명제와 사고는 일치하므로, 논고는 어떠한 생각(사고; Gedanke)도 담고 있지 않다.</p>
+
+<p>그런데 이 또한 모순이 아닌가? 논고가 어떠한 내용도 담고 있지 않다면 논고의 내용은 “논고는 어떠한 생각도 담고 있지 않다”일 수 없다! “논고는 어떠한 생각도 담고 있지 않다” 자체가 하나의 생각이기 때문이다. 이것을 <strong>논고의 거짓말쟁이 역설</strong> 문제라고 부르자.</p>
+
+<p>논고의 거짓말쟁이 역설은 매우 난해한 문제이며, 논고의 두 해석은 이 문제를 답하는 방식에서 갈린다고 볼 수 있다. 우선은 이 문제를 차치해 두고 비트겐슈타인의 명제론으로 돌아가 보자. 사다리를 걷어차기 전에 우선 사다리를 올라가야 할 것이다.</p>
+
+<h2 id="아프리오리">아프리오리</h2>
+
+<p>경험과 독립적인 참을 <strong>아프리오리</strong>(a priori)라고 부른다. 전통적으로 아프리오리는 필연성(어떠한 경우에도 참) 및 분석성(내용이 없는 참)과 혼동되었으나 크립키의 ⟪이름과 필연⟫(1972) 이후 아프리오리와 필연성은 구별해야 한다는 것이 다수의 의견이 되었다. 논고는 ⟪이름과 필연⟫ 이전이기 때문에 아프리오리가 필연성 및 분석성과 혼동된 부분이 없지 않다.</p>
+
+<p>비트겐슈타인은 아프리오리한 참은 논리적 형식만으로 참임이 결정된다고 말한다(3.04).그런데 그림의 경우에는 그 그림이 참인지 알기 위해서 그림을 현실과 비교해야 한다(2.223). 따라서 아프리오리하게 참인 그림은 없다(2.225).</p>
+
+<p>일례로 다음 두 문장을 보자.</p>
+
+<ol>
+  <li>비가 온다.</li>
+  <li>비가 오거나 오지 않는다.</li>
+</ol>
+
+<p>1은 상황을 나타내지만, 그 참은 창밖을 보아야 알 수 있다. 2는 창밖을 보지 않아도 참이지만, 날씨에 관해 아무것도 말해주지 않는다. 즉, 내용이 있는 명제는 아프리오리하지 않고, 아프리오리한 명제는 내용이 없다.</p>
+
+<div class="callout callout-note" data-callout="note"><div class="callout-title"><span class="callout-icon" aria-hidden="true"></span><span class="callout-title-text">선험적 종합판단</span></div><div class="callout-content"><p>칸트에게 “모든 사건은 원인을 가진다”는 아프리오리하면서도 내용이 있는 판단, 즉 선험적 종합판단이다. 위의 논의에 따르면 비트겐슈타인에게는 이러한 판단의 자리가 없다. 그는 인과율을 세계에 관한 그림이 아니라 세계의 형식으로 이해한다(6.32).</p>
+</div></div>
+
+<div class="callout callout-tip" data-callout="tip"><div class="callout-title"><span class="callout-icon" aria-hidden="true"></span><span class="callout-title-text">신의 능력</span></div><div class="callout-content"><p>신은 논리 법칙에 어긋나는 세계를 창조할 수 있는가? 비트겐슈타인의 답은 부정적이다. 그러나 이는 신의 능력에 한계가 있다는 뜻이 아니라, “비논리적인 세계”라는 표현 자체가 아무 상황을 나타내지 않는다는 뜻이다(3.031). 비숍을 직선으로 움직이는 것은 체스를 특이하게 두는 것이 아니라 체스를 두지 않는 것이다.</p>
+</div></div>
+
+<h2 id="명제기호">명제기호</h2>
+
+<p>사고(=명제)를 감각적으로 지각 가능하게 표현하였을 때 지각 가능한 부분, 즉 소리나 잉크 자국을 <strong>명제기호</strong>라고 부른다. 명제는 세계와 투영적 관계에 놓인 명제기호이다(3.12).</p>
+
+\[\text{명제기호} \xrightarrow{\text{투영}} \text{명제}\]
+
+<p>명제기호는 기호들의 집합이 아니라(3.142) 하나의 <strong>사실</strong>임에 주목하라(3.14). 앞의 예시에서 ab와 ba는 서로 다른 사태였다. 그런데 “ab”와 “ba”는 같은 기호들로 이루어져 있다. 따라서 둘의 차이는 어떤 기호가 있는지가 아니라, 기호들이 어떻게 배열되어 있는지에 있다. 요컨대 “a”가 “b”의 왼쪽에 있다는 사실이 ab를 나타내는 것이다(3.1432).</p>
+
+<h2 id="이름과-명제">이름과 명제</h2>
+
+<p>완전히 분석된 명제에서, 대상에 대응하는 단순한 기호를 <strong>이름</strong>이라고 부른다(3.2). “레오 14세”는 문법적으로는 이름이지만, 복합체를 가리키므로 비트겐슈타인적 의미에서 이름은 아니다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>기호</th>
+      <th>세계</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>이름</td>
+      <td>대상</td>
+    </tr>
+    <tr>
+      <td>요소명제</td>
+      <td>사태</td>
+    </tr>
+    <tr>
+      <td>명제</td>
+      <td>상황</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>프레게는 이름과 명제가 모두 뜻(Sinn)과 지시체(Bedeutung)를 가진다고 보았다. 반면 비트겐슈타인에 따르면 이름은 지시체만을, 명제는 뜻만을 가진다(3.3). 이름은 점과 같고, 명제는 화살과 같다(3.144). 점은 무언가를 가리킬 뿐이지만, 화살에는 방향이 있다. 명제의 방향이란 참일 수도, 거짓일 수도 있다는 것이다.</p>
+
+<h3 id="맥락-원리">맥락 원리</h3>
+
+<blockquote>
+  <p><strong>3.3</strong> 명제만이 뜻을 가진다. 오직 명제의 맥락 속에서만 이름은 지시체를 가진다.</p>
+</blockquote>
+
+<p>이는 <strong>프레게의 맥락 원리</strong>를 계승한 것이다. 이전 노트에서 우리는 대상이 다른 대상들과의 결합 가능성을 떠나서는 생각될 수 없음을 보았다. 맥락 원리는 이것의 언어적 대응물이다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>세계</th>
+      <th>언어</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>대상은 사태 속에서 나타남</td>
+      <td>이름은 명제 속에서 지시함</td>
+    </tr>
+    <tr>
+      <td>대상의 형식 = 결합 가능성</td>
+      <td>이름의 형식 = 결합 가능성</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>그런데 여기서 순환이 발생한다. 이름의 지시체는 그 이름이 포함된 명제를 통해 해명된다. 그러나 그 명제는 이름의 지시체를 이미 알고 있어야만 이해될 수 있다(3.263). 그렇다면 우리는 언어에 어떻게 진입하는가? 한 가지 답은, 이름의 지시체를 먼저 알고 나서 명제를 이해하는 것이 아니라, 명제를 사용하는 법을 익히면서 둘을 <em>한꺼번에</em> 파악한다는 것이다.<sup id="fnref:circle"><a href="#fn:circle" class="footnote" rel="footnote" role="doc-noteref">5</a></sup></p>
+
+<h2 id="기호와-상징">기호와 상징</h2>
+
+<blockquote>
+  <p><strong>3.32</strong> 기호는 상징에서 감각적으로 지각 가능한 것이다.</p>
+</blockquote>
+
+<p>같은 기호가 서로 다른 상징일 수 있다(3.321). 다음 세 문장을 보자.</p>
+
+<ol>
+  <li>The morning star <em>is</em> bright.</li>
+  <li>The morning star <em>is</em> the evening star.</li>
+  <li>There <em>is</em> a morning star.</li>
+</ol>
+
+<p>“is”라는 하나의 기호가 1에서는 계사로, 2에서는 동일성 기호로, 3에서는 존재의 표현으로 사용되었다(3.323). 즉, 여기에는 하나의 기호와 세 개의 상징이 있다. 비트겐슈타인은 철학 전체가 이런 종류의 혼동으로 가득 차 있다고 말한다(3.324).</p>
+
+<p>그렇다면 기호로부터 상징을 어떻게 알아볼 수 있는가? 비트겐슈타인의 답은, 기호가 <em>사용되는</em> 방식을 보아야 한다는 것이다(3.326).</p>
+
+<p>체스의 비유로 돌아가자. 무엇이 나무 조각을 비숍으로 만드는가? 그 모양이 아니라, 그것이 움직이는 규칙이다. 비숍을 잃어버려 병뚜껑으로 대신하더라도, 대각선으로 움직이는 한 그것은 비숍이다. 반대로 아무 규칙에 따라서도 사용되지 않는 기호는 아무것도 의미하지 않는다.</p>
+
+<h3 id="러셀의-역설">러셀의 역설</h3>
+
+<p>자기 자신을 원소로 가지지 않는 집합들의 집합은 자기 자신을 원소로 가지는가? 이 역설을 막기 위해 러셀은 <strong>유형 이론</strong>을 제시한다. 대상과 함수에 유형을 부여하고, 함수가 자신과 같거나 더 높은 유형의 것을 논항으로 취하는 것을 금지하는 이론이다.</p>
+
+<p>비트겐슈타인은 이러한 이론이 불필요하다고 말한다. 함수 $F(fx)$가 자기 자신의 논항이 될 수 있다고 가정하고, $F(F(fx))$라고 써 보자(3.333).<sup id="fnref:notation"><a href="#fn:notation" class="footnote" rel="footnote" role="doc-noteref">6</a></sup></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>표현</th>
+      <th>유형</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>$f$</td>
+      <td>$e \to t$</td>
+    </tr>
+    <tr>
+      <td>안쪽 $F$</td>
+      <td>$(e \to t) \to t$</td>
+    </tr>
+    <tr>
+      <td>바깥쪽 $F$</td>
+      <td>$((e \to t) \to t) \to t$</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>두 $F$는 형식이 다르므로 서로 다른 상징이다. 공통된 것은 “F”라는 글자뿐으로, 일종의 동음이의어(homophone)이다. 따라서 함수는 <em>자기 자신</em>에 적용될 수 없다. 역설은 금지되는 것이 아니라 애초에 가능하지 않다.</p>
+
+<p>여기서 말해지는 것과 보여지는 것의 구별이 다시 등장한다. 러셀은 규칙을 세우면서 기호의 의미에 관해 <em>말해야</em> 했다(3.331). 그러나 “$F$는 자기 자신의 논항이 될 수 없다”는 논리적 형식에 관한 진술이므로 말해질 수 없다. 그것은 올바른 표기법에서 저절로 <em>보여진다</em>.</p>
+
+<h2 id="논리적-공간-속의-명제">논리적 공간 속의 명제</h2>
+
+<p>명제는 논리적 공간 속의 한 장소를 규정한다(3.4). 앞의 예시에는 ab, ba, bc, ca, cb라는 다섯 가지 사태가 있었다. 각 사태는 독립적으로 성립하거나 성립하지 않으므로, 가능한 세계는 $2^5 = 32$가지이다. 이때 명제는 32가지 세계를 자신이 참이 되는 세계와 거짓이 되는 세계로 나눈다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>명제</th>
+      <th>참이 되는 세계의 수</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ab</td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <td>ab ∧ bc</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>ab ∨ bc</td>
+      <td>24</td>
+    </tr>
+    <tr>
+      <td>ab ∨ ¬ab</td>
+      <td>32</td>
+    </tr>
+    <tr>
+      <td>ab ∧ ¬ab</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>많은 가능성을 배제하는 명제일수록 많은 것을 말한다. 동어반복과 모순은 극단적 경우로, 전자는 아무 것을 말하지 않고 후자는 가장 많은 것을 말한다. 그 이유에서 둘은 무의미(unsinnig)하지 않지만 의미를 결여한다(sinnlos).</p>
+
+<hr />
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:situation">
+      <p>사태(Sachverhalt)는 대상들의 원자적 결합으로, 요소명제가 묘사하는 것이다. 복합명제까지 포함하여 명제 일반이 나타내는 것을 가리킬 때는 상황(Sachlage)이라고 쓴다. <a href="#fnref:situation" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:reading">
+      <p>이것은 전통적 독해의 견해이다. 단호한 독해는 5.4733을 근거로 이 견해에 반대한다. <a href="#fnref:reading" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:form">
+      <p>형식은 구조의 가능성이다(2.033). 구조는 대상들이 실제로 결합해 있는 방식이다(2.032). <a href="#fnref:form" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:sachverhalt">
+      <p>사태의 정의 자체가 (가능한) 대상들의 결합이므로, aa, abc, ed 등에 대응하는 사태는 애초에 없다. <a href="#fnref:sachverhalt" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:circle">
+      <p>셀라스는 ⟪경험론과 마음 철학⟫에서 “소여의 신화(Myth of the Given)”를 통해 언어의 총체성을 강조하는 입장을 개진한다. <a href="#fnref:circle" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:notation">
+      <p>$F(fx)$는 함수 $f$를 논항으로 받는 함수이다. 현대식으로 적으면 $F(\lambda x. fx)$, 또는 단순히 $F(f)$에 더 가깝다. $x$는 특정한 값이 아니라 $f$의 논항 자리를 표시한다. <a href="#fnref:notation" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="en" style="display: none">
+      <h1 class="post-title">
+        <a href="/2026/12/30/tractatus-2/en"> Tractatus, Proposition 3 </a>
+      </h1>
+    <span class="post-date">
+      30 Dec 2026
+      <a class="pdf-export" href="/2026/12/30/tractatus-2/en?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/philosophy/'">
+        Philosophy
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/logic/'">
+        Logic
+      </div>
+      
+    </div>
+     <h2 id="picture-theory">Picture Theory</h2>
+
+<p>Q) What makes a <strong>score</strong> a score <em>as such</em> — rather than mere ink marks inscribed on paper? <br />
+A) The fact that it represents some <strong>music</strong> (4.011)</p>
+
+<p>Q) Then how is it possible for a score to represent music? <br />
+A) Because the score and the music share a certain form — <strong>musical form</strong> (4.014)</p>
+
+\[\begin{CD}
+\text{Score} @&gt;{\text{musical form}}&gt;&gt; \text{Music}
+\end{CD}\]
+
+<p>For instance, music is a temporal sequence of pitches. As a function, it is $\mathfrak{m}: [0, 1] \to \mathbb{R}$. That is, music has a two-dimensional form. A score represents music by sharing this two-dimensional form: the horizontal direction of the score expresses the temporal progression of the music, and the vertical direction expresses the pitch of the note played at that moment.</p>
+
+<p>As another example, what makes a <strong>picture</strong> a picture <em>as such</em>, rather than mere stains on a canvas? The fact that it represents some <strong>scene</strong>. Then how is it possible for a picture to represent a scene? Because the picture and the scene share a certain form — <strong>pictorial form</strong>. Perspective and foreshortening are instances of pictorial form.</p>
+
+<p>Let us apply these examples to the Tractatus.</p>
+
+<p>Q) What makes a <strong>proposition</strong> a proposition <em>as such</em> — rather than a mere string of signs? <br />
+A) The fact that it represents some <strong>situation</strong><sup id="fnref:situation"><a href="#fn:situation" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></p>
+
+<p>Q) Then how is it possible for a proposition to represent a situation? <br />
+A) Because the proposition and the situation share a certain form — <strong>logical form</strong></p>
+
+\[\begin{CD}
+\text{Proposition} @&gt;{\text{logical form}}&gt;&gt; \text{Situation}
+\end{CD}, \qquad
+\begin{CD}
+\text{Elementary proposition} @&gt;{\text{logical form}}&gt;&gt; \text{State of affairs}
+\end{CD}\]
+
+<p>For example, consider the following two sentences.</p>
+
+<ol>
+  <li>The child is sleeping.</li>
+  <li>A green thought is sleeping.</li>
+</ol>
+
+<p>1 is a proposition that represents a situation, whereas 2 is a nonsensical (unsinnig) string of signs that represents no situation at all. In that sense, 2 merely looks like a proposition; it is not one.</p>
+
+<p>Why, then, does 2 fail to represent a situation? Because the signs composing 2 have been combined in a way that violates logical form.<sup id="fnref:reading"><a href="#fn:reading" class="footnote" rel="footnote" role="doc-noteref">2</a></sup> Let us revisit the example from the previous note. Suppose the world consists of three objects a, b, c, and that their possibilities of combination are as follows.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>a</th>
+      <th>b</th>
+      <th>c</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>a</strong></td>
+      <td>╳</td>
+      <td> </td>
+      <td>╳</td>
+    </tr>
+    <tr>
+      <td><strong>b</strong></td>
+      <td> </td>
+      <td>╳</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><strong>c</strong></td>
+      <td> </td>
+      <td> </td>
+      <td>╳</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The table above shows how objects can combine, that is, the <strong>logical form</strong> of the world.<sup id="fnref:form"><a href="#fn:form" class="footnote" rel="footnote" role="doc-noteref">3</a></sup> For signs to express a proposition, they must share logical form with the world. If we analyze the sentence “The child is sleeping” down to the level of objects — say, as ab ∨ bc — it comes out as a truth-function of elementary propositions depicting states of affairs that the logical form of the world permits. But if we analyze “A green thought is sleeping” — say, as aa ∧ bb, or abc, or ed — combinations that are not permitted appear.<sup id="fnref:sachverhalt"><a href="#fn:sachverhalt" class="footnote" rel="footnote" role="doc-noteref">4</a></sup></p>
+
+<p>Wittgenstein’s idea that a proposition is a kind of picture sharing logical form with a situation is called the <strong>picture theory</strong> (3.11).</p>
+
+<h2 id="saying-and-showing">Saying and Showing</h2>
+
+<blockquote>
+  <p><strong>3.</strong> The logical picture of the facts is the thought.</p>
+</blockquote>
+
+<p>By 3.11 and 3, we can say that Wittgenstein identifies thoughts with propositions. This has the following implication: a thought that does not follow logical form is <em>not a thought</em>. It is a pseudo-thought (Scheingedanke) in the guise of a thought — just as a movement of pieces that does not follow the rules of chess is not a game of chess.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Rules of chess</th>
+      <th>Logical form</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Movement of pieces</td>
+      <td>String of signs</td>
+    </tr>
+    <tr>
+      <td>Game of chess</td>
+      <td>Proposition (= thought)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>How do we come to know the rules of chess? First, note that the rules of chess are not part of the content of a game of chess. For a game of chess is nothing more and nothing less than a sequence of movements of pieces. <strong>The rules of chess are not a chess piece.</strong></p>
+
+<p>But if we observe games of chess from a third-person point of view, we can <em>see</em>, for example, the rule that the bishop moves diagonally. Even someone unfamiliar with the rules of chess would come to <em>see</em> the rules completely, if given which games of chess are possible — even though no game ever explicitly <em>says</em> the rules.</p>
+
+<p>Applying this discussion to the Tractatus: because propositions follow logical form, they cannot speak about logical form. For content about logical form to be contained in a proposition would be like the rules of chess being contained among the chess pieces, which is impossible (if the rules of chess were one of the pieces, we would need a higher-order rule governing how the piece “rules of chess” moves). Yet what Wittgenstein seems to mean is that we can <em>see</em> the logical form of the world from which propositions are possible (4.12, 4.121, 4.1212).</p>
+
+<h3 id="paradox-of-the-tractatus">Paradox of the Tractatus</h3>
+
+<p>What is strange, however, is that Wittgenstein <em>speaks</em> about logical form in the Tractatus (2.18, 2.2, 3.315, 3.327, etc.). Isn’t this self-defeating? The answer is that it <strong>is</strong>. Wittgenstein himself is aware of this, and so he says:</p>
+
+<blockquote>
+  <p><strong>6.54</strong>   My propositions serve as elucidations in the following way: anyone who understands me eventually recognizes them as nonsensical, when he has climbed out through them — on them — over them. (He must, so to speak, throw away the ladder after he has climbed up it.) He must overcome these propositions; then he sees the world rightly.</p>
+</blockquote>
+
+<p>That is, the propositions of the Tractatus are not propositions, since they attempt to speak <em>about</em> propositions. And since propositions and thoughts coincide, the Tractatus contains no thought (Gedanke) whatsoever.</p>
+
+<p>But isn’t this, too, a contradiction? If the Tractatus has no content, then its content cannot be “The Tractatus contains no thought”! For “The Tractatus contains no thought” is itself a thought. Let us call this the problem of the <strong>liar paradox of the Tractatus</strong>.</p>
+
+<p>The liar paradox of the Tractatus is a very difficult problem, and the two interpretations of the Tractatus can be seen as diverging in how they answer it. For now, let us set it aside and return to Wittgenstein’s theory of propositions. Before kicking away the ladder, we must first climb it.</p>
+
+<h2 id="a-priori-truths">A Priori Truths</h2>
+
+<p>A truth independent of experience is called <strong>a priori</strong>. Traditionally, the a priori was conflated with necessity (true in every case) and analyticity (true without content), but since Kripke’s <em>Naming and Necessity</em> (1972), the majority view has been that the a priori and necessity must be distinguished. Since the Tractatus predates <em>Naming and Necessity</em>, it is not entirely free of conflating the a priori with necessity and analyticity.</p>
+
+<p>Wittgenstein says that an a priori truth is one whose truth is determined by logical form alone (3.04). In the case of a picture, however, to know whether it is true we must compare it with reality (2.223). Hence there is no picture that is true a priori (2.225).</p>
+
+<p>For example, consider the following two sentences.</p>
+
+<ol>
+  <li>It is raining.</li>
+  <li>It is either raining or not raining.</li>
+</ol>
+
+<p>1 represents a situation, but we can know whether it is true only by looking out the window. 2 is true without looking out the window, but it tells us nothing about the weather. That is, a proposition with content is not a priori, and an a priori proposition has no content.</p>
+
+<div class="callout callout-note" data-callout="note"><div class="callout-title"><span class="callout-icon" aria-hidden="true"></span><span class="callout-title-text">Synthetic a priori judgments</span></div><div class="callout-content"><p>For Kant, “Every event has a cause” is a judgment that is both a priori and contentful, i.e., a synthetic a priori judgment. According to the discussion above, there is no place for such judgments in Wittgenstein. He understands the law of causality not as a picture of the world but as a form of the world (6.32).</p>
+</div></div>
+
+<div class="callout callout-tip" data-callout="tip"><div class="callout-title"><span class="callout-icon" aria-hidden="true"></span><span class="callout-title-text">God and Logic</span></div><div class="callout-content"><p>Can God create a world that violates the laws of logic? Wittgenstein’s answer is no. But this does not mean that God’s power is limited; it means that the expression “an illogical world” itself represents no situation (3.031). Moving a bishop in a straight line is not playing chess unusually; it is not playing chess at all.</p>
+</div></div>
+
+<h2 id="propositional-sign">Propositional Sign</h2>
+
+<p>When a thought (= proposition) is expressed so as to be perceptible by the senses, the perceptible part — the sounds or ink marks — is called the <strong>propositional sign</strong>. A proposition is a propositional sign in its projective relation to the world (3.12).</p>
+
+\[\text{Propositional sign} \xrightarrow{\text{projection}} \text{Proposition}\]
+
+<p>Note that the propositional sign is not a collection of signs (3.142) but a <strong>fact</strong> (3.14). In the earlier example, ab and ba were distinct states of affairs. Yet “ab” and “ba” consist of the same signs. So the difference between them lies not in which signs are present but in how the signs are arranged. In short, it is the fact that “a” stands to the left of “b” that represents ab (3.1432).</p>
+
+<h2 id="names-and-propositions">Names and Propositions</h2>
+
+<p>In a completely analyzed proposition, a simple sign corresponding to an object is called a <strong>name</strong> (3.2). “Leo XIV” is grammatically a name, but since it refers to a complex, it is not a name in Wittgenstein’s sense.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Sign</th>
+      <th>World</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Name</td>
+      <td>Object</td>
+    </tr>
+    <tr>
+      <td>Elementary proposition</td>
+      <td>State of affairs</td>
+    </tr>
+    <tr>
+      <td>Proposition</td>
+      <td>Situation</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Frege held that both names and propositions have sense (Sinn) and reference (Bedeutung). According to Wittgenstein, by contrast, names have only reference and propositions have only sense (3.3). Names are like points; propositions are like arrows (3.144). A point merely indicates something, but an arrow has a direction. The direction of a proposition is that it can be true or false.</p>
+
+<h3 id="context-principle">Context Principle</h3>
+
+<blockquote>
+  <p><strong>3.3</strong> Only propositions have sense. Only in the context of a proposition does a name have reference.</p>
+</blockquote>
+
+<p>This inherits <strong>Frege’s context principle</strong>. In the previous note, we saw that an object cannot be thought of apart from its possibilities of combination with other objects. The context principle is the linguistic counterpart of this.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>World</th>
+      <th>Language</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Objects appear in states of affairs</td>
+      <td>Names refer within propositions</td>
+    </tr>
+    <tr>
+      <td>Form of an object = possibilities of combination</td>
+      <td>Form of a name = possibilities of combination</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Here, however, a circle arises. The reference of a name is elucidated through propositions containing that name. But those propositions can be understood only if the reference of the name is already known (3.263). How, then, do we enter language? One answer is that we do not first learn the reference of names and then understand propositions; rather, we grasp both <em>at once</em> as we learn how to use propositions.<sup id="fnref:circle"><a href="#fn:circle" class="footnote" rel="footnote" role="doc-noteref">5</a></sup></p>
+
+<h2 id="sign-and-symbol">Sign and Symbol</h2>
+
+<blockquote>
+  <p><strong>3.32</strong> The sign is what is sensibly perceptible in a symbol.</p>
+</blockquote>
+
+<p>The same sign can be different symbols (3.321). Consider the following three sentences.</p>
+
+<ol>
+  <li>The morning star <em>is</em> bright.</li>
+  <li>The morning star <em>is</em> the evening star.</li>
+  <li>There <em>is</em> a morning star.</li>
+</ol>
+
+<p>The single sign “is” is used as a copula in 1, as a sign of identity in 2, and as an expression of existence in 3 (3.323). That is, there is one sign and three symbols here. Wittgenstein says that the whole of philosophy is full of confusions of this kind (3.324).</p>
+
+<p>How, then, can we recognize the symbol in the sign? Wittgenstein’s answer is that we must look at how the sign is <em>used</em> (3.326).</p>
+
+<p>Let us return to the chess analogy. What makes a piece of wood a bishop? Not its shape, but the rules by which it moves. Even if you lose the bishop and replace it with a bottle cap, it is a bishop so long as it moves diagonally. Conversely, a sign that is not used according to any rule means nothing.</p>
+
+<h3 id="russells-paradox">Russell’s Paradox</h3>
+
+<p>Does the set of all sets that are not members of themselves contain itself? To block this paradox, Russell proposed the <strong>theory of types</strong>: a theory that assigns types to objects and functions and forbids a function from taking as its argument anything of the same or a higher type than itself.</p>
+
+<p>Wittgenstein says that such a theory is unnecessary. Suppose the function $F(fx)$ could be its own argument, and write $F(F(fx))$ (3.333).<sup id="fnref:notation"><a href="#fn:notation" class="footnote" rel="footnote" role="doc-noteref">6</a></sup></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Expression</th>
+      <th>Type</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>$f$</td>
+      <td>$e \to t$</td>
+    </tr>
+    <tr>
+      <td>Inner $F$</td>
+      <td>$(e \to t) \to t$</td>
+    </tr>
+    <tr>
+      <td>Outer $F$</td>
+      <td>$((e \to t) \to t) \to t$</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The two $F$s have different forms and are therefore different symbols. All they have in common is the letter “F”; they are a kind of homonym. Hence a function cannot be applied to <em>itself</em>. The paradox is not forbidden; it is not even possible in the first place.</p>
+
+<p>Here the distinction between what is said and what is shown reappears. In laying down his rules, Russell had to <em>speak</em> about the meanings of signs (3.331). But “$F$ cannot be its own argument” is a statement about logical form and so cannot be said. It <em>shows itself</em> in a correct notation.</p>
+
+<h2 id="propositions-in-logical-space">Propositions in Logical Space</h2>
+
+<p>A proposition determines a place in logical space (3.4). In the earlier example there were five states of affairs: ab, ba, bc, ca, cb. Since each state of affairs independently obtains or does not obtain, there are $2^5 = 32$ possible worlds. A proposition then divides these 32 worlds into those in which it is true and those in which it is false.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Proposition</th>
+      <th>Number of worlds in which it is true</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ab</td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <td>ab ∧ bc</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>ab ∨ bc</td>
+      <td>24</td>
+    </tr>
+    <tr>
+      <td>ab ∨ ¬ab</td>
+      <td>32</td>
+    </tr>
+    <tr>
+      <td>ab ∧ ¬ab</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The more possibilities a proposition excludes, the more it says. Tautology and contradiction are the limiting cases: the former says nothing, and the latter says the most. For this reason, the two are not nonsensical (unsinnig) but senseless (sinnlos).</p>
+
+<hr />
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:situation">
+      <p>A state of affairs (Sachverhalt) is an atomic combination of objects, which an elementary proposition depicts. When referring to what propositions in general — including complex propositions — represent, I use “situation” (Sachlage). <a href="#fnref:situation" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:reading">
+      <p>This is the view of the traditional reading. The resolute reading opposes this view on the basis of 5.4733. <a href="#fnref:reading" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:form">
+      <p>Form is the possibility of structure (2.033). Structure is the way objects are actually combined (2.032). <a href="#fnref:form" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:sachverhalt">
+      <p>Since a state of affairs is by definition a (possible) combination of objects, there are no states of affairs corresponding to aa, abc, ed, and so on in the first place. <a href="#fnref:sachverhalt" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:circle">
+      <p>In <em>Empiricism and the Philosophy of Mind</em>, Sellars develops a position emphasizing the holism of language through his critique of the “Myth of the Given.” <a href="#fnref:circle" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:notation">
+      <p>$F(fx)$ is a function that takes the function $f$ as its argument. In modern notation it is closer to $F(\lambda x. fx)$, or simply $F(f)$. Here $x$ does not stand for any particular value but marks the argument place of $f$. <a href="#fnref:notation" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="ko" style="display: none">
+      <h1 class="post-title">
         <a href="/2026/12/29/primary-truths-logic"> 라이프니츠 「제일 진리들」의 논리철학 </a>
       </h1>
     <span class="post-date">
@@ -2461,108 +3159,6 @@ T \vdash \varphi \text{ implies } T \vdash \mathrm{Prov}_T(\#\varphi).
     </li>
   </ol>
 </div>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="ko" style="display: none">
-      <h1 class="post-title">
-        <a href="/2026/12/13/quantum-immortality"> 자살을 통한 불사의 증명 </a>
-      </h1>
-    <span class="post-date">
-      13 Dec 2026
-      <a class="pdf-export" href="/2026/12/13/quantum-immortality?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/철학/'">
-        철학
-      </div>
-      
-    </div>
-     <p>두뇌는 생물학적 컴퓨터이며 의식은 두뇌의 프로그램이라는 생각은 매우 널리 퍼진 생각이다. 이것을 의식에 대한 <strong>계산주의</strong>라고 부른다. 계산주의에 따르면 고도로 발달한 컴퓨터 프로그램은 의식을 가진다. 어쩌면 현재의 인공지능은 이미 의식이 있는지도 모른다.</p>
-
-<p>현대에 널리 퍼진 또다른 생각은 <strong>다중우주론</strong>이다. 이 이론에 따르면 우주에서 확률적 양자 사건이 일어날 때마다 우주는 해당 사건이 일어난 우주와 일어나지 않은 우주로 분기한다. 가령 절반의 확률로 독극물이 퍼지는 상자에 고양이를 넣고 기다리면 우리 우주는 고양이가 죽는 우주와 고양이가 사는 우주로 분기한다.</p>
-
-<p>계산주의와 다중우주론은 공상과학에 국한되는 이야기가 아니다. 계산주의는 사실상 현대 신경과학을 지배하고 있다. 한편 다중우주론은 양자역학의 해석 문제뿐 아니라 미세조정 문제 또한 해결한다. 미세조정 문제는 우리 우주가 생명의 탄생을 위해 “미세조정”된 것으로 보인다는 문제이다. 예를 들어 우주상수 Λ의 값이 소숫점 이하 120번째 자리에서 달랐더라면 우주에는 별이 생길 수 없거나 우주 자체가 유지될 수 없다. 어떻게 이토록 희박한 확률이 실현되었을까? 다중우주론의 답은 이렇다. 상수들의 값이 제각각인 다중우주가 수없이 존재하며 우리는 그중 하나에 속해 있을 뿐이다.</p>
-
-<p>즉 계산주의와 다중우주론의 조합은 의식의 어려운 문제, 양자역학의 해석 문제, 그리고 미세조정 문제를 모두 해결한다. 가히 우리가 보유한 <em>가장 유력한 형이상학</em>이다. 유일한 단점은 검증이 불가능하다는 것이다.</p>
-
-<p>그러나 계산주의와 다중우주론을 <em>동시에</em> 검증할 수 있는 획기적인 방법이 있다면 어떻겠는가? 게다가 당신이 충분히 실행에 옮길 수 있는 방법이라면?</p>
-
-<p>실험은 다음과 같다. 밀실에 방사선 감지기와 우라늄 입자가 마주하도록 설치한다. 우라늄 입자에서 방사선이 방출되는 순간 번개탄에 불이 붙도록 감지기와 번개탄을 회로로 연결한다. 당신은 하루 종일 의식을 잃은 채 잠에 빠질 수 있는 양의 수면제를 복용하고 밀실에 들어간다.</p>
-
-<p>이것이 어떻게 다중우주론의 증명일까? 1시간마다 우라늄 입자에서 방사선이 방출될 확률이 50%라고 하자. 만약 다중우주론이 맞다면 당신은 대부분의 우주에서는 죽겠지만 1개의 우주에서는 하루를 지내고 멀쩡히 나올 것이다. 그 우주에서 이 실험을 지켜 본 사람들은 1/2²⁴ = 0.00000006의 확률이 실현되었다고 믿을지, 다중우주론에 의해 당신의 생존이 “미세조정”되었다고 믿을지 선택해야 할 것이다. 어느 쪽이 합리적인 선택인지는 분명해 보인다.</p>
-
-<p>그리고 더 좋은 소식이 있다. 당신이 이 실험을 수행한다면, 당신은 <strong>반드시</strong> 당신이 하루를 멀쩡히 지내는 우주를 경험한다. 왜냐하면 <em>죽음은 경험되지 않기 때문이다.</em></p>
-
-<p>무슨 말일까? 가령 다음과 같은 미래를 상상해 보자. 당신의 두뇌에 종양이 생겨서 제거 수술을 받아야 하는데, 수술의 위험도가 높아 수술 도중 두뇌가 괴사할 수 있다. 다행히 이 미래에는 두뇌를 완벽히 스캔하는 기술이 있다. 따라서 병원에서는 수술 직전 당신의 두뇌를 스캔하여, 만약 수술이 잘못된다면 원래의 두뇌를 긁어내고 스캔을 본딴 인공두뇌를 이식하기로 한다. 당신은 수술대에 누워 전신마취를 받고 수술이 진행되는데, 정말로 문제가 생겨 당신의 두뇌는 인공두뇌로 대체된다.</p>
-
-<p>몇 시간 후 당신은 마취에서 멀쩡히 깨어났다. 이때, 당신은 여전히 당신인가?</p>
-
-<p>계산주의에 따르면, 이 질문에 대한 답은 “그렇다”이다. 왜냐하면 당신의 두뇌를 복제한 신경망은 당신과 동일한 의식을 경험하기 때문이다. 따라서 위의 상황에서 수술 전 당신과 수술 후 당신의 동일성은, 잠을 자기 전 당신과 잠에서 일어난 후 당신의 동일성만큼 부정할 수 없는 것이다.</p>
-
-<p>그렇다면 다음의 상황을 생각해 보자. 이번에는 인공두뇌 기술이 시기상조라 인공두뇌를 처음 작동시킬 때 불발할 확률이 50%이다. 그래서 당신의 두뇌가 괴사하자 수술진은 당신의 인공두뇌를 작은 크기로 <strong>두 개</strong> 만들어서 각각 두개골 좌측과 우측에 이식한 뒤 동시에 작동시켰다. 그 결과 왼쪽 인공두뇌는 불발했지만 오른쪽 인공두뇌는 제대로 작동했다.</p>
-
-<p>몇 시간 후 당신은 마취에서 멀쩡히 깨어났다. 이때, 당신은 여전히 당신인가?</p>
-
-<p>이번에도 답은 “그렇다”일 것이다. 사실상 이번 경우는 앞선 경우와 다를 바가 없기 때문이다. 수술 전후 당신의 동일성은 잠을 자기 전 당신과 잠에서 일어난 후 당신의 동일성만큼 부정할 수 없는데, 차이점이라면 자는 동안 당신의 두뇌를 복제한 인공두뇌가 침대맡에 잠시 놓였다가 치워졌다는 것뿐이다.</p>
-
-<p>그리고 이 시점에서 독자는 나의 결론을 읽어냈을 것이다. 즉, 두 개의 인공두뇌 중 하나가 작동 즉시 불발한 경우는, 두 개의 평행우주 중 한 쪽에서 당신이 즉사한 것과 <em>동일하다</em>. 따라서 전자의 경우 당신이 경험하는 것이 마취에 빠졌다가 멀쩡히 마취에서 깨어나는 것이라면, 후자의 경우에도 당신이 경험하는 것은 밀실에 들어갔다가 멀쩡히 밀실에서 나오는 것이다.</p>
-
-<p>그러므로 계산주의와 다중우주론이 참이라면, 당신은 <strong>반드시</strong> 하루를 성공적으로 밀실에서 보내고 나오게 된다. 당신은 당신이 다중우주론을 증명하는 우주를 경험할 것이다. 당신의 의식은 다중우주의 분기들 중 당신이 생존하는 분기에 유착되어 있기 때문이다. 당신의 의식은 불사(不死)를 누린다.</p>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="en" style="display: none">
-      <h1 class="post-title">
-        <a href="/2026/12/13/quantum-immortality/en"> Proof of Immortality by Suicide </a>
-      </h1>
-    <span class="post-date">
-      13 Dec 2026
-      <a class="pdf-export" href="/2026/12/13/quantum-immortality/en?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/philosophy/'">
-        Philosophy
-      </div>
-      
-    </div>
-     <p>It is widely held that the brain is a biological computer and that consciousness is the program it runs. It is commonly called <strong>computationalism</strong> about consciousness. According to computationalism, a sufficiently advanced computer program is conscious. Perhaps today’s AI is conscious already.</p>
-
-<p>Another view that has gained wide currency is the <strong>multiverse theory</strong>. On this theory, whenever a probabilistic quantum event occurs, the universe branches into one in which the event occurs and one in which it does not. For instance, if we put a cat in a box that releases poison with probability $1/2$ and wait, our universe branches into one where the cat dies and one where the cat lives.</p>
-
-<p>Computationalism and the multiverse theory are not confined to science fiction. Computationalism is the de facto paradigm of contemporary neuroscience. The multiverse theory, meanwhile, resolves not only the interpretation problem of quantum mechanics but also the fine-tuning problem. This is the problem that our universe seems to have been “fine-tuned” for life to emerge. For example, had the cosmological constant $\Lambda$ differed at the 120th decimal place, either no star could have formed or the universe itself could not have held together. How could such a slim chance have been realized? The multiverse theory answers: there are countless universes, each with its own values of the constants, and we merely happen to be in one of them.</p>
-
-<p>Thus, the combination of computationalism and the multiverse theory resolves the hard problem of consciousness, the interpretation problem of quantum mechanics, and the fine-tuning problem all at once. It is arguably <em>the most promising metaphysics we have</em>. Its only drawback is that it cannot be tested.</p>
-
-<p>But what if there were a groundbreaking way to test computationalism and the multiverse theory <em>at the same time</em>? And what if it were something you could actually carry out?</p>
-
-<p>The experiment goes as follows. In a sealed room, set up a radiation detector facing a uranium particle. Wire the detector to a charcoal briquette so that the briquette ignites the moment the particle emits radiation. You then take enough sleeping pills to stay unconscious for a whole day, and enter the room.</p>
-
-<p>How does this prove the multiverse theory? Suppose that in any given hour, the particle emits radiation with probability 50%. If the multiverse theory is true, you will die in most branches, but in one branch you will spend the day and walk out unscathed. The onlookers in that branch will have to choose between two beliefs: that an event of probability $1/2^{24} \approx 0.00000006$ has just been realized, or that your survival has been “fine-tuned” by the multiverse. Which choice is the rational one seems clear.</p>
-
-<p>And there is better news. If you carry out this experiment, you will <strong>necessarily</strong> experience the branch in which you spend the day unscathed. For <em>death is not experienced.</em></p>
-
-<p>What does this mean? Imagine the following future. A tumor has developed in your brain and must be surgically removed. The operation is risky, and your brain may undergo necrosis on the table. Fortunately, in this future we have the technology to scan a brain perfectly. Hence the hospital scans your brain right before the operation, and decides that should anything go wrong, they will scrape out the original brain and implant an artificial one modeled on the scan. You lie on the operating table, go under general anesthesia, and the operation begins. Something does go wrong, and your brain is replaced with the artificial one.</p>
-
-<p>A few hours later, you wake up from anesthesia perfectly fine. Are you still you?</p>
-
-<p>According to computationalism, the answer is “yes.” For a neural network that duplicates your brain has the very same consciousness as you. The identity between you before the operation and you after it is thus as undeniable as the identity between you before falling asleep and you after waking up.</p>
-
-<p>Now consider a second scenario. This time artificial-brain technology is still premature: an artificial brain fails with probability 50% when it is first switched on. So when your brain undergoes necrosis, the surgical team builds <strong>two</strong> miniature copies of your artificial brain, implants one on the left side of your skull and the other on the right, and switches them on simultaneously. The left one fails; the right one works.</p>
-
-<p>A few hours later, you wake up from anesthesia perfectly fine. Are you still you?</p>
-
-<p>Again, the answer should be “yes,” since this case is in effect no different from the previous one. The identity between you before and after the operation is as undeniable as the identity between you before falling asleep and after waking up. The only difference is that, while you were asleep, a copy of your brain was briefly placed at your bedside and then cleared away.</p>
-
-<p>By now the reader will have anticipated my conclusion. Namely, the case in which one of the two artificial brains fails the moment it is switched on is <em>identical</em> to the case in which you die instantly in one of two parallel branches. Hence, if what you experience in the former case is going under anesthesia and waking up unscathed, then what you experience in the latter case is entering the sealed room and walking out unscathed.</p>
-
-<p>Therefore, if computationalism and the multiverse theory are true, you are <strong>destined</strong> to survive the day in the sealed room and walk out. You will experience the branch in which you prove the multiverse theory, because your consciousness is anchored to the branches of the multiverse in which you survive. Your consciousness enjoys immortality.</p>
 
   </div>
   <div style="margin-bottom: 6em"></div>

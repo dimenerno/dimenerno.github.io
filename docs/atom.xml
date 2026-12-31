@@ -4,13 +4,679 @@
  <title>디멘의 블로그</title>
  <link href="https://dimenerno.github.io/atom.xml" rel="self"/>
  <link href="https://dimenerno.github.io/"/>
- <updated>2026-12-30T12:33:29-08:00</updated>
+ <updated>2026-12-30T19:51:16-08:00</updated>
  <id>https://dimenerno.github.io</id>
  <author>
    <name>Jeongdam Choi</name>
    <email>dimen@stanford.edu</email>
  </author>
 
+ 
+ <entry>
+   <title>논리철학논고 대명제 3</title>
+   <link href="https://dimenerno.github.io/2026/12/30/tractatus-2"/>
+   <updated>2026-12-30T00:00:00-08:00</updated>
+   <id>https://dimenerno.github.io/2026/12/30/tractatus-2</id>
+   <content type="html">&lt;h2 id=&quot;그림-이론&quot;&gt;그림 이론&lt;/h2&gt;
+
+&lt;p&gt;Q) 무엇이 &lt;strong&gt;악보&lt;/strong&gt;를 — 그저 종이 위에 기입된 잉크 자국이 아니라 — &lt;em&gt;악보로서&lt;/em&gt; 만드는가? &lt;br /&gt;
+A) 그것이 어떤 &lt;strong&gt;음악&lt;/strong&gt;을 나타내고 있다는 사실 (4.011)&lt;/p&gt;
+
+&lt;p&gt;Q) 그렇다면 악보가 음악을 나타내는 것은 어떻게 가능한가? &lt;br /&gt;
+A) 악보와 음악이 특정 형식 — &lt;strong&gt;음악적 형식&lt;/strong&gt; — 을 공유하기 때문 (4.014)&lt;/p&gt;
+
+\[\begin{CD}
+\text{악보} @&amp;gt;{\text{음악적 형식}}&amp;gt;&amp;gt; \text{음악}
+\end{CD}\]
+
+&lt;p&gt;가령 음악은 음들의 시간열이다. 함수로 나타내면 $\mathfrak{m}: [0, 1] \to \mathbb{R}$ 이다. 즉, 음악은 2차원 형식을 지닌다. 악보는 이 2차원 형식을 공유함으로써 음악을 나타낸다. 즉, 악보에서 가로 방향은 음악의 시간적 진행을, 세로 방향은 해당 시점에 재생되는 음의 높낮이를 표현한다.&lt;/p&gt;
+
+&lt;p&gt;다른 예시로, 무엇이 &lt;strong&gt;그림&lt;/strong&gt;을 그저 캔버스 위의 얼룩 자국이 아닌 &lt;em&gt;그림으로서&lt;/em&gt; 만드는가? 그것이 어떤 &lt;strong&gt;장면&lt;/strong&gt;을 나타내고 있다는 사실이다. 그렇다면 그림이 장면을 나타내는 것은 어떻게 가능한가? 그림과 장면이 특정 형식 — &lt;strong&gt;그림적 형식&lt;/strong&gt; — 을 공유하기 때문이다. 투시와 원근법은 그림적 형식의 사례이다.&lt;/p&gt;
+
+&lt;p&gt;이 예시를 논고에 적용해 보자.&lt;/p&gt;
+
+&lt;p&gt;Q) 무엇이 &lt;strong&gt;명제&lt;/strong&gt;를 — 그저 기호의 나열이 아니라 — &lt;em&gt;명제로서&lt;/em&gt; 만드는가? &lt;br /&gt;
+A) 그것이 어떤 &lt;strong&gt;상황&lt;/strong&gt;을 나타내고 있다는 사실&lt;sup id=&quot;fnref:situation&quot;&gt;&lt;a href=&quot;#fn:situation&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p&gt;Q) 그렇다면 명제가 상황을 나타내는 것은 어떻게 가능한가? &lt;br /&gt;
+A) 명제와 상황이 특정 형식 — &lt;strong&gt;논리적 형식&lt;/strong&gt; — 을 공유하기 때문&lt;/p&gt;
+
+\[\begin{CD}
+\text{명제} @&amp;gt;{\text{논리적 형식}}&amp;gt;&amp;gt; \text{상황}
+\end{CD}, \qquad
+\begin{CD}
+\text{요소명제} @&amp;gt;{\text{논리적 형식}}&amp;gt;&amp;gt; \text{사태}
+\end{CD}\]
+
+&lt;p&gt;가령 다음 두 문장을 보자.&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;아이가 잠을 잔다.&lt;/li&gt;
+  &lt;li&gt;초록색 생각이 잠을 잔다.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;1은 상황을 나타내는 명제이지만, 2는 아무 상황도 나타내지 못하는 무의미한(unsinnig) 기호열이다. 그런 의미에서 2는 명제처럼 보일 뿐 명제가 아니다.&lt;/p&gt;
+
+&lt;p&gt;그렇다면 왜 2는 상황을 나타내지 못할까? 그것은 2를 이루는 기호들이 논리적 형식에 어긋나게 결합했기 때문이다.&lt;sup id=&quot;fnref:reading&quot;&gt;&lt;a href=&quot;#fn:reading&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;2&lt;/a&gt;&lt;/sup&gt; 이전 노트에서 다뤘던 예시를 다시 보자. 세계가 3개의 대상 a, b, c로 구성되어 있으며, 각 대상의 결합 가능성이 다음과 같다고 하자.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt; &lt;/th&gt;
+      &lt;th&gt;a&lt;/th&gt;
+      &lt;th&gt;b&lt;/th&gt;
+      &lt;th&gt;c&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;a&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;╳&lt;/td&gt;
+      &lt;td&gt; &lt;/td&gt;
+      &lt;td&gt;╳&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;b&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt; &lt;/td&gt;
+      &lt;td&gt;╳&lt;/td&gt;
+      &lt;td&gt; &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;c&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt; &lt;/td&gt;
+      &lt;td&gt; &lt;/td&gt;
+      &lt;td&gt;╳&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;위의 표는 대상들이 어떻게 결합할 수 있는지, 즉 세계의 &lt;strong&gt;논리적 형식&lt;/strong&gt;을 나타낸다.&lt;sup id=&quot;fnref:form&quot;&gt;&lt;a href=&quot;#fn:form&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;3&lt;/a&gt;&lt;/sup&gt; 기호들이 명제를 나타내기 위해서는 세계와 논리적 형식을 공유해야 한다. “아이가 잠을 잔다”라는 문장을 대상 수준으로 분석한다면 — 가령 ab ∨ bc와 같이 — 세계의 논리적 형식이 허용하는 사태를 묘사하는 요소명제들의 진리함수로 분석된다. 그러나 “초록색 생각이 잠을 잔다”를 분석하면 — 가령 aa ∧ bb, 또는 abc, 또는 ed와 같이 — 허용되지 않는 결합이 나타난다.&lt;sup id=&quot;fnref:sachverhalt&quot;&gt;&lt;a href=&quot;#fn:sachverhalt&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;4&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p&gt;명제는 상황과 논리적 형식을 공유하는 일종의 그림이라는 비트겐슈타인의 생각을 &lt;strong&gt;그림 이론&lt;/strong&gt;이라고 부른다(3.11).&lt;/p&gt;
+
+&lt;h2 id=&quot;말해지는-것과-보여지는-것&quot;&gt;말해지는 것과 보여지는 것&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;3.&lt;/strong&gt; 사실들의 논리적 그림이 사고이다.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;3.11과 3에 따라, 비트겐슈타인은 사고와 명제를 동일시한다고 말할 수 있다. 이는 다음의 함의를 가진다: 논리적 형식을 따르지 않는 사고는 &lt;em&gt;사고가 아니다&lt;/em&gt;. 그것은 사고의 위장을 한, 가짜사고(Scheingedanke)이다. 이는 체스의 규칙을 따르지 않는 기물의 움직임은 체스 게임에 해당하지 않는 것과 같다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;체스의 규칙&lt;/th&gt;
+      &lt;th&gt;논리적 형식&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;기물의 움직임&lt;/td&gt;
+      &lt;td&gt;기호들의 나열&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;체스 게임&lt;/td&gt;
+      &lt;td&gt;명제(=사고)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;체스의 규칙은 어떻게 알려지는가? 우선, 체스의 규칙은 체스 게임에 속하는 내용이 아니라는 점에 주목하자. 체스 게임은 일련의 기물들의 움직임 그 이상도 이하도 아니기 때문이다. &lt;strong&gt;체스의 규칙은 체스의 기물이 아니다.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;그러나 체스 게임을 제3자 시점에서 관찰한다면, 가령 비숍이 대각선으로 움직인다는 규칙을 &lt;em&gt;볼&lt;/em&gt; 수 있다. 체스의 규칙을 잘 모르는 사람이더라도 어떠한 체스 게임들이 가능한지가 주어진다면 체스의 규칙을 온전히 &lt;em&gt;보게&lt;/em&gt; 될 것이다. 비록 그 어떤 게임도 체스의 규칙을 명시적으로 &lt;em&gt;말해주지&lt;/em&gt; 않지만 말이다.&lt;/p&gt;
+
+&lt;p&gt;이상의 논의를 논고에 적용하면, 명제는 논리적 형식을 따르기 때문에 논리적 형식에 관해 말할 수 없다. 논리적 형식에 관한 내용이 명제에 포함되기란, 체스의 규칙이 체스의 기물에 포함되는 것과 마찬가지인데, 이는 불가능하다(만약 체스의 규칙이 기물 중 하나라면 우리는 “체스의 규칙”이라는 기물이 어떻게 움직이는지에 대한 더 상위의 규칙이 필요할 것이다). 그러나 어떠한 명제들이 가능한지로부터 세계의 논리적 형식을 &lt;em&gt;볼&lt;/em&gt; 수 있다는 것이 비트겐슈타인이 뜻하는 바로 보인다(4.12, 4.121, 4.1212).&lt;/p&gt;
+
+&lt;h3 id=&quot;논고의-역설&quot;&gt;논고의 역설&lt;/h3&gt;
+
+&lt;p&gt;그러나 이상한 점은, 비트겐슈타인이 논고에서 논리적 형식에 관해 &lt;em&gt;말하고&lt;/em&gt; 있다는 사실이다(2.18, 2.2, 3.315, 3.327 등). 이것은 자가당착이 아닌가? 대답은 자가당착이 &lt;strong&gt;맞다&lt;/strong&gt;는 것이다. 비트겐슈타인 본인이 이 사실을 알고 있으며, 그렇기에 다음과 같이 말한다.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;6.54&lt;/strong&gt;   나의 명제들은 다음과 같은 점에서 해명이다: 나를 이해하는 사람은, 만일 그가 나의 명제들을 통해—나의 명제들을 딛고서—나의 명제들을 넘어 올라간다면, 그는 결국 나의 명제들을 무의미한 것으로 인식한다. (그는 말하자면 사다리를 딛고 올라간 후에는 그 사다리를 던져 버려야 한다.) 그는 이 명제들을 극복해야 한다. 그러면 그는 세계를 올바로 본다.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;즉, 논고의 명제들은 명제&lt;em&gt;에 관해&lt;/em&gt; 말하려고 시도하기에 명제&lt;em&gt;가&lt;/em&gt; 아니다. 그리고 명제와 사고는 일치하므로, 논고는 어떠한 생각(사고; Gedanke)도 담고 있지 않다.&lt;/p&gt;
+
+&lt;p&gt;그런데 이 또한 모순이 아닌가? 논고가 어떠한 내용도 담고 있지 않다면 논고의 내용은 “논고는 어떠한 생각도 담고 있지 않다”일 수 없다! “논고는 어떠한 생각도 담고 있지 않다” 자체가 하나의 생각이기 때문이다. 이것을 &lt;strong&gt;논고의 거짓말쟁이 역설&lt;/strong&gt; 문제라고 부르자.&lt;/p&gt;
+
+&lt;p&gt;논고의 거짓말쟁이 역설은 매우 난해한 문제이며, 논고의 두 해석은 이 문제를 답하는 방식에서 갈린다고 볼 수 있다. 우선은 이 문제를 차치해 두고 비트겐슈타인의 명제론으로 돌아가 보자. 사다리를 걷어차기 전에 우선 사다리를 올라가야 할 것이다.&lt;/p&gt;
+
+&lt;h2 id=&quot;아프리오리&quot;&gt;아프리오리&lt;/h2&gt;
+
+&lt;p&gt;경험과 독립적인 참을 &lt;strong&gt;아프리오리&lt;/strong&gt;(a priori)라고 부른다. 전통적으로 아프리오리는 필연성(어떠한 경우에도 참) 및 분석성(내용이 없는 참)과 혼동되었으나 크립키의 ⟪이름과 필연⟫(1972) 이후 아프리오리와 필연성은 구별해야 한다는 것이 다수의 의견이 되었다. 논고는 ⟪이름과 필연⟫ 이전이기 때문에 아프리오리가 필연성 및 분석성과 혼동된 부분이 없지 않다.&lt;/p&gt;
+
+&lt;p&gt;비트겐슈타인은 아프리오리한 참은 논리적 형식만으로 참임이 결정된다고 말한다(3.04).그런데 그림의 경우에는 그 그림이 참인지 알기 위해서 그림을 현실과 비교해야 한다(2.223). 따라서 아프리오리하게 참인 그림은 없다(2.225).&lt;/p&gt;
+
+&lt;p&gt;일례로 다음 두 문장을 보자.&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;비가 온다.&lt;/li&gt;
+  &lt;li&gt;비가 오거나 오지 않는다.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;1은 상황을 나타내지만, 그 참은 창밖을 보아야 알 수 있다. 2는 창밖을 보지 않아도 참이지만, 날씨에 관해 아무것도 말해주지 않는다. 즉, 내용이 있는 명제는 아프리오리하지 않고, 아프리오리한 명제는 내용이 없다.&lt;/p&gt;
+
+&lt;div class=&quot;callout callout-note&quot; data-callout=&quot;note&quot;&gt;&lt;div class=&quot;callout-title&quot;&gt;&lt;span class=&quot;callout-icon&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;callout-title-text&quot;&gt;선험적 종합판단&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;callout-content&quot;&gt;&lt;p&gt;칸트에게 “모든 사건은 원인을 가진다”는 아프리오리하면서도 내용이 있는 판단, 즉 선험적 종합판단이다. 위의 논의에 따르면 비트겐슈타인에게는 이러한 판단의 자리가 없다. 그는 인과율을 세계에 관한 그림이 아니라 세계의 형식으로 이해한다(6.32).&lt;/p&gt;
+&lt;/div&gt;&lt;/div&gt;
+
+&lt;div class=&quot;callout callout-tip&quot; data-callout=&quot;tip&quot;&gt;&lt;div class=&quot;callout-title&quot;&gt;&lt;span class=&quot;callout-icon&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;callout-title-text&quot;&gt;신의 능력&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;callout-content&quot;&gt;&lt;p&gt;신은 논리 법칙에 어긋나는 세계를 창조할 수 있는가? 비트겐슈타인의 답은 부정적이다. 그러나 이는 신의 능력에 한계가 있다는 뜻이 아니라, “비논리적인 세계”라는 표현 자체가 아무 상황을 나타내지 않는다는 뜻이다(3.031). 비숍을 직선으로 움직이는 것은 체스를 특이하게 두는 것이 아니라 체스를 두지 않는 것이다.&lt;/p&gt;
+&lt;/div&gt;&lt;/div&gt;
+
+&lt;h2 id=&quot;명제기호&quot;&gt;명제기호&lt;/h2&gt;
+
+&lt;p&gt;사고(=명제)를 감각적으로 지각 가능하게 표현하였을 때 지각 가능한 부분, 즉 소리나 잉크 자국을 &lt;strong&gt;명제기호&lt;/strong&gt;라고 부른다. 명제는 세계와 투영적 관계에 놓인 명제기호이다(3.12).&lt;/p&gt;
+
+\[\text{명제기호} \xrightarrow{\text{투영}} \text{명제}\]
+
+&lt;p&gt;명제기호는 기호들의 집합이 아니라(3.142) 하나의 &lt;strong&gt;사실&lt;/strong&gt;임에 주목하라(3.14). 앞의 예시에서 ab와 ba는 서로 다른 사태였다. 그런데 “ab”와 “ba”는 같은 기호들로 이루어져 있다. 따라서 둘의 차이는 어떤 기호가 있는지가 아니라, 기호들이 어떻게 배열되어 있는지에 있다. 요컨대 “a”가 “b”의 왼쪽에 있다는 사실이 ab를 나타내는 것이다(3.1432).&lt;/p&gt;
+
+&lt;h2 id=&quot;이름과-명제&quot;&gt;이름과 명제&lt;/h2&gt;
+
+&lt;p&gt;완전히 분석된 명제에서, 대상에 대응하는 단순한 기호를 &lt;strong&gt;이름&lt;/strong&gt;이라고 부른다(3.2). “레오 14세”는 문법적으로는 이름이지만, 복합체를 가리키므로 비트겐슈타인적 의미에서 이름은 아니다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;기호&lt;/th&gt;
+      &lt;th&gt;세계&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;이름&lt;/td&gt;
+      &lt;td&gt;대상&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;요소명제&lt;/td&gt;
+      &lt;td&gt;사태&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;명제&lt;/td&gt;
+      &lt;td&gt;상황&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;프레게는 이름과 명제가 모두 뜻(Sinn)과 지시체(Bedeutung)를 가진다고 보았다. 반면 비트겐슈타인에 따르면 이름은 지시체만을, 명제는 뜻만을 가진다(3.3). 이름은 점과 같고, 명제는 화살과 같다(3.144). 점은 무언가를 가리킬 뿐이지만, 화살에는 방향이 있다. 명제의 방향이란 참일 수도, 거짓일 수도 있다는 것이다.&lt;/p&gt;
+
+&lt;h3 id=&quot;맥락-원리&quot;&gt;맥락 원리&lt;/h3&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;3.3&lt;/strong&gt; 명제만이 뜻을 가진다. 오직 명제의 맥락 속에서만 이름은 지시체를 가진다.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;이는 &lt;strong&gt;프레게의 맥락 원리&lt;/strong&gt;를 계승한 것이다. 이전 노트에서 우리는 대상이 다른 대상들과의 결합 가능성을 떠나서는 생각될 수 없음을 보았다. 맥락 원리는 이것의 언어적 대응물이다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;세계&lt;/th&gt;
+      &lt;th&gt;언어&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;대상은 사태 속에서 나타남&lt;/td&gt;
+      &lt;td&gt;이름은 명제 속에서 지시함&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;대상의 형식 = 결합 가능성&lt;/td&gt;
+      &lt;td&gt;이름의 형식 = 결합 가능성&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;그런데 여기서 순환이 발생한다. 이름의 지시체는 그 이름이 포함된 명제를 통해 해명된다. 그러나 그 명제는 이름의 지시체를 이미 알고 있어야만 이해될 수 있다(3.263). 그렇다면 우리는 언어에 어떻게 진입하는가? 한 가지 답은, 이름의 지시체를 먼저 알고 나서 명제를 이해하는 것이 아니라, 명제를 사용하는 법을 익히면서 둘을 &lt;em&gt;한꺼번에&lt;/em&gt; 파악한다는 것이다.&lt;sup id=&quot;fnref:circle&quot;&gt;&lt;a href=&quot;#fn:circle&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;5&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;기호와-상징&quot;&gt;기호와 상징&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;3.32&lt;/strong&gt; 기호는 상징에서 감각적으로 지각 가능한 것이다.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;같은 기호가 서로 다른 상징일 수 있다(3.321). 다음 세 문장을 보자.&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;The morning star &lt;em&gt;is&lt;/em&gt; bright.&lt;/li&gt;
+  &lt;li&gt;The morning star &lt;em&gt;is&lt;/em&gt; the evening star.&lt;/li&gt;
+  &lt;li&gt;There &lt;em&gt;is&lt;/em&gt; a morning star.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;“is”라는 하나의 기호가 1에서는 계사로, 2에서는 동일성 기호로, 3에서는 존재의 표현으로 사용되었다(3.323). 즉, 여기에는 하나의 기호와 세 개의 상징이 있다. 비트겐슈타인은 철학 전체가 이런 종류의 혼동으로 가득 차 있다고 말한다(3.324).&lt;/p&gt;
+
+&lt;p&gt;그렇다면 기호로부터 상징을 어떻게 알아볼 수 있는가? 비트겐슈타인의 답은, 기호가 &lt;em&gt;사용되는&lt;/em&gt; 방식을 보아야 한다는 것이다(3.326).&lt;/p&gt;
+
+&lt;p&gt;체스의 비유로 돌아가자. 무엇이 나무 조각을 비숍으로 만드는가? 그 모양이 아니라, 그것이 움직이는 규칙이다. 비숍을 잃어버려 병뚜껑으로 대신하더라도, 대각선으로 움직이는 한 그것은 비숍이다. 반대로 아무 규칙에 따라서도 사용되지 않는 기호는 아무것도 의미하지 않는다.&lt;/p&gt;
+
+&lt;h3 id=&quot;러셀의-역설&quot;&gt;러셀의 역설&lt;/h3&gt;
+
+&lt;p&gt;자기 자신을 원소로 가지지 않는 집합들의 집합은 자기 자신을 원소로 가지는가? 이 역설을 막기 위해 러셀은 &lt;strong&gt;유형 이론&lt;/strong&gt;을 제시한다. 대상과 함수에 유형을 부여하고, 함수가 자신과 같거나 더 높은 유형의 것을 논항으로 취하는 것을 금지하는 이론이다.&lt;/p&gt;
+
+&lt;p&gt;비트겐슈타인은 이러한 이론이 불필요하다고 말한다. 함수 $F(fx)$가 자기 자신의 논항이 될 수 있다고 가정하고, $F(F(fx))$라고 써 보자(3.333).&lt;sup id=&quot;fnref:notation&quot;&gt;&lt;a href=&quot;#fn:notation&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;6&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;표현&lt;/th&gt;
+      &lt;th&gt;유형&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;$f$&lt;/td&gt;
+      &lt;td&gt;$e \to t$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;안쪽 $F$&lt;/td&gt;
+      &lt;td&gt;$(e \to t) \to t$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;바깥쪽 $F$&lt;/td&gt;
+      &lt;td&gt;$((e \to t) \to t) \to t$&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;두 $F$는 형식이 다르므로 서로 다른 상징이다. 공통된 것은 “F”라는 글자뿐으로, 일종의 동음이의어(homophone)이다. 따라서 함수는 &lt;em&gt;자기 자신&lt;/em&gt;에 적용될 수 없다. 역설은 금지되는 것이 아니라 애초에 가능하지 않다.&lt;/p&gt;
+
+&lt;p&gt;여기서 말해지는 것과 보여지는 것의 구별이 다시 등장한다. 러셀은 규칙을 세우면서 기호의 의미에 관해 &lt;em&gt;말해야&lt;/em&gt; 했다(3.331). 그러나 “$F$는 자기 자신의 논항이 될 수 없다”는 논리적 형식에 관한 진술이므로 말해질 수 없다. 그것은 올바른 표기법에서 저절로 &lt;em&gt;보여진다&lt;/em&gt;.&lt;/p&gt;
+
+&lt;h2 id=&quot;논리적-공간-속의-명제&quot;&gt;논리적 공간 속의 명제&lt;/h2&gt;
+
+&lt;p&gt;명제는 논리적 공간 속의 한 장소를 규정한다(3.4). 앞의 예시에는 ab, ba, bc, ca, cb라는 다섯 가지 사태가 있었다. 각 사태는 독립적으로 성립하거나 성립하지 않으므로, 가능한 세계는 $2^5 = 32$가지이다. 이때 명제는 32가지 세계를 자신이 참이 되는 세계와 거짓이 되는 세계로 나눈다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;명제&lt;/th&gt;
+      &lt;th&gt;참이 되는 세계의 수&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ab&lt;/td&gt;
+      &lt;td&gt;16&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ab ∧ bc&lt;/td&gt;
+      &lt;td&gt;8&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ab ∨ bc&lt;/td&gt;
+      &lt;td&gt;24&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ab ∨ ¬ab&lt;/td&gt;
+      &lt;td&gt;32&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ab ∧ ¬ab&lt;/td&gt;
+      &lt;td&gt;0&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;많은 가능성을 배제하는 명제일수록 많은 것을 말한다. 동어반복과 모순은 극단적 경우로, 전자는 아무 것을 말하지 않고 후자는 가장 많은 것을 말한다. 그 이유에서 둘은 무의미(unsinnig)하지 않지만 의미를 결여한다(sinnlos).&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;div class=&quot;footnotes&quot; role=&quot;doc-endnotes&quot;&gt;
+  &lt;ol&gt;
+    &lt;li id=&quot;fn:situation&quot;&gt;
+      &lt;p&gt;사태(Sachverhalt)는 대상들의 원자적 결합으로, 요소명제가 묘사하는 것이다. 복합명제까지 포함하여 명제 일반이 나타내는 것을 가리킬 때는 상황(Sachlage)이라고 쓴다. &lt;a href=&quot;#fnref:situation&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:reading&quot;&gt;
+      &lt;p&gt;이것은 전통적 독해의 견해이다. 단호한 독해는 5.4733을 근거로 이 견해에 반대한다. &lt;a href=&quot;#fnref:reading&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:form&quot;&gt;
+      &lt;p&gt;형식은 구조의 가능성이다(2.033). 구조는 대상들이 실제로 결합해 있는 방식이다(2.032). &lt;a href=&quot;#fnref:form&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:sachverhalt&quot;&gt;
+      &lt;p&gt;사태의 정의 자체가 (가능한) 대상들의 결합이므로, aa, abc, ed 등에 대응하는 사태는 애초에 없다. &lt;a href=&quot;#fnref:sachverhalt&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:circle&quot;&gt;
+      &lt;p&gt;셀라스는 ⟪경험론과 마음 철학⟫에서 “소여의 신화(Myth of the Given)”를 통해 언어의 총체성을 강조하는 입장을 개진한다. &lt;a href=&quot;#fnref:circle&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:notation&quot;&gt;
+      &lt;p&gt;$F(fx)$는 함수 $f$를 논항으로 받는 함수이다. 현대식으로 적으면 $F(\lambda x. fx)$, 또는 단순히 $F(f)$에 더 가깝다. $x$는 특정한 값이 아니라 $f$의 논항 자리를 표시한다. &lt;a href=&quot;#fnref:notation&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/div&gt;
+</content>
+ </entry>
+ 
+ <entry>
+   <title>Tractatus, Proposition 3</title>
+   <link href="https://dimenerno.github.io/2026/12/30/tractatus-2/en"/>
+   <updated>2026-12-30T00:00:00-08:00</updated>
+   <id>https://dimenerno.github.io/2026/12/30/tractatus-2/tractatus-2-en</id>
+   <content type="html">&lt;h2 id=&quot;picture-theory&quot;&gt;Picture Theory&lt;/h2&gt;
+
+&lt;p&gt;Q) What makes a &lt;strong&gt;score&lt;/strong&gt; a score &lt;em&gt;as such&lt;/em&gt; — rather than mere ink marks inscribed on paper? &lt;br /&gt;
+A) The fact that it represents some &lt;strong&gt;music&lt;/strong&gt; (4.011)&lt;/p&gt;
+
+&lt;p&gt;Q) Then how is it possible for a score to represent music? &lt;br /&gt;
+A) Because the score and the music share a certain form — &lt;strong&gt;musical form&lt;/strong&gt; (4.014)&lt;/p&gt;
+
+\[\begin{CD}
+\text{Score} @&amp;gt;{\text{musical form}}&amp;gt;&amp;gt; \text{Music}
+\end{CD}\]
+
+&lt;p&gt;For instance, music is a temporal sequence of pitches. As a function, it is $\mathfrak{m}: [0, 1] \to \mathbb{R}$. That is, music has a two-dimensional form. A score represents music by sharing this two-dimensional form: the horizontal direction of the score expresses the temporal progression of the music, and the vertical direction expresses the pitch of the note played at that moment.&lt;/p&gt;
+
+&lt;p&gt;As another example, what makes a &lt;strong&gt;picture&lt;/strong&gt; a picture &lt;em&gt;as such&lt;/em&gt;, rather than mere stains on a canvas? The fact that it represents some &lt;strong&gt;scene&lt;/strong&gt;. Then how is it possible for a picture to represent a scene? Because the picture and the scene share a certain form — &lt;strong&gt;pictorial form&lt;/strong&gt;. Perspective and foreshortening are instances of pictorial form.&lt;/p&gt;
+
+&lt;p&gt;Let us apply these examples to the Tractatus.&lt;/p&gt;
+
+&lt;p&gt;Q) What makes a &lt;strong&gt;proposition&lt;/strong&gt; a proposition &lt;em&gt;as such&lt;/em&gt; — rather than a mere string of signs? &lt;br /&gt;
+A) The fact that it represents some &lt;strong&gt;situation&lt;/strong&gt;&lt;sup id=&quot;fnref:situation&quot;&gt;&lt;a href=&quot;#fn:situation&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p&gt;Q) Then how is it possible for a proposition to represent a situation? &lt;br /&gt;
+A) Because the proposition and the situation share a certain form — &lt;strong&gt;logical form&lt;/strong&gt;&lt;/p&gt;
+
+\[\begin{CD}
+\text{Proposition} @&amp;gt;{\text{logical form}}&amp;gt;&amp;gt; \text{Situation}
+\end{CD}, \qquad
+\begin{CD}
+\text{Elementary proposition} @&amp;gt;{\text{logical form}}&amp;gt;&amp;gt; \text{State of affairs}
+\end{CD}\]
+
+&lt;p&gt;For example, consider the following two sentences.&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;The child is sleeping.&lt;/li&gt;
+  &lt;li&gt;A green thought is sleeping.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;1 is a proposition that represents a situation, whereas 2 is a nonsensical (unsinnig) string of signs that represents no situation at all. In that sense, 2 merely looks like a proposition; it is not one.&lt;/p&gt;
+
+&lt;p&gt;Why, then, does 2 fail to represent a situation? Because the signs composing 2 have been combined in a way that violates logical form.&lt;sup id=&quot;fnref:reading&quot;&gt;&lt;a href=&quot;#fn:reading&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;2&lt;/a&gt;&lt;/sup&gt; Let us revisit the example from the previous note. Suppose the world consists of three objects a, b, c, and that their possibilities of combination are as follows.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt; &lt;/th&gt;
+      &lt;th&gt;a&lt;/th&gt;
+      &lt;th&gt;b&lt;/th&gt;
+      &lt;th&gt;c&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;a&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;╳&lt;/td&gt;
+      &lt;td&gt; &lt;/td&gt;
+      &lt;td&gt;╳&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;b&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt; &lt;/td&gt;
+      &lt;td&gt;╳&lt;/td&gt;
+      &lt;td&gt; &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;c&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt; &lt;/td&gt;
+      &lt;td&gt; &lt;/td&gt;
+      &lt;td&gt;╳&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;The table above shows how objects can combine, that is, the &lt;strong&gt;logical form&lt;/strong&gt; of the world.&lt;sup id=&quot;fnref:form&quot;&gt;&lt;a href=&quot;#fn:form&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;3&lt;/a&gt;&lt;/sup&gt; For signs to express a proposition, they must share logical form with the world. If we analyze the sentence “The child is sleeping” down to the level of objects — say, as ab ∨ bc — it comes out as a truth-function of elementary propositions depicting states of affairs that the logical form of the world permits. But if we analyze “A green thought is sleeping” — say, as aa ∧ bb, or abc, or ed — combinations that are not permitted appear.&lt;sup id=&quot;fnref:sachverhalt&quot;&gt;&lt;a href=&quot;#fn:sachverhalt&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;4&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p&gt;Wittgenstein’s idea that a proposition is a kind of picture sharing logical form with a situation is called the &lt;strong&gt;picture theory&lt;/strong&gt; (3.11).&lt;/p&gt;
+
+&lt;h2 id=&quot;saying-and-showing&quot;&gt;Saying and Showing&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;3.&lt;/strong&gt; The logical picture of the facts is the thought.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;By 3.11 and 3, we can say that Wittgenstein identifies thoughts with propositions. This has the following implication: a thought that does not follow logical form is &lt;em&gt;not a thought&lt;/em&gt;. It is a pseudo-thought (Scheingedanke) in the guise of a thought — just as a movement of pieces that does not follow the rules of chess is not a game of chess.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Rules of chess&lt;/th&gt;
+      &lt;th&gt;Logical form&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Movement of pieces&lt;/td&gt;
+      &lt;td&gt;String of signs&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Game of chess&lt;/td&gt;
+      &lt;td&gt;Proposition (= thought)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;How do we come to know the rules of chess? First, note that the rules of chess are not part of the content of a game of chess. For a game of chess is nothing more and nothing less than a sequence of movements of pieces. &lt;strong&gt;The rules of chess are not a chess piece.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;But if we observe games of chess from a third-person point of view, we can &lt;em&gt;see&lt;/em&gt;, for example, the rule that the bishop moves diagonally. Even someone unfamiliar with the rules of chess would come to &lt;em&gt;see&lt;/em&gt; the rules completely, if given which games of chess are possible — even though no game ever explicitly &lt;em&gt;says&lt;/em&gt; the rules.&lt;/p&gt;
+
+&lt;p&gt;Applying this discussion to the Tractatus: because propositions follow logical form, they cannot speak about logical form. For content about logical form to be contained in a proposition would be like the rules of chess being contained among the chess pieces, which is impossible (if the rules of chess were one of the pieces, we would need a higher-order rule governing how the piece “rules of chess” moves). Yet what Wittgenstein seems to mean is that we can &lt;em&gt;see&lt;/em&gt; the logical form of the world from which propositions are possible (4.12, 4.121, 4.1212).&lt;/p&gt;
+
+&lt;h3 id=&quot;paradox-of-the-tractatus&quot;&gt;Paradox of the Tractatus&lt;/h3&gt;
+
+&lt;p&gt;What is strange, however, is that Wittgenstein &lt;em&gt;speaks&lt;/em&gt; about logical form in the Tractatus (2.18, 2.2, 3.315, 3.327, etc.). Isn’t this self-defeating? The answer is that it &lt;strong&gt;is&lt;/strong&gt;. Wittgenstein himself is aware of this, and so he says:&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;6.54&lt;/strong&gt;   My propositions serve as elucidations in the following way: anyone who understands me eventually recognizes them as nonsensical, when he has climbed out through them — on them — over them. (He must, so to speak, throw away the ladder after he has climbed up it.) He must overcome these propositions; then he sees the world rightly.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;That is, the propositions of the Tractatus are not propositions, since they attempt to speak &lt;em&gt;about&lt;/em&gt; propositions. And since propositions and thoughts coincide, the Tractatus contains no thought (Gedanke) whatsoever.&lt;/p&gt;
+
+&lt;p&gt;But isn’t this, too, a contradiction? If the Tractatus has no content, then its content cannot be “The Tractatus contains no thought”! For “The Tractatus contains no thought” is itself a thought. Let us call this the problem of the &lt;strong&gt;liar paradox of the Tractatus&lt;/strong&gt;.&lt;/p&gt;
+
+&lt;p&gt;The liar paradox of the Tractatus is a very difficult problem, and the two interpretations of the Tractatus can be seen as diverging in how they answer it. For now, let us set it aside and return to Wittgenstein’s theory of propositions. Before kicking away the ladder, we must first climb it.&lt;/p&gt;
+
+&lt;h2 id=&quot;a-priori-truths&quot;&gt;A Priori Truths&lt;/h2&gt;
+
+&lt;p&gt;A truth independent of experience is called &lt;strong&gt;a priori&lt;/strong&gt;. Traditionally, the a priori was conflated with necessity (true in every case) and analyticity (true without content), but since Kripke’s &lt;em&gt;Naming and Necessity&lt;/em&gt; (1972), the majority view has been that the a priori and necessity must be distinguished. Since the Tractatus predates &lt;em&gt;Naming and Necessity&lt;/em&gt;, it is not entirely free of conflating the a priori with necessity and analyticity.&lt;/p&gt;
+
+&lt;p&gt;Wittgenstein says that an a priori truth is one whose truth is determined by logical form alone (3.04). In the case of a picture, however, to know whether it is true we must compare it with reality (2.223). Hence there is no picture that is true a priori (2.225).&lt;/p&gt;
+
+&lt;p&gt;For example, consider the following two sentences.&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;It is raining.&lt;/li&gt;
+  &lt;li&gt;It is either raining or not raining.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;1 represents a situation, but we can know whether it is true only by looking out the window. 2 is true without looking out the window, but it tells us nothing about the weather. That is, a proposition with content is not a priori, and an a priori proposition has no content.&lt;/p&gt;
+
+&lt;div class=&quot;callout callout-note&quot; data-callout=&quot;note&quot;&gt;&lt;div class=&quot;callout-title&quot;&gt;&lt;span class=&quot;callout-icon&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;callout-title-text&quot;&gt;Synthetic a priori judgments&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;callout-content&quot;&gt;&lt;p&gt;For Kant, “Every event has a cause” is a judgment that is both a priori and contentful, i.e., a synthetic a priori judgment. According to the discussion above, there is no place for such judgments in Wittgenstein. He understands the law of causality not as a picture of the world but as a form of the world (6.32).&lt;/p&gt;
+&lt;/div&gt;&lt;/div&gt;
+
+&lt;div class=&quot;callout callout-tip&quot; data-callout=&quot;tip&quot;&gt;&lt;div class=&quot;callout-title&quot;&gt;&lt;span class=&quot;callout-icon&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;callout-title-text&quot;&gt;God and Logic&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;callout-content&quot;&gt;&lt;p&gt;Can God create a world that violates the laws of logic? Wittgenstein’s answer is no. But this does not mean that God’s power is limited; it means that the expression “an illogical world” itself represents no situation (3.031). Moving a bishop in a straight line is not playing chess unusually; it is not playing chess at all.&lt;/p&gt;
+&lt;/div&gt;&lt;/div&gt;
+
+&lt;h2 id=&quot;propositional-sign&quot;&gt;Propositional Sign&lt;/h2&gt;
+
+&lt;p&gt;When a thought (= proposition) is expressed so as to be perceptible by the senses, the perceptible part — the sounds or ink marks — is called the &lt;strong&gt;propositional sign&lt;/strong&gt;. A proposition is a propositional sign in its projective relation to the world (3.12).&lt;/p&gt;
+
+\[\text{Propositional sign} \xrightarrow{\text{projection}} \text{Proposition}\]
+
+&lt;p&gt;Note that the propositional sign is not a collection of signs (3.142) but a &lt;strong&gt;fact&lt;/strong&gt; (3.14). In the earlier example, ab and ba were distinct states of affairs. Yet “ab” and “ba” consist of the same signs. So the difference between them lies not in which signs are present but in how the signs are arranged. In short, it is the fact that “a” stands to the left of “b” that represents ab (3.1432).&lt;/p&gt;
+
+&lt;h2 id=&quot;names-and-propositions&quot;&gt;Names and Propositions&lt;/h2&gt;
+
+&lt;p&gt;In a completely analyzed proposition, a simple sign corresponding to an object is called a &lt;strong&gt;name&lt;/strong&gt; (3.2). “Leo XIV” is grammatically a name, but since it refers to a complex, it is not a name in Wittgenstein’s sense.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Sign&lt;/th&gt;
+      &lt;th&gt;World&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Name&lt;/td&gt;
+      &lt;td&gt;Object&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Elementary proposition&lt;/td&gt;
+      &lt;td&gt;State of affairs&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Proposition&lt;/td&gt;
+      &lt;td&gt;Situation&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;Frege held that both names and propositions have sense (Sinn) and reference (Bedeutung). According to Wittgenstein, by contrast, names have only reference and propositions have only sense (3.3). Names are like points; propositions are like arrows (3.144). A point merely indicates something, but an arrow has a direction. The direction of a proposition is that it can be true or false.&lt;/p&gt;
+
+&lt;h3 id=&quot;context-principle&quot;&gt;Context Principle&lt;/h3&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;3.3&lt;/strong&gt; Only propositions have sense. Only in the context of a proposition does a name have reference.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;This inherits &lt;strong&gt;Frege’s context principle&lt;/strong&gt;. In the previous note, we saw that an object cannot be thought of apart from its possibilities of combination with other objects. The context principle is the linguistic counterpart of this.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;World&lt;/th&gt;
+      &lt;th&gt;Language&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Objects appear in states of affairs&lt;/td&gt;
+      &lt;td&gt;Names refer within propositions&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Form of an object = possibilities of combination&lt;/td&gt;
+      &lt;td&gt;Form of a name = possibilities of combination&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;Here, however, a circle arises. The reference of a name is elucidated through propositions containing that name. But those propositions can be understood only if the reference of the name is already known (3.263). How, then, do we enter language? One answer is that we do not first learn the reference of names and then understand propositions; rather, we grasp both &lt;em&gt;at once&lt;/em&gt; as we learn how to use propositions.&lt;sup id=&quot;fnref:circle&quot;&gt;&lt;a href=&quot;#fn:circle&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;5&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;sign-and-symbol&quot;&gt;Sign and Symbol&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;3.32&lt;/strong&gt; The sign is what is sensibly perceptible in a symbol.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;The same sign can be different symbols (3.321). Consider the following three sentences.&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;The morning star &lt;em&gt;is&lt;/em&gt; bright.&lt;/li&gt;
+  &lt;li&gt;The morning star &lt;em&gt;is&lt;/em&gt; the evening star.&lt;/li&gt;
+  &lt;li&gt;There &lt;em&gt;is&lt;/em&gt; a morning star.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;The single sign “is” is used as a copula in 1, as a sign of identity in 2, and as an expression of existence in 3 (3.323). That is, there is one sign and three symbols here. Wittgenstein says that the whole of philosophy is full of confusions of this kind (3.324).&lt;/p&gt;
+
+&lt;p&gt;How, then, can we recognize the symbol in the sign? Wittgenstein’s answer is that we must look at how the sign is &lt;em&gt;used&lt;/em&gt; (3.326).&lt;/p&gt;
+
+&lt;p&gt;Let us return to the chess analogy. What makes a piece of wood a bishop? Not its shape, but the rules by which it moves. Even if you lose the bishop and replace it with a bottle cap, it is a bishop so long as it moves diagonally. Conversely, a sign that is not used according to any rule means nothing.&lt;/p&gt;
+
+&lt;h3 id=&quot;russells-paradox&quot;&gt;Russell’s Paradox&lt;/h3&gt;
+
+&lt;p&gt;Does the set of all sets that are not members of themselves contain itself? To block this paradox, Russell proposed the &lt;strong&gt;theory of types&lt;/strong&gt;: a theory that assigns types to objects and functions and forbids a function from taking as its argument anything of the same or a higher type than itself.&lt;/p&gt;
+
+&lt;p&gt;Wittgenstein says that such a theory is unnecessary. Suppose the function $F(fx)$ could be its own argument, and write $F(F(fx))$ (3.333).&lt;sup id=&quot;fnref:notation&quot;&gt;&lt;a href=&quot;#fn:notation&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;6&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Expression&lt;/th&gt;
+      &lt;th&gt;Type&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;$f$&lt;/td&gt;
+      &lt;td&gt;$e \to t$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Inner $F$&lt;/td&gt;
+      &lt;td&gt;$(e \to t) \to t$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Outer $F$&lt;/td&gt;
+      &lt;td&gt;$((e \to t) \to t) \to t$&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;The two $F$s have different forms and are therefore different symbols. All they have in common is the letter “F”; they are a kind of homonym. Hence a function cannot be applied to &lt;em&gt;itself&lt;/em&gt;. The paradox is not forbidden; it is not even possible in the first place.&lt;/p&gt;
+
+&lt;p&gt;Here the distinction between what is said and what is shown reappears. In laying down his rules, Russell had to &lt;em&gt;speak&lt;/em&gt; about the meanings of signs (3.331). But “$F$ cannot be its own argument” is a statement about logical form and so cannot be said. It &lt;em&gt;shows itself&lt;/em&gt; in a correct notation.&lt;/p&gt;
+
+&lt;h2 id=&quot;propositions-in-logical-space&quot;&gt;Propositions in Logical Space&lt;/h2&gt;
+
+&lt;p&gt;A proposition determines a place in logical space (3.4). In the earlier example there were five states of affairs: ab, ba, bc, ca, cb. Since each state of affairs independently obtains or does not obtain, there are $2^5 = 32$ possible worlds. A proposition then divides these 32 worlds into those in which it is true and those in which it is false.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Proposition&lt;/th&gt;
+      &lt;th&gt;Number of worlds in which it is true&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ab&lt;/td&gt;
+      &lt;td&gt;16&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ab ∧ bc&lt;/td&gt;
+      &lt;td&gt;8&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ab ∨ bc&lt;/td&gt;
+      &lt;td&gt;24&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ab ∨ ¬ab&lt;/td&gt;
+      &lt;td&gt;32&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ab ∧ ¬ab&lt;/td&gt;
+      &lt;td&gt;0&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;The more possibilities a proposition excludes, the more it says. Tautology and contradiction are the limiting cases: the former says nothing, and the latter says the most. For this reason, the two are not nonsensical (unsinnig) but senseless (sinnlos).&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;div class=&quot;footnotes&quot; role=&quot;doc-endnotes&quot;&gt;
+  &lt;ol&gt;
+    &lt;li id=&quot;fn:situation&quot;&gt;
+      &lt;p&gt;A state of affairs (Sachverhalt) is an atomic combination of objects, which an elementary proposition depicts. When referring to what propositions in general — including complex propositions — represent, I use “situation” (Sachlage). &lt;a href=&quot;#fnref:situation&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:reading&quot;&gt;
+      &lt;p&gt;This is the view of the traditional reading. The resolute reading opposes this view on the basis of 5.4733. &lt;a href=&quot;#fnref:reading&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:form&quot;&gt;
+      &lt;p&gt;Form is the possibility of structure (2.033). Structure is the way objects are actually combined (2.032). &lt;a href=&quot;#fnref:form&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:sachverhalt&quot;&gt;
+      &lt;p&gt;Since a state of affairs is by definition a (possible) combination of objects, there are no states of affairs corresponding to aa, abc, ed, and so on in the first place. &lt;a href=&quot;#fnref:sachverhalt&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:circle&quot;&gt;
+      &lt;p&gt;In &lt;em&gt;Empiricism and the Philosophy of Mind&lt;/em&gt;, Sellars develops a position emphasizing the holism of language through his critique of the “Myth of the Given.” &lt;a href=&quot;#fnref:circle&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li id=&quot;fn:notation&quot;&gt;
+      &lt;p&gt;$F(fx)$ is a function that takes the function $f$ as its argument. In modern notation it is closer to $F(\lambda x. fx)$, or simply $F(f)$. Here $x$ does not stand for any particular value but marks the argument place of $f$. &lt;a href=&quot;#fnref:notation&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/div&gt;
+</content>
+ </entry>
  
  <entry>
    <title>라이프니츠 「제일 진리들」의 논리철학</title>

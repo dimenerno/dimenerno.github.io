@@ -444,6 +444,171 @@
   
     <div class="post fade-in-section" data-lang="en" style="display: none">
       <h1 class="post-title">
+        <a href="/2026/10/15/poincare-eternal-return/en"> Proving Eternal Recurrence from the Poincaré Recurrence Theorem </a>
+      </h1>
+    <span class="post-date">
+      15 Oct 2026
+      <a class="pdf-export" href="/2026/10/15/poincare-eternal-return/en?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/philosophy/'">
+        Philosophy
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/physics/'">
+        Physics
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/mechanics/'">
+        Mechanics
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/measure-theory/'">
+        Measure Theory
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/essay/'">
+        Essay
+      </div>
+      
+    </div>
+     <p>In <em>The Gay Science</em>, Nietzsche presents a famous thought experiment. What if, one day a demon comes to you and whispers that you will have to live the life you are now living once again, in exactly the same order, and innumerable times more?</p>
+
+<p>Eternal recurrence is usually read as an existential thought experiment. But in his unpublished notebooks, Nietzsche also attempted to prove it as a cosmological fact. And I do not think this attempt is a fanciful one.</p>
+
+<p>In this post, I formulate and prove a restricted form of eternal recurrence in the language of measure-theoretic dynamical systems. To state the conclusion, from the Poincaré recurrence theorem and reasonable hypotheses about spacetime, one can show the following.</p>
+
+<blockquote>
+  <p>In almost every world, every finite segment of history recurs infinitely often in an arbitrarily close form.</p>
+</blockquote>
+
+<p>Of course, “almost every” and “arbitrarily close” are doing a great deal of work here. More on these qualifications mean are discussed in the final section.</p>
+
+<h2 id="setup">Setup</h2>
+
+<p>Throughout, $X$ is a <strong>separable metric space</strong>, i.e. $X$ has a countable dense subset. If we suppose that our universe is a cube filled with finitely many particles, then the state space of the universe is $X = [0, 1]^{6n}$ (where $n$ is the total number of particles in the universe), and $([0, 1] \cap \mathbb{Q})^{6n}$ is a countable dense subset of $X$.</p>
+
+<p>Let $X$ be the state space of the universe, and $T: X \to X$ be the dynamics over one unit of time.</p>
+
+<blockquote>
+  <p><strong>Definition.</strong> A <strong>life</strong> of length $N$ starting from the state $x$ is defined as</p>
+
+\[\Phi_N(x) = (x, Tx, \ldots, T^{N-1}x) \in X^N\]
+
+  <p>We also define a metric $D$ on $X^N$ as follows.</p>
+
+\[D\big((x_i)_{i&lt;N}, (y_i)_{i&lt;N}\big) = \max_{0 \le i &lt; N} d(x_i, y_i)\]
+</blockquote>
+
+<h2 id="theorem">Theorem</h2>
+
+<blockquote>
+  <p><strong>Theorem (Restricted Eternal Recurrence).</strong> Let $\mu$ be a <strong>finite measure</strong> on the Borel sets of $X$, and let $T: X \to X$ be measurable and $\mu$-preserving; that is, $\mu(T^{-1}A) = \mu(A)$ for every Borel set $A$. Then for $\mu$-almost every $x \in X$, the following holds.</p>
+
+  <blockquote>
+    <p>For every $N \in \mathbb{N}$ and $\varepsilon &gt; 0$, there are infinitely many $n$ such that $D(\Phi_N(x), \Phi_N(T^n x)) &lt; \varepsilon$.</p>
+  </blockquote>
+</blockquote>
+
+<p>That is, in almost every world, the history of the next $N$ units of time recurs infinitely many times, up to an error of $\varepsilon$.</p>
+
+<blockquote>
+  <p>Note that ergodicity is not required. Ergodicity is needed to guarantee that a life which has never been realized will eventually be realized. To show that a life which has already been realized will recur, the finiteness of the measure and the separability of the state space suffice.</p>
+</blockquote>
+
+<h2 id="the-poincaré-recurrence-theorem">The Poincaré Recurrence Theorem</h2>
+
+<p>The core of the proof is the following theorem.</p>
+
+<blockquote>
+  <p><strong>Poincaré Recurrence Theorem.</strong> Under the hypotheses of the theorem above, if $A \subseteq X$ is a measurable set, then $\mu$-almost every point of $A$ returns to $A$ infinitely often.</p>
+</blockquote>
+
+<p><strong>Proof.</strong> Let $B$ be the set of points of $A$ that never return to $A$. That is,</p>
+
+\[B = \{ x \in A : \forall n \ge 1 \;\; T^n x \notin A \}\]
+
+<p>We first show that $B, T^{-1}B, T^{-2}B, \ldots$ are pairwise disjoint. For $j &lt; k$, suppose $x \in T^{-j}B \cap T^{-k}B$. Then $y = T^j x \in B$, while $T^{k-j}y = T^k x \in B \subseteq A$. That is, $y$ returns to $A$, which contradicts $y \in B$.</p>
+
+<p>By measure preservation, each of these sets has measure $\mu(B)$. Since the sum of the measures of infinitely many pairwise disjoint sets cannot exceed $\mu(X) &lt; \infty$, it follows that $\mu(B) = 0$.</p>
+
+<p>Now consider a point $x$ that returns to $A$ only finitely many times. If $k$ is the time of the last return of $x$, then $T^k x \in B$. Hence the set of such points is contained in $\bigcup_k (A \cap T^{-k}B)$. Since each $T^{-k}B$ has measure $\mu(B) = 0$, this set also has measure zero. ■</p>
+
+<h2 id="proof-of-the-theorem">Proof of the Theorem</h2>
+
+<p><strong>Proof.</strong> Since $X$ is separable, so is $X^N$, and hence $X^N$ has a countable dense subset $Q_N$. For each $q \in Q_N$ and $r \in \mathbb{Q}^+$, define</p>
+
+\[A_{N,q,r} = \Phi_N^{-1}\big( B(q, r) \big)\]
+
+<p>Since $T$ is measurable, so is $\Phi_N$, and therefore $A_{N,q,r}$ is a measurable set. Applying the lemma to each $A_{N,q,r}$, we obtain a null set $E_{N,q,r}$ consisting of the points that do not return to that set infinitely often. Now let $E$ be the union of the sets $E_{N,q,r}$ over all $N, q, r$. Since $E$ is a union of countably many null sets, $\mu(E) = 0$.</p>
+
+<p>Take any $x \notin E$ and any $N, \varepsilon$. By the density of $Q_N$, we can choose $q \in Q_N$ and $r \in \mathbb{Q}^+$ such that $D(\Phi_N(x), q) &lt; r &lt; \varepsilon/2$. Then $x \in A_{N,q,r}$, and since $x \notin E$, there are infinitely many $n$ such that $T^n x \in A_{N,q,r}$. For each such $n$, the triangle inequality gives</p>
+
+\[D(\Phi_N(T^n x), \Phi_N(x)) \le D(\Phi_N(T^n x), q) + D(q, \Phi_N(x)) &lt; 2r &lt; \varepsilon \quad \blacksquare\]
+
+<h2 id="discussion">Discussion</h2>
+
+<p>The theorem above differs from Nietzsche’s eternal recurrence in four respects.</p>
+
+<ul>
+  <li><strong>It is approximate.</strong> What returns is not the same life but a life within $\varepsilon$ of it. Apart from exceptions of measure zero, exactly the same life never comes again.</li>
+  <li><strong>It holds only in almost every world.</strong> Each individual history of the actual world is, taken by itself, a set of measure zero. So the claim that our world does not belong to the exceptional null set $E$ is a separate assumption of <strong>typicality</strong>.</li>
+  <li><strong>Only finite segments recur.</strong> For an entire infinite history to recur exactly, the orbit would have to be periodic.</li>
+  <li><strong>The hypotheses are strong.</strong> We need a finite invariant measure, determinism, and separability.</li>
+</ul>
+
+<p>In my view, the finite invariant measure is the hardest of these assumptions to accept, determinism the next hardest, and separability the easiest. I therefore offer a brief defense of the finite invariant measure and of determinism.</p>
+
+<h3 id="finite-invariant-measure">Finite Invariant Measure</h3>
+
+<p>Our universe may be actually infinite, or it may be potentially infinite (for instance, if the universe is finite in size at every moment but expands without bound). In such cases, recurrence cannot in general be expected. However, what (the restricted form of) eternal recurrence requires is not the exact return of states but the return of “sufficiently similar” lives. So if we identify sufficiently similar states, we may assume that the resulting quotient set is finite, and with this we can replace the assumption of a finite invariant measure by a different assumption. A few points of caution are in order, however.</p>
+
+<p>First, “sufficient similarity” cannot be used as an equivalence relation as it stands, since similarity is in general not transitive. Instead, partition the state space into finitely many cells $P_1, \ldots, P_k$ of observationally indistinguishable states, and identify two states that belong to the same cell, writing $x \sim y$. Then $\sim$ is automatically an equivalence relation, and a life of length $N$ is described by a sequence of cell indices $(i_0, \ldots, i_{N-1})$. There are only $k^N$ such sequences.</p>
+
+<p>But this alone is not enough. Even if the quotient set $X/{\sim}$ is finite, for dynamics to be defined on it we need the <strong>congruence condition</strong> $x \sim y \implies Tx \sim Ty$. Without this condition, two states starting in the same cell could move into different cells, so the dynamics at the coarse-grained level of description would not be deterministic. For the same reason, restricting the discussion to “a finite universe of sufficiently large size” is meaningful only when that region is $T$-invariant.</p>
+
+<p>Interestingly, if the congruence condition holds, no measure is needed at all. Since $T$ induces a map $\bar{T}$ on the finite set $X/{\sim}$, the pigeonhole principle implies that the sequence of cells eventually becomes periodic. Moreover, if $\bar{T}$ is injective, that is, if information is preserved even at the coarse-grained level of description, then the cells cycle periodically (the proof in Nietzsche’s notebooks also relies on a similar idea). Thus the measure-theoretic assumption of a finite invariant measure can be replaced by the assumption that “the universe has, at finite resolution, a macrodynamics that is autonomous (i.e., $T$-invariant) and reversible (i.e., $\bar{T}$ is injective).”</p>
+
+<h3 id="determinism">Determinism</h3>
+
+<p>Determinism is commonly thought to have been refuted by quantum mechanics, but this is a distortion of the debate over the interpretation of quantum mechanics. A variety of deterministic interpretations of quantum mechanics have been proposed, and they are consistent with all experimental results to date.</p>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="ko" style="display: none">
+      <h1 class="post-title">
+        <a href="/2026/09/28/german-fable"> 거짓말쟁이 다리 이야기 </a>
+      </h1>
+    <span class="post-date">
+      28 Sep 2026
+      <a class="pdf-export" href="/2026/09/28/german-fable?print=1" title="Save as PDF">PDF</a>
+    </span>
+    
+    <div class="tag-container">
+      
+      <div class="tag" onclick="location.href='/tags/논리학/'">
+        논리학
+      </div>
+      
+      <div class="tag" onclick="location.href='/tags/우화/'">
+        우화
+      </div>
+      
+    </div>
+     <p>어느 날 길을 걷다가 아들이 새빨간 거짓말을 하자 아버지가 이제 ‘거짓말쟁이 다리’를 건널 거라며 잔뜩 겁을 준다. “이 다리는 거짓말쟁이가 건너면 반드시 무너진단다.” 오싹한 경고를 들은 아들은 거짓말을 실토하고 진실을 털어놓는다. 아버지는 만족하며 아들과 함께 다리 위로 올랐다. 그 순간, 다리가 아버지의 발밑에서 무너졌다. 아버지가 거짓말을 했기 때문이다. 거짓말쟁이 다리 같은 것은 없으니 말이다.</p>
+
+<blockquote>
+  <p>더글러스 호프스태터, ⟪사고의 유희⟫ (노승영 역)에서 발췌. 해당 우화는 18세기 독일인 크리스티안 겔레르트가 지은 &lt;농부와 아들&gt;이 원본이며, 네덜란드의 수학자 한스 프로이덴탈에 의해 각색되었다.</p>
+</blockquote>
+
+  </div>
+  <div style="margin-bottom: 6em"></div>
+  
+    <div class="post fade-in-section" data-lang="en" style="display: none">
+      <h1 class="post-title">
         <a href="/2026/09/28/german-fable/en"> The Liar's Bridge </a>
       </h1>
     <span class="post-date">
@@ -1048,199 +1213,6 @@
 \[\mathrm{ind}(h(a, \mathrm{refl}_a), a, \mathrm{refl}_a) = h(a, \mathrm{refl}_a)\]
 
 <p>이는 $\mathrm{ind}$의 정의로부터 판단적으로 따라 나온다. ■</p>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="en" style="display: none">
-      <h1 class="post-title">
-        <a href="/2026/05/07/type-theoretic-yoneda/en"> Type-Theoretic Yoneda Lemma </a>
-      </h1>
-    <span class="post-date">
-      07 May 2026
-      <a class="pdf-export" href="/2026/05/07/type-theoretic-yoneda/en?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/mathematics/'">
-        Mathematics
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/type-theory/'">
-        Type Theory
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/category-theory/'">
-        Category Theory
-      </div>
-      
-    </div>
-     <blockquote>
-  <p><strong>Yoneda Lemma.</strong> Let $\mathcal{A}$ be a category, $A \in \mathcal{A}$, and $F: \mathcal{A}^\mathrm{op} \to \mathbf{Set}$. The following isomorphism is natural in $A$ and $F$:</p>
-
-\[[\mathrm{hom}_\mathcal{A}(-, A), F] \cong F(A)\]
-</blockquote>
-
-<p>This is a well-known theorem in category theory. Interestingly, a theorem similar in form to the Yoneda Lemma can also be found in type theory.</p>
-
-<blockquote>
-  <p><strong>Type-Theoretic Yoneda Lemma.</strong> Let $A$ be a type, and let $B$ be a type dependent on $A$. For each $a : A$, the following holds:</p>
-
-\[\prod_{x: A}((x = a) \to B(x)) \simeq B(a)\]
-</blockquote>
-
-<p>To highlight the similarity between the two, we can rewrite the notation as follows:</p>
-
-<blockquote>
-  <p>Let $\mathcal{A}$ be a type, and let $F$ be a type dependent on $\mathcal{A}$. For each $A : \mathcal{A}$, the following holds:</p>
-
-\[\prod_{X: \mathcal{A}}((X = A) \to F(X)) \simeq F(A)\]
-</blockquote>
-
-<p>The type-theoretic Yoneda Lemma is a special case of the following theorem:</p>
-
-<blockquote>
-  <p><strong>Theorem.</strong> For each $a: A$, the following map is an isomorphism:</p>
-
-\[\mathrm{ev} : \prod_{x: A}\prod_{p: a = x} B(x, p) \to B(a, \mathrm{refl}_a); \quad  h \mapsto h(a, \mathrm{refl}_a)\]
-</blockquote>
-
-<p><strong>Proof.</strong> By induction on the identity type, the following map exists and serves as a section of $\mathrm{ev}$:</p>
-
-\[\mathrm{ind} : B(a, \mathrm{refl}_a) \to \prod_{x: A}\prod_{p: a = x} B(x, p)\]
-
-<p>Thus, it suffices to show that $\mathrm{ind}$ is a retraction of $\mathrm{ev}$. That is, for each $h: \prod_{x: A}\prod_{p: a = x} B(x, p)$, we need to show:</p>
-
-\[\mathrm{ind}(h(a, \mathrm{refl}_a)) = h\]
-
-<p>By the principle of function extensionality, this amounts to showing:</p>
-
-\[\prod_{x: A}\prod_{p: a = x} \mathrm{ind}(h(a, \mathrm{refl}_a), x, p) = h(x, p)\]
-
-<p>By induction on the identity type, it suffices to show:</p>
-
-\[\mathrm{ind}(h(a, \mathrm{refl}_a), a, \mathrm{refl}_a) = h(a, \mathrm{refl}_a)\]
-
-<p>This follows judgmentally from the definition of $\mathrm{ind}$. ■</p>
-
-  </div>
-  <div style="margin-bottom: 6em"></div>
-  
-    <div class="post fade-in-section" data-lang="ko" style="display: none">
-      <h1 class="post-title">
-        <a href="/2026/02/23/quantum-locality"> 양자역학의 국소성에 대하여 </a>
-      </h1>
-    <span class="post-date">
-      23 Feb 2026
-      <a class="pdf-export" href="/2026/02/23/quantum-locality?print=1" title="Save as PDF">PDF</a>
-    </span>
-    
-    <div class="tag-container">
-      
-      <div class="tag" onclick="location.href='/tags/물리학/'">
-        물리학
-      </div>
-      
-      <div class="tag" onclick="location.href='/tags/양자역학/'">
-        양자역학
-      </div>
-      
-    </div>
-     <p>벨 부등식은 흔히 “양자역학은 국소적이지 않다”는 결론으로 요약되곤 한다. 그러나 이 요약은 오해를 일으키는 표현인데, 국소성의 표준적인 의미로 따지면 양자역학은 완벽히 국소적이기 때문이다. 국소성의 표준적 의미란 다음과 같다.</p>
-
-<blockquote>
-  <p><strong>정의.</strong> 어떤 물리 이론이 국소적<sub>local</sub>일 조건은, 시공간의 두 사건<sub>event</sub>에 대해 한 사건이 다른 사건에 빛보다 빠르게 영향을 주지 않는 것이다.</p>
-</blockquote>
-
-<p>그리고 위의 정의를 적절히 해석했을 때 양자역학은 국소적임을 증명할 수 있다. 가령, 두 개의 얽힌 입자 A와 B로 이루어진 계의 파동함수 $\psi(a, b)$를 생각하자. 만약 우리가 입자 A에만 관심을 가진다면, 입자 A를 대상으로 한 관측의 결과가 어떻게 나올지는 다음의 밀도 행렬<sub>density matrix</sub>로 완전히 표현할 수 있다.</p>
-
-\[\rho_{a'a} = \sum_{b} \psi^*(a, b)\psi(a', b)\]
-
-<p>예를 들어 관측량<sub>observable</sub> $\mathbf{L}$이 A에 국소적으로 작용할 때, $\mathbf{L}$의 기댓값은 다음과 같이 구할 수 있음이 알려져 있다.</p>
-
-\[\langle \mathbf{L} \rangle = \operatorname{tr} \rho L\]
-
-<p>여기서 $\mathbf{L}$이 A에 국소적으로 작용한다는 표현의 의미는 다음과 같다.</p>
-
-\[L_{a'b', ab} = L_{a'a} \delta_{b'b}\]
-
-<p>따라서 입자 B에서 국소적으로 일어나는 시간 변화가 입자 A의 밀도 행렬을 변화시키지 않는다면, 다음의 의미에서 양자역학은 국소적이다.</p>
-
-<blockquote>
-  <p>임의의 두 입자에 대해, 한 입자의 국소적 시간 변화가 다른 입자의 국소적 상태에 빛보다 빠르게 영향을 주지 않는다.</p>
-</blockquote>
-
-<p>이 사실을 증명해 보자. 입자 B에서 국소적 시간 변화가 진행된다고 하자. 가령 입자 B의 위치를 관측하거나, 운동량을 관측하거나, 입자 B를 다른 입자와 얽히게 만드는 등의 일이 일어난다. 무슨 일이 일어나든 간에 이 일은 $\psi(a, b)$를 변화시킬 것이다. 양자역학에서 계의 시간에 따른 변화는 유니터리 행렬로 표현된다. 즉, 어떤 유니터리 연산자 $\mathbf{U}$가 존재하여, 일정 시간이 지난 이후 계의 상태를 $\psi_f(a’, b’)$라고 하면</p>
-
-\[\psi_f(a', b') = \sum_{a, b} U_{a'b', ab} \psi(a, b)\]
-
-<p>이다. 그런데 시간 변화가 B에서만 국소적으로 진행된다면 $a \neq a’$일 때 $U_{a’b’, ab} = 0$이다. 따라서,</p>
-
-\[\psi_f(a, b') = \sum_{b} U_{b'b} \psi(a, b)\]
-
-<p>로 줄여 쓸 수 있다. 이로 인해 A의 밀도 행렬은 다음과 같이 갱신된다.</p>
-
-\[\rho'_{a'a} = \sum_{b} \psi_f^*(a, b)\psi(a', b)\]
-
-<p>두 식을 연립하면,</p>
-
-\[\begin{align}
-\rho'_{a'a} &amp;= \sum_{b} \left( \left( \sum_{b'} U_{bb'} \psi(a, b') \right)^* \left( \sum_{b''} U_{bb''} \psi(a', b'') \right) \right) \\
-&amp;= \sum_{b, b', b''} U^*_{b'b} U_{bb''} \psi^*(a, b') \psi(a', b'')
-\end{align}\]
-
-<p>이다. 그런데 $\mathbf{U}$가 유니터리이므로 $\sum_b U^\ast_{b’b} U_{bb’’} = (U^\ast U)_{b’ b’’} = \delta_{b’ b’’}$이다. 따라서,</p>
-
-\[\rho'_{a'a} = \sum_{b'} \psi^*(a, b') \psi(a', b') = \rho_{a'a}\]
-
-<p>이다. 따라서 $\rho’ = \rho$이다. <strong>즉, B에서 국소적으로 진행되는 유니터리한 시간 변화는 A의 밀도 행렬을 변화시키지 않는다.</strong> 실질적으로 이는 다음의 정리를 증명한 것이다.</p>
-
-<blockquote>
-  <p><strong>통신 없음 정리<sub>No-communication theorem</sub>.</strong> (얽힘을 고려하더라도) 빛보다 빠르게 정보를 전달하는 것은 불가능하다.</p>
-</blockquote>
-
-<p>그렇다면 벨 부등식을 비롯한, 흔히 양자역학의 비국소성을 보여주는 것으로 제시되는 사례들은 어떻게 이해되어야 하는가? 가령, 코펜하겐 해석에 따르면 각운동량의 총합이 0인 두 전자를 앨리스와 밥이 나눠가진 뒤, 밥이 스핀 업의 전자를 관측한다면, 앨리스의 전자는 그 즉시 스핀 다운으로 붕괴된다. 그렇다면 앨리스의 전자의 밀도 행렬도 그에 맞추어 변해야 하는 것 아닌가?</p>
-
-<p>이 질문에 대한 “실증주의적” 해답은 이렇다 (실증주의적이라는 표현은 이 해답에 대한 철학적 해석을 일단 차치하겠다는 것이다). 만약 두 개의 전자뿐 아니라 <em>앨리스와 밥 또한</em> 전체 계의 일부로 간주한다면, 밥의 관측이 있기 전과 후 계의 파동함수는 다음과 변화한다.</p>
-
-<p>관측 전:</p>
-
-\[\begin{align}
-\psi &amp;= \frac{1}{\sqrt{2}}(\text{Alice has not observed her spin-up electron}\\
-&amp;\qquad \land \,\,\, \text{Bob has not observed his spin-down electron}) \\
-&amp;+ \frac{1}{\sqrt{2}}(\text{Alice has not observed her spin-down electron} \\
-&amp;\qquad \land \,\,\, \text{Bob has not observed his spin-up electron})
-\end{align}\]
-
-<p>관측 후:</p>
-
-\[\begin{align}
-\psi_f &amp;= \frac{1}{\sqrt{2}}(\text{Alice has not observed her spin-up electron}\\
-&amp;\qquad \land \,\,\, \text{Bob has observed his spin-down electron}) \\
-&amp;+ \frac{1}{\sqrt{2}}(\text{Alice has not observed her spin-down electron} \\
-&amp;\qquad \land \,\,\, \text{Bob has observed his spin-up electron})
-\end{align}\]
-
-<p>즉, <strong>밥도 계의 일부이기 때문에 밥의 행위는 계를 불연속적으로 붕괴시키는 것이 아닌, 계의 유니터리한 시간 변화의 일부이다.</strong> 대신 앨리스-밥 계의 외부에서 제3자인 찰리가 <em>밥을 관측한다면</em> 그때는 $\psi_f$가 가령 다음과 같이 붕괴할 것이다.</p>
-
-\[\begin{align}
-\psi_f \longmapsto\; &amp;(\text{Alice has not observed her spin-down electron} \\ 
-&amp;\land \; \text{Bob has observed his spin-up electron})
-\end{align}\]
-
-<p>그러나 만약 찰리 또한 밥과 앨리스와 함께 계의 일부로 간주한다면, 전체 계의 파동함수는 다음과 같이 유니터리하게 시간 변화한다.</p>
-
-\[\begin{align}
-\psi_f &amp;= \frac{1}{\sqrt{2}}(\text{Alice has not observed her spin-up electron}\\
-&amp;\qquad \land \,\,\, \text{Bob has observed his spin-down electron} \\
-&amp;\qquad \land \,\,\, \text{Charlie has observed Bob observing spin-down}) \\
-&amp;+ \frac{1}{\sqrt{2}}(\text{Alice has not observed her spin-down electron} \\
-&amp;\qquad \land \,\,\, \text{Bob has observed his spin-up electron} \\
-&amp;\qquad \land \,\,\, \text{Charlie has observed Bob observing spin-up}) \\
-\end{align}\]
-
-<p>일반적으로, <strong>관측자와 계를 분리하면 관측은 계의 파동함수를 붕괴시키지만, 관측자를 계에 포함시키면 관측 또한 계의 유니터리 시간 변화의 일부이다.</strong> 이 결론을 확장하면, <strong>우주 전체의 파동함수</strong>는 항상 유니터리하게 시간 변화하며, 우주 전체의 파동함수만이 유일하게 물리적으로 유의미한 파동함수라는 주장을 얻는다. 이는 양자역학에 대한 다세계 해석으로 이어지게 된다.</p>
 
   </div>
   <div style="margin-bottom: 6em"></div>
