@@ -21,7 +21,7 @@ form: https://forms.gle/Hnazmni9ZW1PR5sy6 # 모든 카드가 여는 신청서. �
 
 </div>
 <div class="lang-en">
-<p>Only available in Korean.</p>
+<p>Only available in Korean; 상단의 토글을 클릭하여 언어 설정으로 한국어로 바꿔주세요.</p>
 </div>
 
 <div class="index-cards">
