@@ -1,0 +1,43 @@
+# 과외 수강신청 페이지(/tutoring/)의 인덱스카드 목록.
+# hours/price(만원)/min_sessions는 회당 시간, 회당 수강료, 최소 수강 횟수입니다.
+# 카드를 누르면 _pages/tutoring.md의 form(공통 신청서)이 새 탭으로 열립니다. 과목에 form을 적으면 그 주소가 우선합니다.
+
+- slug: philosophy-introduction
+  title: 철학 입문하기
+  title-en: Introduction to Philosophy
+  banner: '$$\spadesuit \quad \heartsuit \quad \clubsuit \quad \diamondsuit $$'
+  hours: 1
+  price: 2
+  min_sessions: 2
+  summary: 철학을 공부해보고 싶은데 어디서부터 시작해야 할지 모르겠는 분들을 위한 과외입니다. 철학의 역사와 주요 주제, 그리고 철학 공부법을 다루고, 같이 철학 텍스트 및 논문을 읽습니다. 신청자 분의 관심사에 따라 맞춤형으로 진행합니다.
+  summary-en: "For anyone who wants to study philosophy but doesn't know where to begin. We cover the history of philosophy, its major questions, and how to study it, and read philosophical texts and papers together. Each course is tailored to your interests."
+
+- slug: philosophy-of-logic
+  title: 근현대 논리철학
+  title-en: Philosophy of Logic
+  banner: '$$\{ x : x \notin x \}$$'
+  hours: 1
+  price: 3
+  min_sessions: 4
+  summary: 논리의 본성은 무엇일까요? 신은 논리 법칙을 어길 수 있을까요? 논리가 참이라는 것은 어떻게 알까요? 라이프니츠와 칸트, 프레게, 러셀, 그리고 비트겐슈타인까지, 논리에 대한 철학적 사유와 그것이 다른 철학과 맺는 관계를 다룹니다.
+  summary-en: "What is the nature of logic? Can God break the laws of logic? How do we know that logic is true? From Leibniz and Kant to Frege, Russell, and Wittgenstein, we explore philosophical thinking about logic and how it connects to the rest of philosophy."
+
+- slug: logic
+  title: 논리학
+  title-en: Logic
+  banner: '$$T \vdash \psi \leftrightarrow \phi(\ulcorner \psi \urcorner)$$'
+  hours: 1.5
+  price: 4
+  min_sessions: 4
+  summary: 참이지만 증명할 수 없는 문장이 있을까요? 어떻게 무의미한 기호의 나열로부터 의미가 발생하는 걸까요? 참과 증명, 형식과 의미에 대한 논의로 시작해, 명제 논리와 1차 논리를 거쳐 뢰벤하임-스콜렘 정리와 괴델의 불완전성 정리를 다룹니다.
+  summary-en: "Are there sentences that are true but unprovable? How can meaning arise from a string of meaningless symbols? Starting from truth and proof, form and meaning, we move through propositional and first-order logic to the Löwenheim–Skolem theorem and Gödel's incompleteness theorems."
+
+- slug: set-theory
+  title: 집합론
+  title-en: Set Theory
+  banner: '$$2^{\aleph_0} \stackrel{?}{=} \aleph_1$$'
+  hours: 1.5
+  price: 4
+  min_sessions: 4
+  summary: 집합론은 현대 수학의 토대입니다. 그런데 어떻게 집합이라는 단순한 개념이 수학의 토대일 수 있을까요? ZFC 공리계의 원리를 이해하고, 집합론이 어떻게 무한한 수학적 대상들을 구성하는지 살펴본 뒤, 무한의 크기와 초한 서수, 그리고 연속체 가설을 다룹니다.
+  summary-en: "Set theory is the foundation of modern mathematics. But how can something as simple as a set be the foundation of mathematics? We look at the principles behind ZFC, see how set theory builds infinite mathematical objects, and then turn to the sizes of infinity, transfinite ordinals, and the continuum hypothesis."

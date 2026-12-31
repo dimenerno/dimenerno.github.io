@@ -1,0 +1,84 @@
+/* 과외 수강신청 페이지(/tutoring/)의 카드 */
+.index-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  grid-auto-rows: 1fr; /* 모든 카드를 가장 긴 카드 높이에 맞춤 */
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.index-card {
+  display: flex; /* 투명한 정사각형 기둥(::before) 옆에 내용 칸(.index-card-inner)을 둠 */
+  padding: 1.5rem;
+  color: var(--text, #423c35);
+  background: var(--bg-raised, #fff);
+  border: 1.5px solid var(--slate, #bcb4a7);
+  border-radius: 6px;
+  text-decoration: none;
+  text-align: left;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* 기본은 정사각형, 글이 넘치면 그만큼 늘어남 (aspect-ratio는 카드끼리 높이를 맞추지 못함) */
+.index-card::before {
+  content: "";
+  flex: 0 0 0;
+  padding-top: 100%;
+}
+
+/* 내용 칸은 카드 높이만큼 늘어나고, 금액 줄은 그 맨 아래로 밀림 */
+.index-card-inner {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.index-card:hover,
+.index-card:focus-visible {
+  color: var(--text, #423c35);
+  text-decoration: none;
+  border-color: var(--text-soft, #80776d);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.index-card .index-card-title {
+  margin: 0 0 0.75rem;
+  font-size: 1.4rem;
+  color: inherit;
+}
+
+.index-card .index-card-banner {
+  margin: 1.25rem 0;
+  font-size: 1.35rem;
+  text-align: center;
+  overflow-x: auto;
+}
+
+.index-card .index-card-banner mjx-container[display="true"] {
+  margin: 0 !important;
+}
+
+.index-card .index-card-body {
+  margin: 0 0 1rem;
+  color: inherit;
+  text-align: justify;
+  font-size: 0.95rem;
+  word-break: normal; /* 좁은 카드에서 양쪽 정렬 빈칸이 벌어지지 않도록 글자 단위로 줄바꿈 */
+}
+
+.index-card .index-card-meta {
+  margin: auto 0 0; /* 남는 공간을 위로 밀어내 항상 맨 아래 */
+  word-break: keep-all; /* "최소 4회" 같은 묶음이 쪼개지지 않게 */
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-strong, #e7e2d8);
+  font-size: 0.85rem;
+  color: var(--text-soft, #80776d);
+}
+
+/* 폰 화면에서는 정사각형 대신 낮은 카드로 */
+@media (max-width: 480px) {
+  .index-card::before {
+    padding-top: 0;
+  }
+}
