@@ -21,7 +21,7 @@ $$
 \end{CD}
 $$
 
-For instance, music is a temporal sequence of pitches. As a function, it is $\mathfrak{m}: [0, 1] \to \mathbb{R}$. That is, music has a two-dimensional form. A score represents music by sharing this two-dimensional form: the horizontal direction of the score expresses the temporal progression of the music, and the vertical direction expresses the pitch of the note played at that moment.
+For instance, music is a temporal sequence of pitches. That is, music has a two-dimensional form. A score represents music by sharing this two-dimensional form: the horizontal direction of the score expresses the temporal progression of the music, and the vertical direction expresses the pitch of the note played at that moment.
 
 As another example, what makes a **picture** a picture *as such*, rather than mere stains on a canvas? The fact that it represents some **scene**. Then how is it possible for a picture to represent a scene? Because the picture and the scene share a certain form — **pictorial form**. Perspective and foreshortening are instances of pictorial form.
 
