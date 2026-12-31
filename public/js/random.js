@@ -1,5 +1,5 @@
 function goToRandomPost() {
-  const lang = localStorage.getItem("lang") || "en";
+  const lang = window.getPreferredLang ? window.getPreferredLang() : (localStorage.getItem("lang") || "en");
   fetch("/search.json")
     .then((res) => res.json())
     .then((posts) => {

@@ -85,7 +85,7 @@ function maybeRedirectOnLang(lang) {
 function waitForToggleAndInit() {
   const toggle = document.getElementById("lang-toggle");
   if (toggle) {
-    const savedLang = localStorage.getItem("lang") || "en";
+    const savedLang = window.getPreferredLang ? window.getPreferredLang() : (localStorage.getItem("lang") || "en");
     updateLanguageUI(savedLang);
     maybeRedirectOnLang(savedLang);
 

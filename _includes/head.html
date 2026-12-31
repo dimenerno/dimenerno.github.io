@@ -1,11 +1,24 @@
 <head>
   <link href="http://gmpg.org/xfn/11" rel="profile" />
   <script>
-    (function () {
-      var lang = "en";
-      try { lang = localStorage.getItem("lang") || "en"; } catch (e) {}
-      document.documentElement.setAttribute("data-lang", lang === "ko" ? "ko" : "en");
-    })();
+    // 토글로 직접 고른 언어가 있으면 그것을, 없으면 브라우저 언어 설정을 따른다
+    // (선호 언어 목록에서 한국어/영어 중 먼저 나오는 쪽, 둘 다 없으면 영어).
+    window.getPreferredLang = function () {
+      try {
+        var saved = localStorage.getItem("lang");
+        if (saved === "ko" || saved === "en") return saved;
+      } catch (e) {}
+      var langs = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || navigator.userLanguage || ""];
+      for (var i = 0; i < langs.length; i++) {
+        var l = String(langs[i]).toLowerCase();
+        if (l.indexOf("ko") === 0) return "ko";
+        if (l.indexOf("en") === 0) return "en";
+      }
+      return "en";
+    };
+    document.documentElement.setAttribute("data-lang", window.getPreferredLang());
   </script>
   
   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
