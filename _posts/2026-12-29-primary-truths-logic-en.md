@@ -32,22 +32,17 @@ Second, what counts as a definition? Leibniz does not give an explicit account, 
 
 Recall that a *language* $\mathcal{L}$ is a set of non-logical symbols, and an $\mathcal{L}$-*theory* $T$ is a set of sentences that are well-formed in $\mathcal{L}$. Each sentence of $T$ is called an *axiom*.
 
-Call a formula $\psi(x)$ **intrinsic** if it is a Boolean combination of monadic predicates applied to $x$. An intrinsic formula mentions no individual other than $x$, and contains neither relations, nor quantifiers, nor the identity sign. For each individual constant $c$ of $\mathcal{L}$, let the **definition** of $c$ be the collection of all intrinsic formulas that $T$ proves of $c$:
+Call a formula $\psi(x)$ **intrinsic** if it is a Boolean combination of monadic predicates applied to $x$.[^int]  For each individual constant $c$ of $\mathcal{L}$, let the **definition** of $c$ be the conjunction of all intrinsic formulas of $c$ in $T$.
 
-$$
-D_c(x) = \{ \psi(x) \text{ intrinsic} : T \vdash \psi(c) \}
-$$
-
-The restriction to intrinsic formulas is meant to capture the Leibnizian thought that the definition of a thing should state what that thing is *in itself*. In particular, $u \neq v$ is not part of the definition of $u$, even if it is an axiom of $T$.
-
-> **Example.** Consider $\mathcal{L} = \{ P, Q, a, b \}$ and a theory $T$ consisting of the following axioms:
+> **Example.** Consider $\mathcal{L} = \\{ P, Q, R, a, b \\}$ and a theory $T$ consisting of the following axioms:
 > 
 > 1. $P(a)$
 > 2. $Q(a)$
 > 3. $P(b)$
 > 4. $\lnot Q(b)$
+> 5. $R(a, b)$
 > 
-> Then, up to logical equivalence, the definitions of $a$ and $b$ are:
+> The definitions of $a$ and $b$ are:
 > 
 > $$
 > \begin{aligned}
@@ -56,9 +51,11 @@ The restriction to intrinsic formulas is meant to capture the Leibnizian thought
 > \end{aligned}
 > $$
 
+The restriction to intrinsic formulas is meant to capture the Leibnizian idea that the definition of a thing should state what that thing is *in itself*. In particular, $u \neq v$ is not part of the definition of $u$, even if it is an axiom of $T$.
+
 With both clarifications made, we can define Leibnizian truth as follows.
 
-> **Leibnizian Truth.** Let $\phi$ be a sentence whose individual constants are $a_1, \dots, a_n$. $\phi$ is *true* if $\phi$ is a consequence of primary truths and $D_{a_1}(a_1), \dots, D_{a_n}(a_n)$.
+> **Leibnizian Truth.** Let $\phi$ be a sentence whose individual constants are $a_1, \dots, a_n$. $\phi$ is **true** if $\phi$ is a consequence of primary truths and $D_{a_1}(a_1), \dots, D_{a_n}(a_n)$.
 
 Leibnizian truth is thus more demanding than Tarskian truth. Leibnizian truth about several things must follow from their separate definitions, taken together.
 
@@ -79,13 +76,13 @@ If $u, v$ are weakly indiscernible, then their definitions do not decide whether
 
 First, we could add $u = v$ as an axiom. However, in such a case there is *no point* in having two distinct symbols. We could simply replace all occurrences of $v$ in the theory with $u$, and erase $v$ from the language, to obtain a *reduced* theory. Hence from here on, we will *never* assert identity between two distinct individual constants, but instead commit ourselves to the same thing by reducing one of the symbols.[^witt]
 
-Second, we could add $u \neq v$ as an axiom. Although this approach is logically viable, there is a metaphysical tension. We expect $u$ to be different from $v$ in virtue of their definitions. However, $D_u$ and $D_v$ by themselves do not deduce $u \neq v$, since they are jointly consistent. The upshot is that although a theory with indiscernible symbols could be made complete by adding axioms by fiat, such a theory is not complete in a *natural* sense. What this means is explained in the next section.
+Second, we could add $u \neq v$ as an axiom. Although this approach is logically viable, there is a metaphysical tension. We expect $u$ to be different from $v$ *in virtue of their definitions*. However, $D_u$ and $D_v$ by themselves do not deduce $u \neq v$, since they are jointly consistent. The upshot is that although a theory with indiscernible symbols could be made complete by adding axioms by fiat, such a theory is not complete in a stringent sense. What this means is explained in the next section.
 
 ## Completeness of Truth
 
 Leibniz holds that if $\phi$ is true of individuals $a_1, \dots, a_n$, this truth should hold in virtue of the properties intrinsic to $a_1, \dots, a_n$, i.e., their definitions. Furthermore, all well-formed questions about individuals in the universe should possess a truth-value. The two tenets join in what I shall call **Leibnizian Completeness (LC)**:
 
-> **Leibnizian Completeness.** For every quantifier-free sentence $\phi$ about individuals $a_1, \dots, a_n$, either $\phi$ or $\lnot \phi$ follows from primary truths and $D_{a_1}(a_1), \dots, D_{a_n}(a_n)$.
+> **Leibnizian Completeness.** For every quantifier-free sentence $\phi$ about individuals $a_1, \dots, a_n$, either $\phi$ or $\lnot \phi$ should be Leibnizian true (i.e. should follow from primary truths and $D_{a_1}(a_1), \dots, D_{a_n}(a_n)$).
 
 That is, the definitions of individuals jointly should settle every question about them. Several remarks are in order:
 
@@ -110,7 +107,7 @@ After drawing the conclusion that all truths are analytic, and therefore that th
 
 How should we understand this, almost Spinozian comment? Here is my interpretation.
 
-Suppose that the entire universe is constituted of individual substances $a, b, c$. Let $P, Q, R$ be the totality of monadic predicates that appear in the definitions of $a, b, c$. LC requires that each of $D_a, D_b, D_c$ should contain each of $P, Q, R$ or its negation. For if we assume otherwise and say that $R$ is missing from $D_a$, then whether $R(a)$ is true is not decided in the sense required by LC. Thus, the universe is exhaustively given as a truth table like the following.
+Suppose that the entire universe is constituted of individual substances $a, b, c$. Let $P, Q, R$ be all the monadic predicates that appear in the definitions of $a, b, c$. Then it follows that LC requires that each of $D_a, D_b, D_c$ should contain each of $P, Q, R$ or its negation. For if we assume otherwise and say that $R$ is missing from $D_a$, then whether $R(a)$ is true is not decided in the sense required by LC. Thus, the universe amounts to a truth table like the following.
 
 |       | P   | Q   | R   |
 |-------|-----|-----|-----|
@@ -124,7 +121,7 @@ The perfect notion of an individual substance $a$ is thus its row:
 |-------|-----|-----|-----|
 | **a** | T   | T   | F   |
 
-However, it is crucial to understand that ***a row within a table* is substantially different from *a row taken in isolation.*** For in the latter case, it is impossible to understand what $P, Q, R$ mean. Indeed, since the names of predicates are arbitrary selections, nothing of substance would be lost if we simply erase them:
+However, it is crucial to understand that ***a row within a table* is substantially different from *a row taken in isolation.*** For in the latter case, it is impossible to understand what $P, Q, R$ mean. Indeed, since the names of predicates are arbitrary choices, nothing of substance would be lost if we simply erase them:
 
 |       | ?   | ?   | ?   |
 |-------|-----|-----|-----|
@@ -132,7 +129,15 @@ However, it is crucial to understand that ***a row within a table* is substantia
 
 All that remains is that $a$ has two of the three properties. Yet this is equally true of $c$. Taken in isolation, the row does not tell us *which* properties $a$ has, and so fails to distinguish $a$ from $c$.
 
-However, once we have the rest of the table, even without the names, we can recover which property each column belongs to:
+However, once we have the rest of the table, even without the names, we can recover which property each column belongs to. For example, suppose that the names of properties have been erased in the original table.
+
+|       | ?   | ?   | ?   |
+|-------|-----|-----|-----|
+| **a** | T   | T   | F   |
+| **b** | T   | F   | F   |
+| **c** | F   | T   | T   |
+
+We can nevertheless recover what each column is by observing that:
 
 - $R$ is the property that exactly one individual has.
 - $Q$ is the property that two individuals have, one of which has $R$.
@@ -163,3 +168,5 @@ Moreover, since that notion presupposes the entire table, God cannot actualize P
 [^witt]: This is a realization of what Wittgenstein puts forth in Tractatus: “Identity of object I express by identity of sign… difference of objects I express by difference of signs (5.53).” Thus identity relations are not *said* but *shown*.
 
 [^log]: That is, $\phi$ is a primary truth if $\vDash \phi$, where $\vDash$ may express a logic that deviates from the standard first-order logic.
+
+[^int]: Thus, an intrinsic formula mentions no individual other than $x$, and contains neither relations, nor quantifiers, nor the identity sign.
