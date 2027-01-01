@@ -7,6 +7,11 @@
   margin: 2rem 0;
 }
 
+/* 영문 설정에서는 카드를 숨김 (과외는 한국어로만 진행) */
+html[data-lang="en"] .index-cards {
+  display: none;
+}
+
 .index-card {
   display: flex; /* 투명한 정사각형 기둥(::before) 옆에 내용 칸(.index-card-inner)을 둠 */
   padding: 1.5rem;
